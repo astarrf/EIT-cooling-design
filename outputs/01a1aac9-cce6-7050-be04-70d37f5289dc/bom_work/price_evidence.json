@@ -1,0 +1,174 @@
+{
+  "checked": "2026-11-07",
+  "currency": "USD",
+  "basis": "Gross design quantities; before inventory; taxes/shipping excluded",
+  "prices": {
+    "LEN01": {
+      "price": 127.12,
+      "status": "Reference price - manufacturer index",
+      "url": "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=6508&pn=LA4148-A",
+      "note": "Exact SKU and USD price found in the manufacturer search index; the page was indexed approximately 1.3 years before this check. Current checkout price is unverified. The quoted item is LA4102-A, including the -A coating."
+    },
+    "LEN02": {
+      "price": 132.19,
+      "status": "Reference price - manufacturer index",
+      "url": "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=6508&pn=LA4148-A",
+      "note": "Exact SKU and USD price found in the manufacturer search index; the page was indexed approximately 1.3 years before this check. Current checkout price is unverified. The quoted item is LA4380-A, including the -A coating."
+    },
+    "CPL01": {
+      "price": 588.02,
+      "status": "Reference price - marketplace",
+      "url": "https://www.govolition.com/optics-and-computer-vision/fiber-optics-3/fiber-optomechanics",
+      "note": "Volition category listing identifies PAF2A-5A, FC/APC, AR 350–700 nm, at USD 588.02. Listing supplied through MeetOptics; cache age is uncertain (search/open results differ). This is not the similarly named PAF2-5A. Conditional selection; confirm current supply and fiber mode matching."
+    },
+    "APR01": {
+      "price": 600.27,
+      "status": "Reference price - vendor",
+      "url": "https://www.govolition.com/product/V40-ELL15",
+      "note": "Exact ELL15 price in a vendor search-index listing crawled approximately one month before this check. Aperture only: do not substitute an ELL15K/ELL15ZK kit price. Reuse must be checked; shown separately as a possible replacement cost."
+    },
+    "MNT01": {
+      "price": 163.97,
+      "status": "Reference price - vendor",
+      "url": "https://www.govsci.com/product-detail/Thorlabs/POLARIS-K05S1/EA/",
+      "note": "Government Scientific Source product page viewed on the check date: exact POLARIS-K05S1, USD 163.97 per each. Public vendor reference; institutional terms and final quote may differ."
+    },
+    "MNT02": {
+      "price": 17.62,
+      "status": "Reference price - vendor",
+      "url": "https://www.govsci.com/product-detail/Thorlabs/LMR1/EA/",
+      "note": "Government Scientific Source product page viewed on the check date: exact imperial LMR1, USD 17.62 per each. Public vendor reference; no currency conversion applied."
+    },
+    "MNT03": {
+      "price": 89.72,
+      "status": "Reference price - manufacturer index",
+      "url": "https://www.thorlabs.de/thorProduct.cfm?partNumber=RSP05",
+      "note": "Exact imperial RSP05 in the manufacturer search index (approximately 1.4 years old). A recent Volition related-product listing also shows USD 89.72. Conditional on the final waveplate package."
+    },
+    "MNT04": {
+      "price": 36.56,
+      "status": "Reference price - marketplace",
+      "url": "https://www.meetoptics.com/optomechanics/cage-system-components/FiberPort-Adapter-for-Cage-System/s/thorlabs/p/CP08FP",
+      "note": "Exact CP08FP, USD 36.56, in a MeetOptics search-index listing crawled within the preceding week. Marketplace reference; current vendor quotation and availability unverified."
+    },
+    "MCH01": {
+      "price": 29.23,
+      "status": "Reference price - manufacturer index",
+      "url": "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=1268&pn=PH50E%2FM",
+      "note": "Exact SKU and USD price found in the manufacturer search index; the page was indexed approximately 1.3 years before this check. Current checkout price is unverified. The quoted row is imperial PH082E, not the metric product in the URL. An older mirrored PDF price of USD 24.88 was not used."
+    },
+    "MCH02": {
+      "price": 8.74,
+      "status": "Reference price - marketplace",
+      "url": "https://www.meetoptics.com/optomechanics/post-holders-mounting-bases-and-clamps/post-holder/s/thorlabs/p/_1_2__post_holders_--_standard__1_2__post_holders?option=PH1",
+      "note": "Exact PH1 option, USD 8.74, in a MeetOptics search-index listing crawled approximately one month before this check. Use only as a price reference; current vendor quotation unverified."
+    },
+    "MCH03": {
+      "price": 5.76,
+      "status": "Reference price - manufacturer index",
+      "url": "https://www.thorlabs.us/thorProduct.cfm?partNumber=TR1",
+      "note": "Exact SKU and USD price found in the manufacturer search index; the page was indexed approximately 1.3 years before this check. Current checkout price is unverified. Price is per individual imperial TR1, not a pack."
+    },
+    "MCH04": {
+      "price": 13.73,
+      "status": "Reference price - manufacturer index",
+      "url": "https://www.thorlabs.us/newgrouppage9.cfm?objectgroup_id=887&pn=CF175",
+      "note": "Exact SKU and USD price found in the manufacturer search index; the page was indexed approximately 1.3 years before this check. Current checkout price is unverified. The CF125C row is priced per each. Recent MeetOptics listing agrees. A listed CF125C-P5 pack is USD 65.37; pack savings are not assumed in the subtotal."
+    },
+    "MCH05": {
+      "price": 6.02,
+      "status": "Reference price - vendor",
+      "url": "https://www.govsci.com/product-detail/Thorlabs/BA1S/EA/",
+      "note": "Exact BA1S, USD 6.02 per each, in Government Scientific Source search-index listing crawled approximately one month before this check; manufacturer indexed price agrees. Same unit price used for the conditional extra-base line."
+    },
+    "MCH06": {
+      "price": 6.02,
+      "status": "Reference price - vendor",
+      "url": "https://www.govsci.com/product-detail/Thorlabs/BA1S/EA/",
+      "note": "Same per-each BA1S reference as MCH05. These eight bases are conditional; do not treat them as eight additional optical positions."
+    },
+    "AOM01": {
+      "status": "Quote required",
+      "url": "https://www.brimrose.com/free-space-ao/acousto-optic-modulators",
+      "note": "Manufacturer lists the TEM-110-25 family and requests quotations. No public exact 397 nm configuration price found. Obtain a quote for 2 units and specify operation at 115 / 120 MHz. RF drivers are a separate unresolved cost."
+    },
+    "AOM02": {
+      "status": "Quote required",
+      "url": "https://www.brimrose.com/free-space-ao/acousto-optic-modulators",
+      "note": "Manufacturer lists the TEM-200-50 family and requests quotations. No public exact 397 nm configuration price found. Obtain a quote for 3 units near 180 MHz operation. RF drivers are a separate unresolved cost."
+    },
+    "FBR01": {
+      "status": "Historical only - excluded",
+      "url": "https://www.thorlabs.co.jp/catalogpages/V21/1007.PDF",
+      "note": "Only an old V21 catalog price of USD 100.00 was located for P3-305A-FC-1. It is not a current-price basis and is excluded from all budget subtotals. Confirm availability, length, both connectors and the final Doppler fiber SKU."
+    },
+    "LSR01": {
+      "status": "Reuse / specification to confirm",
+      "url": null,
+      "note": "Existing DL pro head is intended for reuse. No replacement laser quote obtained. Confirm reusable inventory; laser head, controller and any new system package are not priced as a complete system."
+    },
+    "OPT01": {
+      "status": "Reuse / specification to confirm",
+      "url": null,
+      "note": "Existing pickoff is intended for reuse. Exact model and replacement scope are not specified; no new-purchase price assigned."
+    },
+    "BRD01": {
+      "status": "Reuse / specification to confirm",
+      "url": null,
+      "note": "36 × 24 in size and 1/4-20 hole pattern are specified, but exact board model and reuse availability are unresolved. No board price assigned."
+    },
+    "MIR01": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "MIR02": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "POL01": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "POL02": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "POL03": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "APR02": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "DMP01": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "FBR02": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    },
+    "FBR03": {
+      "status": "Model TBD",
+      "url": null,
+      "note": "Exact orderable model is not selected. No substitute product or invented price has been inserted. Finalize the specification before obtaining a price."
+    }
+  },
+  "expected": {
+    "selected": 7450.4,
+    "conditional": 6088.44,
+    "reuse": 600.27,
+    "priced": 14,
+    "known": 13538.84,
+    "withReplacement": 14139.11
+  }
+}

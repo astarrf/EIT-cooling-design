@@ -1,0 +1,18 @@
+{
+  "397nm_36x24_5DP_6FC_v3.json": {
+    "sha256": "e1d4ef98f9828113fedec9a27d6f60658bd030b5e63ad863ba9befa3231282c4",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\layouts\\397nm_36x24_fiber_v3\\397nm_36x24_5DP_6FC_v3.json"
+  },
+  "397nm_compact_review.png": {
+    "sha256": "d8f4044fd85710402c22dd6c60357c3c16abe8a47358cb74af053c2f9204f38a",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\layouts\\397nm_36x24_fiber_v3\\397nm_compact_review.png"
+  },
+  "397nm_compact_review.svg": {
+    "sha256": "9c1dcddc6c3bb7b4164ef4481ac5ba32874778b8a9f5bf91773b965cba3b9917",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\layouts\\397nm_36x24_fiber_v3\\397nm_compact_review.svg"
+  },
+  "verification.json": {
+    "sha256": "60a5d57d891f6c623fa1ddf79b022f95669655590dff4d413469ec85d5251ec1",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\layouts\\397nm_36x24_fiber_v3\\verification.json"
+  }
+}

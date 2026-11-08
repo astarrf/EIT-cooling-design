@@ -1,0 +1,653 @@
+[
+  {
+    "id": "laser",
+    "part": "TOPTICA DL pro 397 nm; integrated isolator",
+    "x_mm": 300.0,
+    "y_mm": 540.0,
+    "angle": 0
+  },
+  {
+    "id": "wm_pick",
+    "part": "Fused-silica window pickoff; existing",
+    "x_mm": 350.0,
+    "y_mm": 540.0,
+    "angle": 90.0
+  },
+  {
+    "id": "tap_h_D",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 590.0,
+    "y_mm": 540.0,
+    "angle": 0.0
+  },
+  {
+    "id": "tap_p_D",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 625.0,
+    "y_mm": 540.0,
+    "angle": 0.0
+  },
+  {
+    "id": "h_D",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 625.0,
+    "y_mm": 497.0,
+    "angle": 90.0
+  },
+  {
+    "id": "pbs_D",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 625.0,
+    "y_mm": 460.0,
+    "angle": 0
+  },
+  {
+    "id": "focus_D",
+    "part": "Thorlabs LA4102-A + Thorlabs LMR1",
+    "x_mm": 625.0,
+    "y_mm": 419.2246437737041,
+    "angle": 90.0
+  },
+  {
+    "id": "aom_D",
+    "part": "Brimrose TEM-110-25-397",
+    "x_mm": 625.0,
+    "y_mm": 225.558511946812,
+    "angle": 90.0
+  },
+  {
+    "id": "cat_D",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 625.0,
+    "y_mm": 127.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "q_D",
+    "part": "397 nm QWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 625.0,
+    "y_mm": 93.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "sel_D",
+    "part": "Thorlabs ELL15; existing rescue aperture",
+    "x_mm": 625.0,
+    "y_mm": 60.779255973405995,
+    "angle": 90.0
+  },
+  {
+    "id": "retro_D",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 625.0,
+    "y_mm": 30.0,
+    "angle": 270.0
+  },
+  {
+    "id": "out_m_D",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 565.0,
+    "y_mm": 460.0,
+    "angle": 45.0
+  },
+  {
+    "id": "tap_h_P",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 765.0,
+    "y_mm": 540.0,
+    "angle": 0.0
+  },
+  {
+    "id": "tap_p_P",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 800.0,
+    "y_mm": 540.0,
+    "angle": 0.0
+  },
+  {
+    "id": "h_P",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 800.0,
+    "y_mm": 497.0,
+    "angle": 90.0
+  },
+  {
+    "id": "pbs_P",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 800.0,
+    "y_mm": 460.0,
+    "angle": 0
+  },
+  {
+    "id": "focus_P",
+    "part": "Thorlabs LA4102-A + Thorlabs LMR1",
+    "x_mm": 800.0,
+    "y_mm": 419.2246437737041,
+    "angle": 90.0
+  },
+  {
+    "id": "aom_P",
+    "part": "Brimrose TEM-110-25-397",
+    "x_mm": 800.0,
+    "y_mm": 225.558511946812,
+    "angle": 90.0
+  },
+  {
+    "id": "cat_P",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 800.0,
+    "y_mm": 127.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "q_P",
+    "part": "397 nm QWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 800.0,
+    "y_mm": 93.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "sel_P",
+    "part": "397 nm order selector / opaque zero-order stop",
+    "x_mm": 800.0,
+    "y_mm": 60.779255973405995,
+    "angle": 90.0
+  },
+  {
+    "id": "retro_P",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 800.0,
+    "y_mm": 30.0,
+    "angle": 270.0
+  },
+  {
+    "id": "out_m_P",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 740.0,
+    "y_mm": 460.0,
+    "angle": 45.0
+  },
+  {
+    "id": "tap_h_E1",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 140.0,
+    "y_mm": 420.0,
+    "angle": 180.0
+  },
+  {
+    "id": "tap_p_E1",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 100.0,
+    "y_mm": 420.0,
+    "angle": 270.0
+  },
+  {
+    "id": "h_E1",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 100.0,
+    "y_mm": 390.0,
+    "angle": 90.0
+  },
+  {
+    "id": "pbs_E1",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 100.0,
+    "y_mm": 360.0,
+    "angle": 0
+  },
+  {
+    "id": "focus_E1",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 100.0,
+    "y_mm": 323.099491087735,
+    "angle": 90.0
+  },
+  {
+    "id": "aom_E1",
+    "part": "Brimrose TEM-200-50-397",
+    "x_mm": 100.0,
+    "y_mm": 225.558511946812,
+    "angle": 90.0
+  },
+  {
+    "id": "cat_E1",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 100.0,
+    "y_mm": 127.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "q_E1",
+    "part": "397 nm QWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 100.0,
+    "y_mm": 93.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "sel_E1",
+    "part": "397 nm order selector / opaque zero-order stop",
+    "x_mm": 100.0,
+    "y_mm": 60.779255973405995,
+    "angle": 90.0
+  },
+  {
+    "id": "retro_E1",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 100.0,
+    "y_mm": 30.0,
+    "angle": 270.0
+  },
+  {
+    "id": "out_m_E1",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 40.0,
+    "y_mm": 360.0,
+    "angle": 45.0
+  },
+  {
+    "id": "tap_h_E2",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 315.0,
+    "y_mm": 420.0,
+    "angle": 180.0
+  },
+  {
+    "id": "tap_p_E2",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 275.0,
+    "y_mm": 420.0,
+    "angle": 270.0
+  },
+  {
+    "id": "h_E2",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 275.0,
+    "y_mm": 390.0,
+    "angle": 90.0
+  },
+  {
+    "id": "pbs_E2",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 275.0,
+    "y_mm": 360.0,
+    "angle": 0
+  },
+  {
+    "id": "focus_E2",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 275.0,
+    "y_mm": 323.099491087735,
+    "angle": 90.0
+  },
+  {
+    "id": "aom_E2",
+    "part": "Brimrose TEM-200-50-397",
+    "x_mm": 275.0,
+    "y_mm": 225.558511946812,
+    "angle": 90.0
+  },
+  {
+    "id": "cat_E2",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 275.0,
+    "y_mm": 127.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "q_E2",
+    "part": "397 nm QWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 275.0,
+    "y_mm": 93.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "sel_E2",
+    "part": "397 nm order selector / opaque zero-order stop",
+    "x_mm": 275.0,
+    "y_mm": 60.779255973405995,
+    "angle": 90.0
+  },
+  {
+    "id": "retro_E2",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 275.0,
+    "y_mm": 30.0,
+    "angle": 270.0
+  },
+  {
+    "id": "out_m_E2",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 215.0,
+    "y_mm": 360.0,
+    "angle": 45.0
+  },
+  {
+    "id": "tap_h_E3",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 490.0,
+    "y_mm": 420.0,
+    "angle": 180.0
+  },
+  {
+    "id": "tap_p_E3",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 450.0,
+    "y_mm": 420.0,
+    "angle": 270.0
+  },
+  {
+    "id": "h_E3",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 450.0,
+    "y_mm": 390.0,
+    "angle": 90.0
+  },
+  {
+    "id": "pbs_E3",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 450.0,
+    "y_mm": 360.0,
+    "angle": 0
+  },
+  {
+    "id": "focus_E3",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 450.0,
+    "y_mm": 323.099491087735,
+    "angle": 90.0
+  },
+  {
+    "id": "aom_E3",
+    "part": "Brimrose TEM-200-50-397",
+    "x_mm": 450.0,
+    "y_mm": 225.558511946812,
+    "angle": 90.0
+  },
+  {
+    "id": "cat_E3",
+    "part": "Thorlabs LA4380-A + Thorlabs LMR1",
+    "x_mm": 450.0,
+    "y_mm": 127.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "q_E3",
+    "part": "397 nm QWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 450.0,
+    "y_mm": 93.779255973406,
+    "angle": 90.0
+  },
+  {
+    "id": "sel_E3",
+    "part": "397 nm order selector / opaque zero-order stop",
+    "x_mm": 450.0,
+    "y_mm": 60.779255973405995,
+    "angle": 90.0
+  },
+  {
+    "id": "retro_E3",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 450.0,
+    "y_mm": 30.0,
+    "angle": 270.0
+  },
+  {
+    "id": "out_m_E3",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 390.0,
+    "y_mm": 360.0,
+    "angle": 45.0
+  },
+  {
+    "id": "group_h",
+    "part": "397 nm HWP (TBD); mount Thorlabs RSP05",
+    "x_mm": 465.0,
+    "y_mm": 540.0,
+    "angle": 0.0
+  },
+  {
+    "id": "group_p",
+    "part": "397 nm PBS (TBD)",
+    "x_mm": 530.0,
+    "y_mm": 540.0,
+    "angle": 0.0
+  },
+  {
+    "id": "eit_feed",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 530.0,
+    "y_mm": 420.0,
+    "angle": 225.0
+  },
+  {
+    "id": "dump_A",
+    "part": "UV-compatible beam dump",
+    "x_mm": 885.0,
+    "y_mm": 540.0,
+    "angle": 180.0
+  },
+  {
+    "id": "dump_B",
+    "part": "UV-compatible beam dump",
+    "x_mm": 50.0,
+    "y_mm": 420.0,
+    "angle": 0.0
+  },
+  {
+    "id": "ma_D",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 565.0,
+    "y_mm": 362.9,
+    "angle": 315.0
+  },
+  {
+    "id": "mb_D",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 690.0,
+    "y_mm": 362.9,
+    "angle": 135.0
+  },
+  {
+    "id": "qf_D",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 690.0,
+    "y_mm": 307.9,
+    "angle": 90.0
+  },
+  {
+    "id": "hf_D",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 690.0,
+    "y_mm": 267.9,
+    "angle": 90.0
+  },
+  {
+    "id": "fc_D",
+    "part": "Thorlabs PAF2A-5A + CP08FP",
+    "x_mm": 690.0,
+    "y_mm": 165.09999999999997,
+    "angle": 270.0
+  },
+  {
+    "id": "ma_P",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 740.0,
+    "y_mm": 362.9,
+    "angle": 315.0
+  },
+  {
+    "id": "mb_P",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 865.0,
+    "y_mm": 362.9,
+    "angle": 135.0
+  },
+  {
+    "id": "qf_P",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 865.0,
+    "y_mm": 307.9,
+    "angle": 90.0
+  },
+  {
+    "id": "hf_P",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 865.0,
+    "y_mm": 267.9,
+    "angle": 90.0
+  },
+  {
+    "id": "fc_P",
+    "part": "Thorlabs PAF2A-5A + CP08FP",
+    "x_mm": 865.0,
+    "y_mm": 165.09999999999997,
+    "angle": 270.0
+  },
+  {
+    "id": "ma_E1",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 40.0,
+    "y_mm": 292.09999999999997,
+    "angle": 315.0
+  },
+  {
+    "id": "mb_E1",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 165.09999999999997,
+    "y_mm": 292.09999999999997,
+    "angle": 135.0
+  },
+  {
+    "id": "qf_E1",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 165.09999999999997,
+    "y_mm": 237.09999999999997,
+    "angle": 90.0
+  },
+  {
+    "id": "hf_E1",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 165.09999999999997,
+    "y_mm": 200.0,
+    "angle": 90.0
+  },
+  {
+    "id": "fc_E1",
+    "part": "Thorlabs PAF2A-5A + CP08FP",
+    "x_mm": 165.09999999999997,
+    "y_mm": 165.09999999999997,
+    "angle": 270.0
+  },
+  {
+    "id": "ma_E2",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 215.0,
+    "y_mm": 292.09999999999997,
+    "angle": 315.0
+  },
+  {
+    "id": "mb_E2",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 340.0,
+    "y_mm": 292.09999999999997,
+    "angle": 135.0
+  },
+  {
+    "id": "qf_E2",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 340.0,
+    "y_mm": 237.09999999999997,
+    "angle": 90.0
+  },
+  {
+    "id": "hf_E2",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 340.0,
+    "y_mm": 200.0,
+    "angle": 90.0
+  },
+  {
+    "id": "fc_E2",
+    "part": "Thorlabs PAF2A-5A + CP08FP",
+    "x_mm": 340.0,
+    "y_mm": 165.09999999999997,
+    "angle": 270.0
+  },
+  {
+    "id": "ma_E3",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 390.0,
+    "y_mm": 292.09999999999997,
+    "angle": 315.0
+  },
+  {
+    "id": "mb_E3",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 515.0,
+    "y_mm": 292.09999999999997,
+    "angle": 135.0
+  },
+  {
+    "id": "qf_E3",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 515.0,
+    "y_mm": 237.09999999999997,
+    "angle": 90.0
+  },
+  {
+    "id": "hf_E3",
+    "part": "397 nm zero-order waveplate; model TBD; mount Thorlabs RSP05",
+    "x_mm": 515.0,
+    "y_mm": 200.0,
+    "angle": 90.0
+  },
+  {
+    "id": "fc_E3",
+    "part": "Thorlabs PAF2A-5A + CP08FP",
+    "x_mm": 515.0,
+    "y_mm": 165.09999999999997,
+    "angle": 270.0
+  },
+  {
+    "id": "wm_fold",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 350.0,
+    "y_mm": 575.0,
+    "angle": 45.0
+  },
+  {
+    "id": "ma_WM",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 400.0,
+    "y_mm": 575.0,
+    "angle": 139.54513846041118
+  },
+  {
+    "id": "mb_WM",
+    "part": "Thorlabs POLARIS-K05S1",
+    "x_mm": 380.0,
+    "y_mm": 450.0,
+    "angle": 229.54513846041115
+  },
+  {
+    "id": "qf_WM",
+    "part": "397 nm waveplate allowance; mount Thorlabs RSP05",
+    "x_mm": 345.0,
+    "y_mm": 450.0,
+    "angle": 180.0
+  },
+  {
+    "id": "hf_WM",
+    "part": "397 nm waveplate allowance; mount Thorlabs RSP05",
+    "x_mm": 290.0,
+    "y_mm": 450.0,
+    "angle": 180.0
+  },
+  {
+    "id": "fc_WM",
+    "part": "Thorlabs PAF2A-5A + CP08FP",
+    "x_mm": 225.0,
+    "y_mm": 450.0,
+    "angle": 0.0
+  }
+]

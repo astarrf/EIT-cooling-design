@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-07",
+  "items": [
+    {
+      "model": "PAF2A-5A",
+      "quantity": 6,
+      "use": "五路科学光 + wavemeter，板端均 FC/APC",
+      "notes": "350–700 nm；名义 f=4.6 mm。实际 397 nm 模式匹配后定焦；光纤不是随件附送。",
+      "source_key": "FiberPort"
+    },
+    {
+      "model": "CP08FP",
+      "quantity": 6,
+      "use": "FiberPort 支承板",
+      "notes": "40.6 × 40.6 × 8.9 mm；8-32；用随板 2-56 螺钉固定 FiberPort。",
+      "source_key": "CP08FP"
+    },
+    {
+      "model": "POLARIS-K05S1",
+      "quantity": 24,
+      "use": "全部转向镜与五个 retro 镜架",
+      "notes": "Ø12.7 mm 镜片，最小厚 2 mm；两颗 130 TPI、5/64 in 内六角。数量含 WM 三镜和 EIT 分组转向镜。",
+      "source_key": "Polaris"
+    },
+    {
+      "model": "LMR1",
+      "quantity": 10,
+      "use": "LA4102-A ×2 + LA4380-A ×8 的镜座",
+      "notes": "SM1RR 随附；8-32；中心高于杆顶 22.1 mm。前后移动杆座进行初始调焦。",
+      "source_key": "LMR1"
+    },
+    {
+      "model": "RSP05",
+      "quantity": 28,
+      "use": "HWP ×17，QWP ×11",
+      "notes": "以 Ø1/2 in 外径、厚度 ≤5.8 mm 的实际 397 nm 波片为前提；不能装入 1 in 波片套筒。",
+      "source_key": "RSP05"
+    },
+    {
+      "model": "PH082E",
+      "quantity": 35,
+      "use": "19 个转向镜架 + 10 镜座 + 6 耦合器的低杆座",
+      "notes": "高 25.4 mm，贯通式；不含五个retro及其他小件支承。",
+      "source_key": "PH082E"
+    },
+    {
+      "model": "PH1",
+      "quantity": 5,
+      "use": "前缘五个 retro 镜架",
+      "notes": "配 TR1、BA1S；底板长轴沿板前缘，避免压叉占用后方光阑位置。",
+      "source_key": "PH082E"
+    },
+    {
+      "model": "TR1",
+      "quantity": 40,
+      "use": "上述 40 个主要支承点的初选立杆",
+      "notes": "Ø1/2 in，L=25.4 mm，顶端 8-32；可调至约 49.8 mm 光轴。Polaris 沉孔连接需取下顶端双头螺钉。",
+      "source_key": "PH082E"
+    },
+    {
+      "model": "CF125C",
+      "quantity": 35,
+      "use": "PH082E 的英制压叉",
+      "notes": "自带 1/4-20 螺钉；约 62.1 ×36.3 mm 图纸外形，检查用64×38 mm包络；方向及实际落孔仍须落实。",
+      "source_key": "CF125C"
+    },
+    {
+      "model": "BA1S",
+      "quantity": 5,
+      "use": "前缘五个 retro 镜架",
+      "notes": "25.4 ×58.4 ×9.525 mm；搭配PH1和TR1，杆顶调至约37.1 mm。",
+      "source_key": "BA1S"
+    },
+    {
+      "model": "BA1S (additional candidates)",
+      "quantity": 8,
+      "use": "五个cat-eye QWP及三个EIT入口HWP的窄底座",
+      "notes": "图中采用此较窄包络；必须连同波片座光轴高确认短立杆组合后再固定数量。",
+      "source_key": "BA1S"
+    },
+    {
+      "model": "P3-305A-FC-1",
+      "quantity": 1,
+      "use": "Doppler 非保偏 FC/APC 光纤候选",
+      "notes": "历史标准品范围 320–430 nm，1 m；长度/当前供应未核实，不能据此直接下单。",
+      "source_key": "SM_fiber"
+    },
+    {
+      "model": "397 nm UV PM, FC/APC",
+      "quantity": 4,
+      "use": "Pumping + EIT1/2/3 光纤规格",
+      "notes": "需厂家明确保证 397 nm 单模及 PM 性能，并给出 MFD。PM-S350-HP 在 Thorlabs 已停产，不能列为现货；不直接用标称 400 nm 起始的 PM405。",
+      "source_key": "PM_discontinued"
+    },
+    {
+      "model": "WM cable: board end FC/APC",
+      "quantity": 1,
+      "use": "波长计光纤",
+      "notes": "仪器端 FC/PC/APC 取决于波长计；如 PC 口则用混合跳线，不能把 APC 与 PC 端面直接对接。",
+      "source_key": "FiberPort"
+    }
+  ],
+  "sources": {
+    "FiberPort": [
+      "PAF2A-5A product",
+      "https://www.thorlabs.com/item/PAF2A-5A"
+    ],
+    "FiberPort_drawing": [
+      "Thorlabs drawing TTN210977-E0W, Rev A, 2020; distributor mirror",
+      "https://www.oxxius.ru/upload/iblock/5a1/ikov2bxhgnok5d011gcsl5bqz2wa2544/TTN210977_E0W.pdf"
+    ],
+    "CP08FP": [
+      "Thorlabs CP08FP Rev B drawing; distributor mirror",
+      "https://www.oxxius.ru/upload/iblock/5d9/hd0sjmu3j9kyr71112jcvox7m321q4vv/22264_E0W.pdf"
+    ],
+    "Polaris": [
+      "Thorlabs POLARIS-K05S1 specification, Rev C, 2017; distributor mirror",
+      "https://lenlasers.ru/upload/iblock/f76/POLARIS_K05S1_SpecSheet.pdf"
+    ],
+    "RSP05": [
+      "Thorlabs SM05 rotation mounts",
+      "https://www.thorlabs.us/newgrouppage9.cfm?objectgroup_id=4107"
+    ],
+    "LMR1": [
+      "Thorlabs fixed lens mounts",
+      "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=1433&pn=LMR1"
+    ],
+    "PH082E": [
+      "Thorlabs pedestal post holders",
+      "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=1268&pn=PH50E%2FM"
+    ],
+    "CF125C": [
+      "Thorlabs CF125C drawing TTN026560-E0W; distributor mirror",
+      "https://www.oxxius.ru/upload/iblock/d8a/k5gnrv8qgbw94e4qc4fs4ycg48nmd2ri/TTN026560_E0W.pdf"
+    ],
+    "forks": [
+      "Thorlabs clamping forks and captive screws",
+      "https://www.thorlabs.us/newgrouppage9.cfm?objectgroup_id=887&pn=CF175"
+    ],
+    "BA1S": [
+      "Thorlabs slotted bases",
+      "https://www.thorlabs.us/newgrouppage9.cfm?objectgroup_id=47"
+    ],
+    "DLpro": [
+      "TOPTICA DL pro standard technical drawing",
+      "https://www.toptica.com/downloads/technical-drawings/technical_drawing_TOPTICA_DL-pro_en.pdf"
+    ],
+    "SM_fiber": [
+      "Thorlabs FC/APC cable catalog snapshot; P3-305A-FC-1 candidate, stock not verified",
+      "https://www.thorlabs.com/catalogpages/Obsolete/2022/P3-2000-FC-2.pdf"
+    ],
+    "PM_discontinued": [
+      "Thorlabs PM-S350-HP discontinued notice, 2019",
+      "https://www.thorlabs.com/catalogpages/Obsolete/2019/PM-S350-HP.pdf"
+    ],
+    "PM_fiber": [
+      "Coherent PM-S350-HP fiber specification; terminated cable not selected",
+      "https://www.coherent.com/resources/datasheet/components-and-accessories/specialty-optical-fibers/pm_s350_hp_spec_202011122124.pdf"
+    ]
+  }
+}

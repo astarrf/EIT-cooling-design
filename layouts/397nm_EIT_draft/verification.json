@@ -1,0 +1,48 @@
+{
+  "table_mm": [
+    1200.0,
+    900.0
+  ],
+  "component_count": 68,
+  "physical_component_count": 62,
+  "beam_segments": 67,
+  "aom_models": {
+    "Brimrose TEM-110-25-397": 2,
+    "Brimrose TEM-200-50-397": 3
+  },
+  "free_space_science_outputs": 5,
+  "fiber_couplers": 0,
+  "repository_clearance_issues": [],
+  "app_overlap_component_ids": [],
+  "conservative_envelope_issues": [],
+  "cat_eye_distances_mm": {
+    "D": [
+      100,
+      100
+    ],
+    "P": [
+      100,
+      100
+    ],
+    "E1": [
+      100,
+      100
+    ],
+    "E2": [
+      100,
+      100
+    ],
+    "E3": [
+      100,
+      100
+    ]
+  },
+  "serialization_round_trip": "passed",
+  "status": "draft geometry checked; no optical power or diffraction simulation",
+  "limitations": [
+    "Generic AOM and iris artwork, not manufacturer CAD",
+    "Input mode matching and beam powers unvalidated",
+    "Ion delivery optics deferred; target powers are not measurements",
+    "Zero/first order separation abstracted; ELL15 rescue alignment needs validation"
+  ]
+}

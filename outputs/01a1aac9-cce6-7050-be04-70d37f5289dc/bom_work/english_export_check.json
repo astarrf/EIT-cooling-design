@@ -1,0 +1,26 @@
+{
+  "output": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_Scheme_B_v5_BOM_EN.xlsx",
+  "sheets": [
+    "BOM Summary",
+    "Optical Positions",
+    "Open Items"
+  ],
+  "tables": [
+    {
+      "name": "ProcurementBOM",
+      "range": "A8:P37",
+      "filter": "A8:P37"
+    },
+    {
+      "name": "OpticalPositions",
+      "range": "A6:L99",
+      "filter": "A6:L99"
+    },
+    {
+      "name": "PendingHardware",
+      "range": "A6:H20",
+      "filter": "A6:H20"
+    }
+  ],
+  "cached_errors": []
+}

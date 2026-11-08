@@ -1,0 +1,9 @@
+{
+  "input": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_方案B_v5_BOM.xlsx",
+  "output": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_Scheme_B_v5_BOM_EN.xlsx",
+  "sourceHash": "b0ed37fe5fe72cb01621ce763e3c5d227e847808bd4ca15d4f89e8e606f11f9c",
+  "preservedNumbers": true,
+  "preservedFormulas": true,
+  "untranslatedVisibleCells": 0,
+  "formulaErrors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

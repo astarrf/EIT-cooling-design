@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-07",
+  "board_in": [
+    36,
+    24
+  ],
+  "board_mm": [
+    914.4,
+    609.5999999999999
+  ],
+  "components": 93,
+  "beam_segments": 92,
+  "AOM_models": {
+    "Brimrose TEM-110-25-397": 2,
+    "Brimrose TEM-200-50-397": 3
+  },
+  "science_fibers": 5,
+  "wavemeter_fibers": 1,
+  "cylindrical_lenses": 0,
+  "laser_physical_body_mm": [
+    300,
+    90
+  ],
+  "laser_service_envelope_mm": [
+    355,
+    120
+  ],
+  "fiber_walks": {
+    "D": {
+      "MA_to_MB_mm": 120.0,
+      "MB_to_FC_mm": 155.0
+    },
+    "P": {
+      "MA_to_MB_mm": 120.0,
+      "MB_to_FC_mm": 120.0
+    },
+    "E1": {
+      "MA_to_MB_mm": 120.0,
+      "MB_to_FC_mm": 155.0
+    },
+    "E2": {
+      "MA_to_MB_mm": 120.0,
+      "MB_to_FC_mm": 120.0
+    },
+    "E3": {
+      "MA_to_MB_mm": 120.0,
+      "MB_to_FC_mm": 155.0
+    },
+    "WM": {
+      "MA_to_MB_mm": 100.0,
+      "MB_to_FC_mm": 120.0
+    }
+  },
+  "independent_group_paths": "passed",
+  "serialization_round_trip": "passed",
+  "repository_clearance_issues": [],
+  "app_overlap_components": [],
+  "conservative_envelope_issues": [],
+  "previous_v2_sha256": "10aa035cc87452c62d0f5928a970d818a34cacdb7b346db6bd85a635271fa78e",
+  "limitations": [
+    "2D placement only: exact bases, adjustment access, RF connectors and cable bends need actual CAD",
+    "Input/returned beam ellipticity and Gaussian q are unmeasured; no coupling efficiency guarantee",
+    "The 1 mm local beam assumption must be rechecked after removing CYL optics",
+    "Diffraction order offsets are not rendered; ELL15 rescue and +1/+1 fiber coupling require measurement",
+    "Remote collimators and RF/controller electronics are outside this optical board"
+  ]
+}

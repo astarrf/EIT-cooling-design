@@ -1,0 +1,17 @@
+{
+  "expected": {
+    "selected": 7450.4,
+    "conditional": 6088.44,
+    "reuse": 600.27,
+    "priced": 14,
+    "known": 13538.84,
+    "withReplacement": 14139.11
+  },
+  "inspection": "{\"kind\":\"region\",\"sheet\":\"Budget Review\",\"address\":\"E7:G12\",\"rows\":6,\"cols\":3,\"nonEmpty\":18,\"text\":18,\"maxTextLength\":133,\"preview\":[[\"Priced lines\",\"Subtotal (USD)\",\"Coverage / exclusions\"],[\"10\",\"7450.4\",\"10 of 12 selected lines are priced. Excludes 2 AOM model lines (5 units).\"],[\"3\",\"6088.44\",\"FiberPorts, waveplate mounts and 8 candidate bases. Excludes the historical D...\"],[\"13\",\"13538.84\",\"Partial hardware estimate only. AOMs, mirror optics, waveplates, PBSs, fibers...\"],[\"1\",\"600.27\",\"ELL15 only. Confirm reuse first. Laser head, pickoff and breadboard have no r...\"],[\"14\",\"14139.11\",\"Do not interpret this as the complete system cost. Remove the replacement all...\"]],\"previewAddress\":\"E7:G12\",\"previewRows\":6,\"previewCols\":3}",
+  "preservedOpticalPositions": true,
+  "preservedOpenItems": true,
+  "preservedDesignQuantities": true,
+  "inventoryInputsBlank": true,
+  "inventoryAndMissingPriceTests": "passed",
+  "backupSha256": "b0d9777ac6731e3053126946d9fdc781557f62205a50e680f752c6329ea48bbd"
+}

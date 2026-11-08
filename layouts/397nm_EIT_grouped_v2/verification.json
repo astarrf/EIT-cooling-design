@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-07",
+  "topology": "master HWP/PBS -> disjoint D/P and EIT group buses",
+  "group_A_AOMs": [
+    "D",
+    "P"
+  ],
+  "group_B_AOMs": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "branch_independence_check": "passed",
+  "table_mm": [
+    1200.0,
+    900.0
+  ],
+  "components": 71,
+  "beam_segments": 70,
+  "aom_models": {
+    "Brimrose TEM-110-25-397": 2,
+    "Brimrose TEM-200-50-397": 3
+  },
+  "lens_quantities": {
+    "Thorlabs LA4102-A": 2,
+    "Thorlabs LA4380-A": 8
+  },
+  "repository_clearance_issues": [],
+  "app_overlap_components": [],
+  "conservative_envelope_issues": [],
+  "serialization_round_trip": "passed",
+  "ideal_Gaussian_cat_eye_round_trip": "passed",
+  "original_v1_sha256": "084e27acae488588232b7a445a7815993caac75302cbd7772aab898d31da13b5",
+  "limitations": [
+    "Local beam diameter/curvature and M2 are provisional; measure each LF input",
+    "Thin-lens principal-plane model; no crystal plate, aberration, clipping, or diffraction-efficiency simulation",
+    "Mechanical mount centers do not define true focal distances",
+    "Mechanical parts use generic models; actual dimensions to verify"
+  ]
+}

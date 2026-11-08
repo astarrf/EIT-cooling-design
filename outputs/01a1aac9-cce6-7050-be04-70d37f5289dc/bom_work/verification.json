@@ -1,0 +1,15 @@
+{
+  "output": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_方案B_v5_BOM.xlsx",
+  "sourceName": "397nm_schemeB_Thorlabs_v5.json",
+  "sourceHash": "f9a387de550ce4ea23c2ca76ca96a6d8cbf4f442acc37959a99984cc1de37361",
+  "source_unchanged": true,
+  "bom_rows": 29,
+  "optical_positions": 93,
+  "pending_rows": 14,
+  "selected_main_supports": 40,
+  "remaining_positions": 53,
+  "formula_tests": "blank / zero / partial stock / stock exceeding need / missing price restored",
+  "final_inventory_inputs_blank": true,
+  "final_price_inputs_blank": true,
+  "formula_errors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

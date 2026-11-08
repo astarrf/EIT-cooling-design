@@ -1,0 +1,20 @@
+{
+  "sheets": [
+    "BOM Summary",
+    "Optical Positions",
+    "Open Items",
+    "Budget Review"
+  ],
+  "error_cells": [],
+  "priced_lines": 14,
+  "unpriced_lines": 15,
+  "selected_subtotal": "7450.40",
+  "conditional_subtotal": "6088.44",
+  "existing_replacement": "600.27",
+  "known_new_item_subtotal": "13538.84",
+  "all_known_subtotal": "14139.11",
+  "inventory_and_order_inputs_still_blank": true,
+  "untouched_sheets_preserved": true,
+  "tables_have_filters": true,
+  "file_bytes": 38734
+}

@@ -1,0 +1,872 @@
+{
+  "body_overlaps": [],
+  "beam_body_intersections": [],
+  "bodies_off_board": [],
+  "source_snapshot_sha256": "fa2bdedcdf0590c343ac70c7f7528fb2f4d780a32405f2df8d154a43dab89b03",
+  "native_round_trip": true,
+  "components": 93,
+  "beam_segments": 92,
+  "topology_unchanged": true,
+  "user_fiber_faces_retained": true,
+  "D_P_steering_rows_shifted_20mm": true,
+  "WM_second_mirror_shifted_left_20mm": true,
+  "board_mm": [
+    914.4,
+    609.6
+  ],
+  "repository_bare_mount_issues": [],
+  "native_symbol_clashes": [],
+  "pedestal_or_base_allowance_overlaps": [],
+  "service_allowance_conflicts": [],
+  "selected_35_fork_allowance_conflicts": [],
+  "fork_orientation_search_nodes": 40,
+  "fiber_walks": {
+    "E1": {
+      "MA_MB_mm": 125.09999999999997,
+      "MB_FC_mm": 127.0
+    },
+    "E2": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 127.0
+    },
+    "E3": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 127.0
+    },
+    "D": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 197.8
+    },
+    "P": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 197.8
+    },
+    "WM": {
+      "MA_MB_mm": 126.58988901172162,
+      "MB_FC_mm": 155.0
+    }
+  },
+  "optical_distances_mm": {
+    "E1": {
+      "LF_AOM": 97.54097914092299,
+      "AOM_LC": 97.779255973406,
+      "LC_retro": 97.779255973406
+    },
+    "E2": {
+      "LF_AOM": 97.54097914092299,
+      "AOM_LC": 97.779255973406,
+      "LC_retro": 97.779255973406
+    },
+    "E3": {
+      "LF_AOM": 97.54097914092299,
+      "AOM_LC": 97.779255973406,
+      "LC_retro": 97.779255973406
+    },
+    "D": {
+      "LF_AOM": 193.6661318268921,
+      "AOM_LC": 97.779255973406,
+      "LC_retro": 97.779255973406
+    },
+    "P": {
+      "LF_AOM": 193.6661318268921,
+      "AOM_LC": 97.779255973406,
+      "LC_retro": 97.779255973406
+    }
+  },
+  "position_changes": [
+    {
+      "id": "qf_E1",
+      "from_mm": [
+        165.09999999999997,
+        266.7
+      ],
+      "to_mm": [
+        165.09999999999997,
+        237.09999999999997
+      ],
+      "reason": "55 mm MB-Q spacing clears adjacent mirror hex tools"
+    },
+    {
+      "id": "hf_E1",
+      "from_mm": [
+        165.09999999999997,
+        241.29999999999998
+      ],
+      "to_mm": [
+        165.09999999999997,
+        200.0
+      ],
+      "reason": "Separate Q-H bases and leave FiberPort front adjustment space"
+    },
+    {
+      "id": "q_E1",
+      "from_mm": [
+        100.0,
+        97.779255973406
+      ],
+      "to_mm": [
+        100.0,
+        93.779255973406
+      ],
+      "reason": "34 mm LC-Q spacing, including lens pedestal and narrow WP base"
+    },
+    {
+      "id": "sel_E1",
+      "from_mm": [
+        100.0,
+        62.779255973405995
+      ],
+      "to_mm": [
+        100.0,
+        60.779255973405995
+      ],
+      "reason": "Maintain room between QWP and order-selector housing"
+    },
+    {
+      "id": "qf_E2",
+      "from_mm": [
+        340.0,
+        266.7
+      ],
+      "to_mm": [
+        340.0,
+        237.09999999999997
+      ],
+      "reason": "55 mm MB-Q spacing clears adjacent mirror hex tools"
+    },
+    {
+      "id": "hf_E2",
+      "from_mm": [
+        340.0,
+        241.29999999999998
+      ],
+      "to_mm": [
+        340.0,
+        200.0
+      ],
+      "reason": "Separate Q-H bases and leave FiberPort front adjustment space"
+    },
+    {
+      "id": "q_E2",
+      "from_mm": [
+        275.0,
+        97.779255973406
+      ],
+      "to_mm": [
+        275.0,
+        93.779255973406
+      ],
+      "reason": "34 mm LC-Q spacing, including lens pedestal and narrow WP base"
+    },
+    {
+      "id": "sel_E2",
+      "from_mm": [
+        275.0,
+        62.779255973405995
+      ],
+      "to_mm": [
+        275.0,
+        60.779255973405995
+      ],
+      "reason": "Maintain room between QWP and order-selector housing"
+    },
+    {
+      "id": "qf_E3",
+      "from_mm": [
+        515.0,
+        266.7
+      ],
+      "to_mm": [
+        515.0,
+        237.09999999999997
+      ],
+      "reason": "55 mm MB-Q spacing clears adjacent mirror hex tools"
+    },
+    {
+      "id": "hf_E3",
+      "from_mm": [
+        515.0,
+        241.29999999999998
+      ],
+      "to_mm": [
+        515.0,
+        200.0
+      ],
+      "reason": "Separate Q-H bases and leave FiberPort front adjustment space"
+    },
+    {
+      "id": "q_E3",
+      "from_mm": [
+        450.0,
+        97.779255973406
+      ],
+      "to_mm": [
+        450.0,
+        93.779255973406
+      ],
+      "reason": "34 mm LC-Q spacing, including lens pedestal and narrow WP base"
+    },
+    {
+      "id": "sel_E3",
+      "from_mm": [
+        450.0,
+        62.779255973405995
+      ],
+      "to_mm": [
+        450.0,
+        60.779255973405995
+      ],
+      "reason": "Maintain room between QWP and order-selector housing"
+    },
+    {
+      "id": "ma_D",
+      "from_mm": [
+        565.0,
+        342.9
+      ],
+      "to_mm": [
+        565.0,
+        362.9
+      ],
+      "reason": "Separate EIT3 and D/P rear hex-tool access corridors"
+    },
+    {
+      "id": "mb_D",
+      "from_mm": [
+        690.0,
+        342.9
+      ],
+      "to_mm": [
+        690.0,
+        362.9
+      ],
+      "reason": "Separate EIT3 and D/P rear hex-tool access corridors"
+    },
+    {
+      "id": "qf_D",
+      "from_mm": [
+        690.0,
+        317.49999999999994
+      ],
+      "to_mm": [
+        690.0,
+        307.9
+      ],
+      "reason": "55 mm MB-Q spacing clears adjacent mirror hex tools"
+    },
+    {
+      "id": "hf_D",
+      "from_mm": [
+        690.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        690.0,
+        267.9
+      ],
+      "reason": "Separate Q-H bases and leave FiberPort front adjustment space"
+    },
+    {
+      "id": "q_D",
+      "from_mm": [
+        625.0,
+        97.779255973406
+      ],
+      "to_mm": [
+        625.0,
+        93.779255973406
+      ],
+      "reason": "34 mm LC-Q spacing, including lens pedestal and narrow WP base"
+    },
+    {
+      "id": "sel_D",
+      "from_mm": [
+        625.0,
+        62.779255973405995
+      ],
+      "to_mm": [
+        625.0,
+        60.779255973405995
+      ],
+      "reason": "Maintain room between QWP and order-selector housing"
+    },
+    {
+      "id": "h_D",
+      "from_mm": [
+        625.0,
+        490.0
+      ],
+      "to_mm": [
+        625.0,
+        497.0
+      ],
+      "reason": "37 mm H-PBS spacing for 31.8 mm pedestal allowances"
+    },
+    {
+      "id": "tap_h_D",
+      "from_mm": [
+        595.0,
+        540.0
+      ],
+      "to_mm": [
+        590.0,
+        540.0
+      ],
+      "reason": "35 mm tap HWP-PBS spacing"
+    },
+    {
+      "id": "ma_P",
+      "from_mm": [
+        740.0,
+        342.9
+      ],
+      "to_mm": [
+        740.0,
+        362.9
+      ],
+      "reason": "Separate EIT3 and D/P rear hex-tool access corridors"
+    },
+    {
+      "id": "mb_P",
+      "from_mm": [
+        865.0,
+        342.9
+      ],
+      "to_mm": [
+        865.0,
+        362.9
+      ],
+      "reason": "Separate EIT3 and D/P rear hex-tool access corridors"
+    },
+    {
+      "id": "qf_P",
+      "from_mm": [
+        865.0,
+        317.49999999999994
+      ],
+      "to_mm": [
+        865.0,
+        307.9
+      ],
+      "reason": "55 mm MB-Q spacing clears adjacent mirror hex tools"
+    },
+    {
+      "id": "hf_P",
+      "from_mm": [
+        865.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        865.0,
+        267.9
+      ],
+      "reason": "Separate Q-H bases and leave FiberPort front adjustment space"
+    },
+    {
+      "id": "q_P",
+      "from_mm": [
+        800.0,
+        97.779255973406
+      ],
+      "to_mm": [
+        800.0,
+        93.779255973406
+      ],
+      "reason": "34 mm LC-Q spacing, including lens pedestal and narrow WP base"
+    },
+    {
+      "id": "sel_P",
+      "from_mm": [
+        800.0,
+        62.779255973405995
+      ],
+      "to_mm": [
+        800.0,
+        60.779255973405995
+      ],
+      "reason": "Maintain room between QWP and order-selector housing"
+    },
+    {
+      "id": "h_P",
+      "from_mm": [
+        800.0,
+        490.0
+      ],
+      "to_mm": [
+        800.0,
+        497.0
+      ],
+      "reason": "37 mm H-PBS spacing for 31.8 mm pedestal allowances"
+    },
+    {
+      "id": "tap_h_P",
+      "from_mm": [
+        770.0,
+        540.0
+      ],
+      "to_mm": [
+        765.0,
+        540.0
+      ],
+      "reason": "35 mm tap HWP-PBS spacing"
+    },
+    {
+      "id": "mb_WM",
+      "from_mm": [
+        400.0,
+        450.0
+      ],
+      "to_mm": [
+        380.0,
+        450.0
+      ],
+      "reason": "Move rear hex-tool corridor away from the EIT3 group-tap PBS"
+    }
+  ],
+  "supports": {
+    "focus_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        625.0,
+        419.2246437737041
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 25
+    },
+    "cat_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        625.0,
+        127.779255973406
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "retro_D": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        625.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        555.8076118445749,
+        469.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "focus_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        800.0,
+        419.2246437737041
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "cat_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        800.0,
+        127.779255973406
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "retro_P": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        800.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        730.8076118445749,
+        469.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "focus_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        100.0,
+        323.099491087735
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 165
+    },
+    "cat_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        100.0,
+        127.779255973406
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 75
+    },
+    "retro_E1": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        100.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        30.80761184457488,
+        369.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 10
+    },
+    "focus_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        275.0,
+        323.099491087735
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 250
+    },
+    "cat_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        275.0,
+        127.779255973406
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 75
+    },
+    "retro_E2": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        275.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        205.8076118445749,
+        369.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "focus_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        450.0,
+        323.099491087735
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "cat_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        450.0,
+        127.779255973406
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 75
+    },
+    "retro_E3": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        450.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        380.80761184457486,
+        369.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "eit_feed": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        539.1923881554251,
+        410.80761184457486
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "ma_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        555.8076118445749,
+        353.70761184457484
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "mb_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        699.1923881554251,
+        372.0923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 140
+    },
+    "fc_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        690.0,
+        165.09999999999997
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "ma_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        730.8076118445749,
+        353.70761184457484
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 50
+    },
+    "mb_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        874.1923881554251,
+        372.0923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 60
+    },
+    "fc_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        865.0,
+        165.09999999999997
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "ma_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        30.807611844574886,
+        282.90761184457483
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "mb_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        174.29238815542507,
+        301.2923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 145
+    },
+    "fc_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        165.09999999999997,
+        165.09999999999997
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 250
+    },
+    "ma_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        205.8076118445749,
+        282.90761184457483
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 55
+    },
+    "mb_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        349.19238815542514,
+        301.2923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 140
+    },
+    "fc_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        340.0,
+        165.09999999999997
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 250
+    },
+    "ma_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        380.80761184457486,
+        282.90761184457483
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 50
+    },
+    "mb_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        524.1923881554251,
+        301.2923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "fc_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        515.0,
+        165.09999999999997
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 250
+    },
+    "wm_fold": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        340.80761184457486,
+        584.1923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "ma_WM": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        409.8919258662565,
+        583.4350342415717
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "mb_WM": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        388.43503424157166,
+        440.1080741337435
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 15
+    },
+    "fc_WM": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        225.0,
+        450.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 10
+    }
+  },
+  "status": "conditional mechanical layout review; NOT released for assembly",
+  "limits": [
+    "AOM and ELL15/CP33B mechanical CAD, connector directions, exact PBS mounts and laser clamps remain unverified.",
+    "Floor checks use 32 mm diameter pedestal allowances, rectangular narrow bases and estimated optical-to-post offsets; fork directions are candidates, not a complete 1-inch-grid screw map.",
+    "Tool allowances are designer assumptions: mirror 34 mm insertion; FC side 29 mm, front 18 mm; connector and boot 55 mm; bend corridor 75 mm. WM FiberPort horizontal adjuster must be clocked away from laser, with the other XY adjuster accessible vertically.",
+    "RF cable exit must be checked: rightward horizontal EIT SMA routing may meet the EIT fiber waveplates; left/upward routing is only a proposal.",
+    "397 nm waveplate cell dimensions, fiber MFD and single-mode/PM performance, ellipticity and available optical power must be measured.",
+    "The ELL15 rescue aperture and off-axis diffraction orders are not ray traced. Coupling both 0/0 and +1/+1 into the same SM fiber is not verified."
+  ]
+}

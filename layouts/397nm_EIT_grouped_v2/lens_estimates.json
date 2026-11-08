@@ -1,0 +1,106 @@
+{
+  "assumptions": {
+    "wavelength_nm": 397,
+    "diameter_1e2_at_each_LF_mm": 1.0,
+    "M2": 1.0,
+    "wavefront": "locally flat; not measured",
+    "AOM_diameter_definition": "provisionally interpreted as 1/e2"
+  },
+  "silica_n397": 1.4704474332726676,
+  "LA4380_A": {
+    "efl397_mm": 97.779255973406,
+    "lens_to_waist_mm": 97.54097914092299,
+    "waist_diameter_um": 49.36481854298761,
+    "rayleigh_mm": 4.820970394743268,
+    "input_diameter_mm": 1.0
+  },
+  "LA4102_A": {
+    "efl397_mm": 195.558511946812,
+    "lens_to_waist_mm": 193.66613182689213,
+    "waist_diameter_um": 98.3707146568155,
+    "rayleigh_mm": 19.14392691615253,
+    "input_diameter_mm": 1.0
+  },
+  "ideal_required_focal_length_mm": {
+    "AOM_diameter_100um": 197.8332905283245,
+    "AOM_diameter_50um": 98.91664526416226
+  },
+  "cat_eye_round_trip_q_error_mm": [
+    1.4238583238573986e-14,
+    1.4210854715202004e-14
+  ],
+  "sensitivity": [
+    {
+      "input_diameter_mm": 0.8,
+      "LA4102_A": {
+        "efl397_mm": 195.558511946812,
+        "lens_to_waist_mm": 191.0019984399545,
+        "waist_diameter_um": 122.11470257164916,
+        "rayleigh_mm": 29.50090143925133,
+        "input_diameter_mm": 0.8
+      },
+      "LA4380_A": {
+        "efl397_mm": 97.779255973406,
+        "lens_to_waist_mm": 97.19956162592982,
+        "waist_diameter_um": 61.59793535250712,
+        "rayleigh_mm": 7.506399699703777,
+        "input_diameter_mm": 0.8
+      }
+    },
+    {
+      "input_diameter_mm": 1.0,
+      "LA4102_A": {
+        "efl397_mm": 195.558511946812,
+        "lens_to_waist_mm": 193.66613182689213,
+        "waist_diameter_um": 98.3707146568155,
+        "rayleigh_mm": 19.14392691615253,
+        "input_diameter_mm": 1.0
+      },
+      "LA4380_A": {
+        "efl397_mm": 97.779255973406,
+        "lens_to_waist_mm": 97.54097914092299,
+        "waist_diameter_um": 49.36481854298761,
+        "rayleigh_mm": 4.820970394743268,
+        "input_diameter_mm": 1.0
+      }
+    },
+    {
+      "input_diameter_mm": 1.2,
+      "LA4102_A": {
+        "efl397_mm": 195.558511946812,
+        "lens_to_waist_mm": 194.64131049290987,
+        "waist_diameter_um": 82.18172470112758,
+        "rayleigh_mm": 13.361335748102015,
+        "input_diameter_mm": 1.2
+      },
+      "LA4380_A": {
+        "efl397_mm": 97.779255973406,
+        "lens_to_waist_mm": 97.66420107191757,
+        "waist_diameter_um": 41.16332465619402,
+        "rayleigh_mm": 3.3521254501098556,
+        "input_diameter_mm": 1.2
+      }
+    }
+  ],
+  "lens_quantities": {
+    "LA4102-A": 2,
+    "LA4380-A": 8
+  },
+  "not_included": [
+    "existing cylindrical shaping lenses",
+    "future fiber coupling lenses",
+    "existing ion focusing lens"
+  ],
+  "limitations": [
+    "Local beam diameter/curvature and M2 are provisional; measure each LF input",
+    "Thin-lens principal-plane model; no crystal plate, aberration, clipping, or diffraction-efficiency simulation",
+    "Mechanical mount centers do not define true focal distances"
+  ],
+  "sources": {
+    "catalog": "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=6508&pn=LA4148-A",
+    "LA4380_A": "https://www.thorlabs.com/item/LA4380-A",
+    "LA4102_A": "https://www.thorlabs.com/item/LA4102-A",
+    "Gaussian_and_cat_eye": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50095",
+    "silica_coefficients": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-97fe67e685005a62e1b3637eea0f17aa/pdf/GOVPUB-C13-97fe67e685005a62e1b3637eea0f17aa.pdf"
+  }
+}

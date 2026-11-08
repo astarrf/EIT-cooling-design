@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-07",
+  "board_mm": [
+    914.4,
+    609.6
+  ],
+  "components": 93,
+  "beam_segments": 92,
+  "source_v3_unchanged": true,
+  "source_v3_sha256": "e1d4ef98f9828113fedec9a27d6f60658bd030b5e63ad863ba9befa3231282c4",
+  "laser_body_mm": [
+    240,
+    90
+  ],
+  "laser_service_envelope_mm": [
+    295,
+    120
+  ],
+  "group_paths_independent": true,
+  "cylindrical_lenses": 0,
+  "AOM_models": {
+    "Brimrose TEM-110-25-397": 2,
+    "Brimrose TEM-200-50-397": 3
+  },
+  "fiber_launches": 6,
+  "DP_columns_mm": {
+    "E1": 100.0,
+    "E2": 275.0,
+    "E3": 450.0,
+    "D": 625.0,
+    "P": 800.0
+  },
+  "distance_from_front_long_edge_mm": {
+    "retro": 30.0,
+    "cat_lens": 127.779255973406,
+    "AOM": 225.558511946812
+  },
+  "fiber_walks": {
+    "E1": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 100.0
+    },
+    "E2": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 100.0
+    },
+    "E3": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 100.0
+    },
+    "D": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 100.0
+    },
+    "P": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 100.0
+    },
+    "WM": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 175.0
+    }
+  },
+  "preserved_optical_distances": {
+    "E1": {
+      "LF_AOM_mm": 97.54097914092299,
+      "AOM_LC_mm": 97.779255973406,
+      "LC_retro_mm": 97.779255973406
+    },
+    "E2": {
+      "LF_AOM_mm": 97.54097914092299,
+      "AOM_LC_mm": 97.779255973406,
+      "LC_retro_mm": 97.779255973406
+    },
+    "E3": {
+      "LF_AOM_mm": 97.54097914092299,
+      "AOM_LC_mm": 97.779255973406,
+      "LC_retro_mm": 97.779255973406
+    },
+    "D": {
+      "LF_AOM_mm": 193.6661318268921,
+      "AOM_LC_mm": 97.779255973406,
+      "LC_retro_mm": 97.779255973406
+    },
+    "P": {
+      "LF_AOM_mm": 193.6661318268921,
+      "AOM_LC_mm": 97.779255973406,
+      "LC_retro_mm": 97.779255973406
+    }
+  },
+  "serialization_round_trip": "passed",
+  "repository_clearance_issues": [],
+  "app_overlap_components": [],
+  "conservative_envelope_issues": [],
+  "limitations": [
+    "2D proxies only; exact post bases, RF plugs and tool access require actual mechanical data",
+    "Laser output height/offset, local 1 mm beam assumption, polarization and fiber coupling remain to be measured",
+    "Diffraction-order separation and ELL15 rescue alignment are not ray traced"
+  ]
+}

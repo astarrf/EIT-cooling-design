@@ -1,0 +1,39 @@
+# Local environments and dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.uv-cache/
+.runtime-cache/
+.render-cache/
+.pytest_cache/
+
+# Local logs, temporary previews, and sync transport files
+logs/
+verification/tmp/
+verification/smoke/
+.github-sync/
+*.lnk
+*.inspect.ndjson
+~$*
+.DS_Store
+Thumbs.db
+
+# Credentials and workstation-only configuration
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+Optical-Layout-Designer/web/config.json
+
+# Workbook authoring previews: keep the final budget review images only
+outputs/*/bom_work/*.png
+!outputs/*/bom_work/budget_summary.png
+!outputs/*/bom_work/budget_price_gaps.png
+!outputs/*/bom_work/budget_open_scope.png
+outputs/*/bom_work/*.ndjson

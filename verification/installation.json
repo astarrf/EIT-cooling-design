@@ -1,0 +1,25 @@
+{
+  "installation_date": "2026-11-04",
+  "source_url": "https://github.com/FrankLyu/Optical-Layout-Designer",
+  "source_commit": "64c6f3eafc1e6cfa8da487355f51d857f1c45b4d",
+  "install_directory": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\Optical-Layout-Designer",
+  "environment_directory": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\Optical-Layout-Designer\\.venv",
+  "python_version": "3.13.7",
+  "checks": {
+    "dependency_compatibility": "passed: 54 packages",
+    "upstream_smoke": "passed",
+    "upstream_3d": "passed",
+    "desktop_layout_display": "observed working",
+    "desktop_3d_display": "observed working",
+    "upstream_embedded_web": "passed in normal Windows execution",
+    "launcher_syntax": "passed",
+    "live_web_at_last_check": "not running: application window had closed"
+  },
+  "launchers": [
+    "Optical Layout Designer.lnk",
+    "Optical Layout Designer - Demo.lnk",
+    "Start Optical Layout Designer.cmd",
+    "Open Demo.cmd"
+  ],
+  "trial_copy_saved": false
+}
