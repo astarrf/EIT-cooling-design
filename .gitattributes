@@ -12,3 +12,11 @@
 *.xlsx binary
 *.png binary
 *.pdf binary
+*.step -text
+*.glb binary
+*.zmx -text
+*.zar binary
+# These delivered snapshots have recorded SHA-256 checksums. Preserve their
+# original bytes, including generated HTML and manufacturer reference files.
+outputs/397nm_DP_3d_gaussian_2026-11-11/** -text
+outputs/397nm_EIT_3d_gaussian_2026-11-12/** -text

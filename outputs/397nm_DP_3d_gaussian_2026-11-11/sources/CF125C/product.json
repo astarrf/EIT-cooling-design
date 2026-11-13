@@ -1,0 +1,111 @@
+{
+  "id": "8d00c5ce-f2a1-4e8f-af4e-fb0e1c1abf15",
+  "code": "CF125C",
+  "name": "CF125C",
+  "assets": [
+    {
+      "id": "41117983-b713-43c8-8938-0c926e273d1b",
+      "name": "CF125C-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.pdf?v=0929060100",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.pdf?v=0929060100"
+    },
+    {
+      "id": "f72b9bde-a749-43fd-bdc8-260dde5f44c7",
+      "name": "CF125C-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.dxf?v=0929060059",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.dxf?v=0929060059"
+    },
+    {
+      "id": "b043c7a7-8433-4b87-a233-6c22412d3b99",
+      "name": "CF125C-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.sldprt?v=0929060100",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.sldprt?v=0929060100"
+    },
+    {
+      "id": "ee016566-e09b-4d9c-810e-b5ffdc72f79d",
+      "name": "CF125C-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.html?v=0929060100",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.html?v=0929060100"
+    },
+    {
+      "id": "33d3448a-0e2f-4c7e-b200-f48085c2d769",
+      "name": "CF125C-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.step?v=0929060100",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.step?v=0929060100"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/cf125c"
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Clamping Forks for Pedestal Posts"
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/clamping-forks-for-pedestal-posts"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "Clamping Fork for &#216;1.25\" Pedestal Bases, 1.24\" Counterbored Slot, 1/4\"-20 Captive Screw"
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Clamping Forks for Pedestal Posts\",\"/clamping-forks-for-pedestal-posts\"],[\"Bases / Table Clamps\",\"/bases-table-clamps\"],[\"Optical Post Assemblies\",\"/optical-post-assemblies\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"CF125C\",\"/item/cf125c\"]]"
+    }
+  ]
+}

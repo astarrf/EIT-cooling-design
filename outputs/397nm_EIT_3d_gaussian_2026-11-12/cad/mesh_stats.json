@@ -1,0 +1,150 @@
+{
+  "MIRROR_DISC_12p7": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "WAVEPLATE_DISC_12p7": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "PBS_397_PENDING": {
+    "vertices": 24,
+    "triangles": 12
+  },
+  "POLARIS-K05S1": {
+    "vertices": 73199,
+    "triangles": 78428
+  },
+  "PAF2A-5A": {
+    "vertices": 72582,
+    "triangles": 89043
+  },
+  "PM INPUT_L": {
+    "vertices": 1010,
+    "triangles": 980
+  },
+  "RSP05": {
+    "vertices": 32290,
+    "triangles": 28718
+  },
+  "BSH05": {
+    "vertices": 13265,
+    "triangles": 12536
+  },
+  "LMR05": {
+    "vertices": 4676,
+    "triangles": 4222
+  },
+  "LA4327-A": {
+    "vertices": 948,
+    "triangles": 1022
+  },
+  "AOM-E1_TEM200": {
+    "vertices": 470,
+    "triangles": 440
+  },
+  "AOM-E1_SMA": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "AOM-E1_WASHER_0": {
+    "vertices": 260,
+    "triangles": 256
+  },
+  "AOM-E1_WASHER_1": {
+    "vertices": 260,
+    "triangles": 256
+  },
+  "AOM-E1_CARRIER": {
+    "vertices": 572,
+    "triangles": 556
+  },
+  "SEL-E1_APERTURE": {
+    "vertices": 330,
+    "triangles": 308
+  },
+  "PM OUT E1_L": {
+    "vertices": 1010,
+    "triangles": 980
+  },
+  "AOM-E2_TEM200": {
+    "vertices": 470,
+    "triangles": 440
+  },
+  "AOM-E2_SMA": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "AOM-E2_WASHER_0": {
+    "vertices": 260,
+    "triangles": 256
+  },
+  "AOM-E2_WASHER_1": {
+    "vertices": 260,
+    "triangles": 256
+  },
+  "AOM-E2_CARRIER": {
+    "vertices": 572,
+    "triangles": 556
+  },
+  "SEL-E2_APERTURE": {
+    "vertices": 330,
+    "triangles": 308
+  },
+  "PM OUT E2_L": {
+    "vertices": 1010,
+    "triangles": 980
+  },
+  "AOM-E3_TEM200": {
+    "vertices": 470,
+    "triangles": 440
+  },
+  "AOM-E3_SMA": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "AOM-E3_WASHER_0": {
+    "vertices": 260,
+    "triangles": 256
+  },
+  "AOM-E3_WASHER_1": {
+    "vertices": 260,
+    "triangles": 256
+  },
+  "AOM-E3_CARRIER": {
+    "vertices": 572,
+    "triangles": 556
+  },
+  "SEL-E3_APERTURE": {
+    "vertices": 330,
+    "triangles": 308
+  },
+  "PM OUT E3_L": {
+    "vertices": 1010,
+    "triangles": 980
+  },
+  "BUS_DUMP": {
+    "vertices": 24,
+    "triangles": 12
+  },
+  "EIT_BASEPLATE": {
+    "vertices": 7552,
+    "triangles": 7300
+  },
+  "BOARD_FOOT_0": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "BOARD_FOOT_1": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "BOARD_FOOT_2": {
+    "vertices": 130,
+    "triangles": 124
+  },
+  "BOARD_FOOT_3": {
+    "vertices": 130,
+    "triangles": 124
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "date": "2026-11-10",
+  "wavelength_nm": 397,
+  "M_squared": 1,
+  "fiber_model_user_reported": "PMC-AFC/AFC",
+  "mfd_um_user_reported": 3.3,
+  "mfd_wavelength_status": "Assumed to apply at 397 nm; exact cable-specific wavelength specification not independently verified",
+  "diameter_convention": "intensity 1/e^2; radius is half the quoted diameter",
+  "ideal_collimator_efl_for_1mm_mm": 6.528498587434709,
+  "recommendation": "For the least optical change, 60FC-SF-4-M6.2-01 is the best-matched evaluated candidate. It is outside the previous Thorlabs brand preference and is offered as an alternative, not substituted into the approved BOM. For an all-Thorlabs compact redesign, use PAF2A-5A with LA4874-A and LA4725-A as the design starting combination.",
+  "connector_status": "Not confirmed. The exact PMC-AFC/AFC cable datasheet was not located. TOPTICA lists FC/AFC separately from FC/APC in other product sheets; those sheets do not prove either compatibility or incompatibility for this cable. Confirm key width, ferrule seating/length, 8-degree polish orientation, and PM-axis orientation with the supplier before ordering.",
+  "candidates": [
+    {
+      "model": "60FC-SF-4-M6.2-01",
+      "nominal_efl_mm": 6.2,
+      "use": "Preferred optical match retaining 200/100 mm class focusing lenses; non-Thorlabs alternative",
+      "near_output_waist_diameter_mm": 0.9496823683064028,
+      "output_rayleigh_mm": 1784.2517222726358,
+      "waist_after_collimator_mm": 6.200000000020705,
+      "branch_diagnostic_old_source_location": [
+        {
+          "channel": "D",
+          "nominal_focus_mm": 200,
+          "source_to_focus_lens_mm": 445.7753562262959,
+          "current_lens_to_aom_mm": 193.6661318268921,
+          "waist_diameter_with_existing_lens_position_um": 103.12762924581146,
+          "waist_shift_downstream_of_existing_aom_mm": 4.7698654914658505,
+          "diameter_at_existing_aom_um": 105.74450404438922,
+          "adjusted_lens_to_aom_mm": 198.38236748922566,
+          "move_lens_upstream_mm": 4.71623566233356,
+          "adjusted_waist_at_aom_diameter_um": 103.16389042258527
+        },
+        {
+          "channel": "P",
+          "nominal_focus_mm": 200,
+          "source_to_focus_lens_mm": 620.7753562262959,
+          "current_lens_to_aom_mm": 193.6661318268921,
+          "waist_diameter_with_existing_lens_position_um": 101.33086194052537,
+          "waist_shift_downstream_of_existing_aom_mm": 6.662817566518186,
+          "diameter_at_existing_aom_um": 106.64246940773072,
+          "adjusted_lens_to_aom_mm": 200.2615393164146,
+          "move_lens_upstream_mm": 6.5954074895225006,
+          "adjusted_waist_at_aom_diameter_um": 101.41367308636782
+        },
+        {
+          "channel": "E3",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 526.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 50.64065835601169,
+          "waist_shift_downstream_of_existing_aom_mm": 1.4408221354859876,
+          "diameter_at_existing_aom_um": 52.64324206208988,
+          "adjusted_lens_to_aom_mm": 98.97814749457814,
+          "move_lens_upstream_mm": 1.437168353655153,
+          "adjusted_waist_at_aom_diameter_um": 50.64979936255846
+        },
+        {
+          "channel": "E2",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 701.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 49.34671115156465,
+          "waist_shift_downstream_of_existing_aom_mm": 1.8526490201531658,
+          "diameter_at_existing_aom_um": 52.87000763833933,
+          "adjusted_lens_to_aom_mm": 99.38964064082168,
+          "move_lens_upstream_mm": 1.8486614998986965,
+          "adjusted_waist_at_aom_diameter_um": 49.3620982600266
+        },
+        {
+          "channel": "E1",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 876.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 47.75556387343765,
+          "waist_shift_downstream_of_existing_aom_mm": 2.1927353353015775,
+          "diameter_at_existing_aom_um": 53.096775081817746,
+          "adjusted_lens_to_aom_mm": 99.72992264477924,
+          "move_lens_upstream_mm": 2.188943503856251,
+          "adjusted_waist_at_aom_diameter_um": 47.77691728799444
+        }
+      ]
+    },
+    {
+      "model": "PAF2A-7A",
+      "nominal_efl_mm": 7.5,
+      "use": "Thorlabs larger-beam alternative; not a direct 1 mm replacement",
+      "near_output_waist_diameter_mm": 1.1488093164996809,
+      "output_rayleigh_mm": 2610.9302647720024,
+      "waist_after_collimator_mm": 7.499999999997431,
+      "branch_diagnostic_old_source_location": [
+        {
+          "channel": "D",
+          "nominal_focus_mm": 200,
+          "source_to_focus_lens_mm": 445.7753562262959,
+          "current_lens_to_aom_mm": 193.6661318268921,
+          "waist_diameter_with_existing_lens_position_um": 85.67633841489264,
+          "waist_shift_downstream_of_existing_aom_mm": 3.2423553946307777,
+          "diameter_at_existing_aom_um": 87.78591695579773,
+          "adjusted_lens_to_aom_mm": 196.89085284449118,
+          "move_lens_upstream_mm": 3.22472101759908,
+          "adjusted_waist_at_aom_diameter_um": 85.68602798372454
+        },
+        {
+          "channel": "P",
+          "nominal_focus_mm": 200,
+          "source_to_focus_lens_mm": 620.7753562262959,
+          "current_lens_to_aom_mm": 193.6661318268921,
+          "waist_diameter_with_existing_lens_position_um": 84.96522751092763,
+          "waist_shift_downstream_of_existing_aom_mm": 4.177287181534723,
+          "diameter_at_existing_aom_um": 88.52508199977362,
+          "adjusted_lens_to_aom_mm": 197.82180582122533,
+          "move_lens_upstream_mm": 4.1556739943332275,
+          "adjusted_waist_at_aom_diameter_um": 84.98622624313118
+        },
+        {
+          "channel": "E3",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 526.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 42.472660757917936,
+          "waist_shift_downstream_of_existing_aom_mm": 0.8145727384323038,
+          "diameter_at_existing_aom_um": 43.564989881318745,
+          "adjusted_lens_to_aom_mm": 98.35449627889409,
+          "move_lens_upstream_mm": 0.8135171379711039,
+          "adjusted_waist_at_aom_diameter_um": 42.474741608904445
+        },
+        {
+          "channel": "E2",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 701.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 41.941781393772935,
+          "waist_shift_downstream_of_existing_aom_mm": 1.0335138111262552,
+          "diameter_at_existing_aom_um": 43.75224388680221,
+          "adjusted_lens_to_aom_mm": 98.5732532625305,
+          "move_lens_upstream_mm": 1.0322741216075144,
+          "adjusted_waist_at_aom_diameter_um": 41.94537992305784
+        },
+        {
+          "channel": "E1",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 876.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 41.258794677966335,
+          "waist_shift_downstream_of_existing_aom_mm": 1.233547846835748,
+          "diameter_at_existing_aom_um": 43.939501187052365,
+          "adjusted_lens_to_aom_mm": 98.7731924108675,
+          "move_lens_upstream_mm": 1.2322132699445092,
+          "adjusted_waist_at_aom_diameter_um": 41.26408384056927
+        }
+      ]
+    },
+    {
+      "model": "PAF2A-5A",
+      "nominal_efl_mm": 4.6,
+      "use": "Thorlabs compact-redesign candidate, paired with 150/75 mm class focusing lenses",
+      "near_output_waist_diameter_mm": 0.7046030474531376,
+      "output_rayleigh_mm": 982.1739449346766,
+      "waist_after_collimator_mm": 4.599999999995048,
+      "branch_diagnostic_old_source_location": [
+        {
+          "channel": "D",
+          "nominal_focus_mm": 200,
+          "source_to_focus_lens_mm": 445.7753562262959,
+          "current_lens_to_aom_mm": 193.6661318268921,
+          "waist_diameter_with_existing_lens_position_um": 136.1008161390845,
+          "waist_shift_downstream_of_existing_aom_mm": 11.056495990955028,
+          "diameter_at_existing_aom_um": 142.1606640763584,
+          "adjusted_lens_to_aom_mm": 204.36754623395137,
+          "move_lens_upstream_mm": 10.701414407059275,
+          "adjusted_waist_at_aom_diameter_um": 136.4435139737978
+        },
+        {
+          "channel": "P",
+          "nominal_focus_mm": 200,
+          "source_to_focus_lens_mm": 620.7753562262959,
+          "current_lens_to_aom_mm": 193.6661318268921,
+          "waist_diameter_with_existing_lens_position_um": 128.96363590365144,
+          "waist_shift_downstream_of_existing_aom_mm": 15.983066990582103,
+          "diameter_at_existing_aom_um": 143.37413662976022,
+          "adjusted_lens_to_aom_mm": 209.2810673390889,
+          "move_lens_upstream_mm": 15.614935512196809,
+          "adjusted_waist_at_aom_diameter_um": 129.6980595242368
+        },
+        {
+          "channel": "E3",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 526.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 64.38882671503865,
+          "waist_shift_downstream_of_existing_aom_mm": 3.783400796414341,
+          "diameter_at_existing_aom_um": 70.90892797034991,
+          "adjusted_lens_to_aom_mm": 101.30275185697604,
+          "move_lens_upstream_mm": 3.761772716053059,
+          "adjusted_waist_at_aom_diameter_um": 64.47842885202049
+        },
+        {
+          "channel": "E2",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 701.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 59.87317165363465,
+          "waist_shift_downstream_of_existing_aom_mm": 4.567201997461822,
+          "diameter_at_existing_aom_um": 71.21477370782338,
+          "adjusted_lens_to_aom_mm": 102.09302694359158,
+          "move_lens_upstream_mm": 4.552047802668596,
+          "adjusted_waist_at_aom_diameter_um": 59.99648608424203
+        },
+        {
+          "channel": "E1",
+          "nominal_focus_mm": 100,
+          "source_to_focus_lens_mm": 876.900508912265,
+          "current_lens_to_aom_mm": 97.54097914092299,
+          "waist_diameter_with_existing_lens_position_um": 55.08034914377206,
+          "waist_shift_downstream_of_existing_aom_mm": 4.971289577636298,
+          "diameter_at_existing_aom_um": 71.52062020933553,
+          "adjusted_lens_to_aom_mm": 102.50508620019448,
+          "move_lens_upstream_mm": 4.964107059271498,
+          "adjusted_waist_at_aom_diameter_um": 55.21577057690412
+        }
+      ]
+    }
+  ],
+  "compact_local_mode_matched_scenarios": [
+    {
+      "case": "Current baseline",
+      "local_diameter_mm": 1.0,
+      "nominal_cat_mm": 100,
+      "DP": {
+        "waist_diameter_um": 98.3707146568155,
+        "lens_to_waist_mm": 193.66613182689213,
+        "waist_rayleigh_mm": 19.14392691615253,
+        "diameter_at_lens_mm": 1.0,
+        "curvature_at_lens_mm": null,
+        "nominal_focus_mm": 200,
+        "core_length_mm": 389.2246437737041,
+        "saved_percent": 0.0
+      },
+      "EIT": {
+        "waist_diameter_um": 49.36481854298761,
+        "lens_to_waist_mm": 97.54097914092299,
+        "waist_rayleigh_mm": 4.820970394743268,
+        "diameter_at_lens_mm": 1.0,
+        "curvature_at_lens_mm": null,
+        "nominal_focus_mm": 100,
+        "core_length_mm": 293.099491087735,
+        "saved_percent": 0.0
+      }
+    },
+    {
+      "case": "Compact Thorlabs, 75 mm cats",
+      "local_diameter_mm": 0.7046030474531376,
+      "nominal_cat_mm": 75,
+      "DP": {
+        "waist_diameter_um": 104.06506920576972,
+        "lens_to_waist_mm": 143.46955492290118,
+        "waist_rayleigh_mm": 21.42443261839428,
+        "diameter_at_lens_mm": 0.7046030474531376,
+        "curvature_at_lens_mm": null,
+        "nominal_focus_mm": 150,
+        "core_length_mm": 290.13843888301017,
+        "saved_percent": 25.457330740933973
+      },
+      "EIT": {
+        "waist_diameter_um": 52.46345428149656,
+        "lens_to_waist_mm": 72.92787442224352,
+        "waist_rayleigh_mm": 5.4451912546941115,
+        "diameter_at_lens_mm": 0.7046030474531376,
+        "curvature_at_lens_mm": null,
+        "nominal_focus_mm": 75,
+        "core_length_mm": 219.5967583823525,
+        "saved_percent": 25.077741497470058
+      }
+    },
+    {
+      "case": "Compact Thorlabs, 100 mm cats",
+      "local_diameter_mm": 0.7046030474531376,
+      "nominal_cat_mm": 100,
+      "DP": {
+        "waist_diameter_um": 104.06506920576972,
+        "lens_to_waist_mm": 143.46955492290118,
+        "waist_rayleigh_mm": 21.42443261839428,
+        "diameter_at_lens_mm": 0.7046030474531376,
+        "curvature_at_lens_mm": null,
+        "nominal_focus_mm": 150,
+        "core_length_mm": 339.02806686971314,
+        "saved_percent": 12.896556707538622
+      },
+      "EIT": {
+        "waist_diameter_um": 52.46345428149656,
+        "lens_to_waist_mm": 72.92787442224352,
+        "waist_rayleigh_mm": 5.4451912546941115,
+        "diameter_at_lens_mm": 0.7046030474531376,
+        "curvature_at_lens_mm": null,
+        "nominal_focus_mm": 75,
+        "core_length_mm": 268.4863863690555,
+        "saved_percent": 8.397525573086693
+      }
+    }
+  ],
+  "compact_models": {
+    "input_collimator": "PAF2A-5A, quantity 1",
+    "dp_focus": "LA4874-A, quantity 2",
+    "eit_focus": "LA4725-A, quantity 3",
+    "cat_eye": "Retain LA4380-A initially; LA4725-A is the 75 mm class alternative after mechanical redesign"
+  },
+  "assumptions_and_limits": [
+    "Collimator catalog EFL is treated as its 397 nm EFL for estimates. Exact wavelength-dependent EFL and actual output q must be verified.",
+    "The collimator principal plane is placed at the saved old laser output position. The new fiber-output location is not yet fixed.",
+    "Thin-lens Gaussian propagation uses saved 2-D geometric path lengths and all-air propagation. PBS, waveplate, and AOM crystal refractive propagation, aberrations and mechanical principal-plane offsets are neglected.",
+    "The small lens shifts are 1-D optical starting values, not a mechanical clearance approval.",
+    "Compact rows assume the stated diameter and flat wavefront locally at every focusing lens. A single common collimator does not establish those conditions along all five unequal paths.",
+    "The source beam for PAF2A-5A has a Rayleigh range near 0.98 m. The current 0.45-0.88 m distribution paths require a new propagation review for a compact layout.",
+    "75 mm class cats require relocation of the QWP/selector hardware. Retain the Doppler 100 mm cat until ELL15 clearance is redesigned.",
+    "AOM target diameters 100/50 um are inherited design targets, not newly confirmed vendor acceptance tolerances or measured diffraction-efficiency optima.",
+    "This study concerns the common input fiber only. The six outgoing-fiber couplers require their own MFD and mode-matching specifications."
+  ],
+  "verification": {
+    "source_q_closed_form_max_error_mm": 2.0706463730871323e-11,
+    "waist_recenter_max_real_q_residual_mm": 2.842170943040401e-14,
+    "layout_and_bom_unchanged": true,
+    "protected_hashes_before": {
+      "layouts\\397nm_schemeB_mechanical_v5\\397nm_schemeB_Thorlabs_v5.json": "f9a387de550ce4ea23c2ca76ca96a6d8cbf4f442acc37959a99984cc1de37361",
+      "outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_Scheme_B_v5_BOM_EN.xlsx": "a2ed635fe0a7a5e006474c2d10c6e84198074c0beb6bb5b5a4abfc0f92f00060"
+    },
+    "protected_hashes_after": {
+      "layouts\\397nm_schemeB_mechanical_v5\\397nm_schemeB_Thorlabs_v5.json": "f9a387de550ce4ea23c2ca76ca96a6d8cbf4f442acc37959a99984cc1de37361",
+      "outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_Scheme_B_v5_BOM_EN.xlsx": "a2ed635fe0a7a5e006474c2d10c6e84198074c0beb6bb5b5a4abfc0f92f00060"
+    }
+  },
+  "sources": [
+    {
+      "title": "S+K 60FC-SF-4-M6.2-01 official specification",
+      "url": "https://www.sukhamburg.com/products/details/60FC-SF-4-M6_2-01"
+    },
+    {
+      "title": "Thorlabs PAF2 official user guide, Rev P, hosted mirror; PDF page 9",
+      "url": "https://manuals.plus/m/c6ad7bec3b9f8907207a6ce4ee57530e41b71b79d10b31423cc3b553c9f51ba9_optim.pdf"
+    },
+    {
+      "title": "Thorlabs UV fused-silica lenses, 350-700 nm; curvature and model table",
+      "url": "https://www.thorlabs.de/newgrouppage9.cfm?objectgroup_id=6508&pn=LA4148-A"
+    },
+    {
+      "title": "TOPTICA official iChrome CLE sheet distinguishes FC/AFC and FC/APC; not a datasheet for the user's exact cable",
+      "url": "https://www.toptica.com/downloads/pif/product-info_TOPTICA_iChrome-CLE_en.pdf"
+    }
+  ]
+}

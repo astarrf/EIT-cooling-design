@@ -1,0 +1,111 @@
+{
+  "id": "98113c7c-e5c6-47cc-b541-089614a4e744",
+  "code": "PH082E",
+  "name": "PH082E",
+  "assets": [
+    {
+      "id": "52cf9501-2461-466d-952a-606e30c66b19",
+      "name": "23767-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.pdf?v=0116020912",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.pdf?v=0116020912"
+    },
+    {
+      "id": "ea98d6f4-717f-4393-a81c-1990cb4a2833",
+      "name": "23767-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.dxf?v=0116020912",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.dxf?v=0116020912"
+    },
+    {
+      "id": "448e71d4-d86c-479b-984e-a30fac0c6eb2",
+      "name": "23767-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.sldprt?v=0116020913",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.sldprt?v=0116020913"
+    },
+    {
+      "id": "cc12f016-7a28-404d-b20c-5ed95248e588",
+      "name": "23767-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.html?v=0116020913",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.html?v=0116020913"
+    },
+    {
+      "id": "b68009d9-8eef-4cb8-834d-6cc57e2de2fb",
+      "name": "23767-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.step?v=0116020914",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.step?v=0116020914"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/ph082e"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"\\u00D81/2\\u0022 Post Holders\",\"/half-inch-post-holders\"],[\"\\u00D81/2\\u0022 Optical Post Assemblies\",\"/half-inch-optical-post-assemblies\"],[\"Optical Post Assemblies\",\"/optical-post-assemblies\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"PH082E\",\"/item/ph082e\"]]"
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/half-inch-post-holders"
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "Ø1/2\" Pedestal Post Holder, Spring-Loaded Hex-Locking Thumbscrew, L=1.00\""
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Ø1/2\" Post Holders"
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    }
+  ]
+}

@@ -1,35 +1,45 @@
 # 397 nm EIT Cooling Optical Design
 
-Optical layouts and procurement planning for five 397 nm double-pass AOM channels: Doppler cooling/readout, optical pumping, and three EIT channels. The current working design is **Scheme B, mechanical review v5**, on a **36 × 24 in breadboard**.
+Optical layouts, mechanical assemblies and Gaussian propagation studies for five 397 nm double-pass AOM channels: Doppler cooling/readout, optical pumping, and three EIT channels.
+
+**Current design snapshot: 2026-11-13.** The project now has two independent, fiber-fed AOM boards. The final combined layout on the original 36 × 24 in platform is preserved separately as **compact V6**. The older V5 procurement workbook remains available as a historical estimate.
 
 ## Start here
 
 | Deliverable | File |
 | --- | --- |
-| Current editable Scheme B layout | [397nm_schemeB_Thorlabs_v5.json](layouts/397nm_schemeB_mechanical_v5/397nm_schemeB_Thorlabs_v5.json) |
-| Current layout and mechanical allowances | [Mechanical review PNG](layouts/397nm_schemeB_mechanical_v5/397nm_schemeB_mechanical_review.png) · [SVG](layouts/397nm_schemeB_mechanical_v5/397nm_schemeB_mechanical_review.svg) |
-| English BOM with reference prices and Budget Review | [397nm_Scheme_B_v5_BOM_EN.xlsx](outputs/01a1aac9-cce6-7050-be04-70d37f5289dc/397nm_Scheme_B_v5_BOM_EN.xlsx) |
-| Hardware selections | [hardware_selection.json](layouts/397nm_schemeB_mechanical_v5/hardware_selection.json) |
-| Detailed mechanical review, Chinese | [HTML report](layouts/397nm_schemeB_mechanical_v5/方案B_Thorlabs选型与安装审查.html) |
+| New Doppler + Pumping board, edge ports V3 | [Files and reproduction guide](outputs/397nm_DP_3d_gaussian_2026-11-11/README.md) · [Review HTML](outputs/397nm_DP_3d_gaussian_2026-11-11/index.html) · [STEP](outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_edge_ports.step) |
+| New independent EIT board, V1 | [Files and reproduction guide](outputs/397nm_EIT_3d_gaussian_2026-11-12/README.md) · [Review HTML](outputs/397nm_EIT_3d_gaussian_2026-11-12/index.html) · [STEP](outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_low_axis_v1.step) |
+| Final original-platform design, compact V6 | [Files and design basis](layouts/397nm_fiber_compact_v6/README.md) · [Editable layout](layouts/397nm_fiber_compact_v6/397nm_fiber_compact_v6.json) · [Review HTML](layouts/397nm_fiber_compact_v6/397nm_fiber_compact_v6_review.html) |
+| Recovered EIT frequency calculation | [Conditions, source records and ray check](outputs/397nm_EIT_3d_gaussian_2026-11-12/frequency_reference.json) |
+| Historical V5 English BOM and Budget Review | [397nm_Scheme_B_v5_BOM_EN.xlsx](outputs/01a1aac9-cce6-7050-be04-70d37f5289dc/397nm_Scheme_B_v5_BOM_EN.xlsx) |
+| Historical V5 hardware selections | [hardware_selection.json](layouts/397nm_schemeB_mechanical_v5/hardware_selection.json) |
+| Historical V5 mechanical review, Chinese | [HTML report](layouts/397nm_schemeB_mechanical_v5/方案B_Thorlabs选型与安装审查.html) |
 | Preserved Scheme A versus Scheme B comparison | [Comparison PNG](layouts/397nm_long_edge_v4/397nm_layout_A_vs_B.png) · [Notes](layouts/397nm_long_edge_v4/两种布局对比.md) |
 | Public reference-price evidence | [price_evidence.json](outputs/01a1aac9-cce6-7050-be04-70d37f5289dc/bom_work/price_evidence.json) |
 
-![Scheme B mechanical review](layouts/397nm_schemeB_mechanical_v5/397nm_schemeB_mechanical_review.png)
+Download or clone the repository to use the offline HTML viewers. GitHub shows their source in its file browser; it does not execute the 3D viewers there. STEP units are mm and GLB units are m. Each board guide links its GLB, interactive viewer, Gaussian overlay, numerical results and verification records.
+
+![Doppler and pumping board V3](outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_3d_isometric.png)
+
+![Independent EIT board V1](outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_isometric.png)
 
 ## Current design basis
 
-- 914.4 × 609.6 mm honeycomb breadboard with imperial 1/4-20 holes.
-- A 240 mm TOPTICA DL pro laser head is included on the board.
-- The first HWP/PBS splits the source into a Doppler/pumping group and a separate EIT group. Five double passes are arranged along the long edge.
+- D/P board: 600 × 450 × 12.7 mm; EIT board: 450 × 450 × 12.7 mm. Both use a 12.7 mm optical axis above the plate with native holders seated directly on the plate or in shallow recesses.
+- The laser and initial fiber launch are off-board in the new architecture. A PM-fiber input feeds D/P; its EIT output supplies the independent EIT board by PM fiber.
+- D/P has five same-edge FiberPorts: input, Doppler output, pumping output, EIT feed and wavemeter output. EIT has one input and three independent outputs. Each port uses a removable L bracket with its fiber connector facing outwards.
 - Two Brimrose TEM-110-25-397 AOMs serve Doppler and pumping; three TEM-200-50-397 AOMs serve EIT.
-- Bare-laser offset: −240 MHz. Initial RF values: 115 MHz Doppler, 120 MHz pumping, approximately 180 MHz EIT. Under the +1/+1 double-pass convention, output offsets are approximately −10, 0, and +120 MHz respectively.
-- Five science fiber-input assemblies plus one wavemeter fiber input are included. Trap-side output collimators are outside this board BOM.
-- Cylindrical lenses are omitted in the current revision. The lens estimate assumes an approximately collimated 1 mm input 1/e² beam diameter, pending measurement.
-- The current layout contains 93 optical positions and 92 drawn beam segments. Return paths follow the editor's double-pass drawing convention.
+- Bare-laser offset: −240 MHz. Nominal RF values: 115 MHz Doppler, 120 MHz pumping, approximately 180 MHz EIT. Under +1/+1 double pass, the output offset from the same common reference is −240 + 2 f_RF MHz.
+- The historical EIT example at 3.5 G and +120 MHz detuning from each addressed transition gives σ⁺ RF ≈183.27 MHz and π RF ≈178.36 MHz. E2 shares E1's value only if it addresses the same transition. The delivered EIT geometry uses the 180 MHz baseline; the recovered-frequency check is recorded separately.
+- New-board Gaussian calculations use surface-based lens prescriptions and each actual free-space route, with documented assumptions for the fibers, FiberPorts and AOM internals. Calculated coupling overlaps are lossless coaxial ceilings, not measured efficiencies.
+- D/P STEP: 89 assembly instances with 44 plate-intersection checks. EIT STEP: 100 instances with 36 plate-intersection checks. Each final model was exported and read back. These nominal checks do not constitute a fabrication release.
 
-Earlier revisions deliberately retain their original assumptions. Use v5 for current work; the older 1200 × 900 mm free-space draft and the 300 mm laser allowance in v3 are historical.
+The original-platform V6 remains a separate design: 914.4 × 609.6 mm with a 240 mm laser-head allowance, 49.8 mm nominal axis, post-mounted hardware, five double passes and six outgoing fiber couplers. Its native application file contains 95 parts and 93 beam segments. It is a 2D layout with allowances and a thin-lens Gaussian model; it does not have the later boards' manufacturer-CAD STEP assemblies. Earlier versions retain their original assumptions.
 
-## Preliminary procurement budget
+## Historical V5 procurement budget
+
+This workbook predates compact V6 and the two independent AOM boards. The quantities and subtotals below have not been recosted for the current designs.
 
 Reference prices were checked on **2026-11-07**. The following are gross design-quantity estimates in USD, before inventory deductions, taxes, shipping, customs charges or discounts. No contingency is added.
 
@@ -47,7 +57,11 @@ Some manufacturer prices are older search-index records; other prices come from 
 
 ## Repository contents
 
-- `layouts/397nm_schemeB_mechanical_v5/`: current layout, saved user v4 input, hardware selections, mechanical review, generator, and recorded checks.
+- `outputs/397nm_DP_3d_gaussian_2026-11-11/`: final D/P V3 assembly, offline viewers, source CAD, build scripts, calculations and checks. Earlier D/P heavy intermediate exports remain local; the baseline coordinate manifest is included for verification.
+- `outputs/397nm_EIT_3d_gaussian_2026-11-12/`: final EIT V1 assembly, offline viewers, source CAD, build scripts, calculations, checks and the recovered frequency record.
+- `layouts/397nm_fiber_compact_v6/`: final combined-platform layout, mechanical allowances, frozen V5 input, generator and checks.
+- `layouts/397nm_DP_optiverse_v1/`: frozen D/P reference layout and coordinate source used to audit the later 3D assembly. The Optiverse application itself is not bundled in this snapshot.
+- `layouts/397nm_schemeB_mechanical_v5/`: historical layout, saved user v4 input, hardware selections, mechanical review, generator, and recorded checks.
 - `layouts/397nm_long_edge_v4/`: long-edge Scheme B and the preserved Scheme A comparison.
 - Other `layouts/` directories: v1–v3 design history, supporting calculations, and reference extracts.
 - `outputs/01a1aac9-cce6-7050-be04-70d37f5289dc/`: English priced workbook and the original Chinese workbook. The Chinese file predates the English pricing update.
@@ -55,7 +69,7 @@ Some manufacturer prices are older search-index records; other prices come from 
 - `verification/`: historical application-installation metadata and dependency versions.
 - `Optical-Layout-Designer/`: upstream application as a Git submodule, pinned to commit `64c6f3eafc1e6cfa8da487355f51d857f1c45b4d`.
 
-Local environments, dependency caches, logs, generated Python bytecode and workstation shortcuts are excluded from Git.
+Local environments, dependency and mesh caches, logs, generated Python bytecode and workstation shortcuts are excluded from Git. Full final STEP/GLB/viewer files are included directly in Git; no Git LFS setup is required for this snapshot.
 
 ## Open the layout on another computer
 
@@ -74,10 +88,12 @@ The existing installation used Python 3.13.7 on Windows. Create a fresh environm
 py -3.13 -m venv Optical-Layout-Designer/.venv
 & ./Optical-Layout-Designer/.venv/Scripts/python.exe -m pip install -r Optical-Layout-Designer/requirements.txt
 & ./Optical-Layout-Designer/.venv/Scripts/python.exe -m pip install -r Optical-Layout-Designer/web/requirements.txt
-& './Start Optical Layout Designer.cmd' "$PWD/layouts/397nm_schemeB_mechanical_v5/397nm_schemeB_Thorlabs_v5.json"
+& './Start Optical Layout Designer.cmd' "$PWD/layouts/397nm_fiber_compact_v6/397nm_fiber_compact_v6.json"
 ```
 
 The optional web dependencies match the original installation. See the upstream README for its platform-specific requirements. `Open Demo.cmd` opens the upstream example; `Start Optical Layout Designer.cmd` accepts a layout path.
+
+To regenerate the new CAD and Gaussian artifacts, create a separate virtual environment and install [requirements-cad.txt](requirements-cad.txt). These are the directly used package versions from the generating environment. Per-board rebuild commands are in the linked guides. No Python environment is needed to inspect the delivered STEP, GLB, PNG or standalone viewer files.
 
 ## Generation and verification
 

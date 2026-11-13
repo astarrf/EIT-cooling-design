@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-10",
+  "status": "planning inputs; not a manufacturing release or a new validated optical layout",
+  "source": {
+    "path": "C:/Users/YIN/Downloads/TEM85-110-200_397.pdf",
+    "sha256": "aa043ac37d12c3a24347d58279679d5f546d707d5127ff8e5bf05f59b93b8713",
+    "pages": 3,
+    "method": "all pages rendered and visually reviewed; dimensional diagrams inspected at enlarged scale"
+  },
+  "baseline": {
+    "path": "D:/vscodeWorkSet/PythonWorkSet/EIT Design/layouts/397nm_fiber_compact_v6/397nm_fiber_compact_v6.json",
+    "sha256": "a574f9c7f43ae092afaf9df17e5b48850978d533ac8c5441f07026c6deab390d",
+    "uniform_axis_height_mm": 49.8,
+    "axis_height_status": "existing v6 support design; compact redesign height not yet selected"
+  },
+  "approved_preferences": {
+    "optic_diameter_priority_mm": 12.7,
+    "preserve_nominal_focal_lengths": true,
+    "aom_mount": "AOM on a dedicated adapter/riser; front and rear clamp pads hold the adapter and permit small in-plane repositioning when loosened",
+    "dense_holes": "reserved for double-pass optics adjustment and future changes",
+    "travel_limits_mm": null,
+    "travel_status": "not specified by user; previous suggested +/-5 and +/-3 mm are not approved dimensions"
+  },
+  "models": {
+    "TEM-110-25-397": {
+      "page": 2,
+      "assigned_branches": [
+        "Doppler",
+        "Pumping"
+      ],
+      "wavelength_nm": 397,
+      "center_rf_mhz": 110,
+      "digital_modulation_bandwidth_mhz": 25,
+      "rf_tuning_bandwidth_mhz": null,
+      "active_aperture_mm": 0.3,
+      "listed_beam_diameter_mm": 0.1,
+      "beam_diameter_definition": "not specified in supplied datasheet",
+      "bragg_angle_mrad": 6,
+      "separation_angle_mrad": 12,
+      "rise_time_ns": 25,
+      "diffraction_efficiency_percent": 80,
+      "optical_transmission_percent": ">95",
+      "rf_power_w_approx": 1,
+      "rf_impedance_ohm": 50,
+      "rf_connector": "SMA, lateral in drawing",
+      "polarization": "linear; axis relative to housing unspecified",
+      "damage_threshold_w_per_mm2": 5,
+      "mechanics": {
+        "body_envelope_mm": [
+          45.2,
+          24.51,
+          22.4
+        ],
+        "envelope_excludes": "SMA connector, mating plug, cable, clamp and riser",
+        "housing_window_mm": [
+          2,
+          2
+        ],
+        "printed_dimensions_mm": {
+          "horizontal_to_near_window_edge": 27.4,
+          "vertical_to_lower_window_edge": 14.6
+        },
+        "interpreted_window_center_height_mm": 15.6,
+        "interpreted_window_center_from_drawing_left_edge_mm": 28.4,
+        "interpretation_status": "dimension-chain inference from low-resolution drawing; confirm datum and relation to active acoustic aperture before machining",
+        "mount_holes": "not specified",
+        "optical_interaction_point_inside_crystal": "not specified"
+      }
+    },
+    "TEM-200-50-397": {
+      "page": 3,
+      "assigned_branches": [
+        "EIT-1",
+        "EIT-2",
+        "EIT-3"
+      ],
+      "wavelength_nm": 397,
+      "center_rf_mhz": 200,
+      "digital_modulation_bandwidth_mhz": 50,
+      "rf_tuning_bandwidth_mhz": null,
+      "active_aperture_mm": 0.1,
+      "listed_beam_diameter_mm": 0.05,
+      "beam_diameter_definition": "not specified in supplied datasheet",
+      "bragg_angle_mrad": 10,
+      "separation_angle_mrad": 20,
+      "rise_time_ns": 10,
+      "diffraction_efficiency_percent": 80,
+      "optical_transmission_percent": ">95",
+      "rf_power_w_approx": 1,
+      "rf_impedance_ohm": 50,
+      "rf_connector": "SMA, upward in drawing",
+      "polarization": "linear; axis relative to housing unspecified",
+      "damage_threshold_w_per_mm2": 5,
+      "mechanics": {
+        "base_footprint_mm": [
+          42.8,
+          13
+        ],
+        "body_length_mm": 30.6,
+        "base_thickness_mm": 3.2,
+        "drawing_height_mm": 22.4,
+        "height_reading": "appears to include base; connector excluded; confirm datum before machining",
+        "housing_window_diameter_mm": 3,
+        "reference_window_center_height_mm": 6.2,
+        "center_height_reading": "parenthesized reference dimension, read from underside of base; verify against hardware",
+        "mount_slot_pitch_mm": 36.4,
+        "slot_width_mm": 3.2,
+        "slot_length_mm": null,
+        "slot_geometry_status": "dimension reference only; full slot geometry, screw fit and tolerances not verified",
+        "optical_interaction_point_inside_crystal": "not specified"
+      }
+    }
+  },
+  "mounting_plan": {
+    "common_height_symbol": "H",
+    "riser_height_rule": "total added height below device seating datum = H - device optical-center height",
+    "provisional_risers_at_existing_H49p8_mm": {
+      "TEM110": 34.2,
+      "TEM200": 43.6
+    },
+    "difference_mm": 9.4,
+    "reference_only": true,
+    "clamping": "clamps act on adapter/base feet; clearance around light windows and SMA; no housing pressure scheme inferred from photo",
+    "alignment": "allow x/y translation and small in-plane rotation; clamp travel is coarse adjustment, not optical alignment accuracy",
+    "thermal": "retain flat metal seating/contact surface; thermal and clamp limits to be confirmed for actual units",
+    "compact_common_height_mm": null
+  },
+  "preserved_nominal_focal_lengths_mm": {
+    "Doppler": {
+      "focus": 150,
+      "cat_eye": 100
+    },
+    "Pumping": {
+      "focus": 150,
+      "cat_eye": 75
+    },
+    "EIT": {
+      "focus": 75,
+      "cat_eye": 75
+    }
+  },
+  "v6_waist_diameters_um": {
+    "E1": 47.59674669304086,
+    "E2": 50.645050511651796,
+    "E3": 52.40326875011469,
+    "D": 103.50679545989884,
+    "P": 98.40398877029236
+  },
+  "optical_followups": [
+    "Do not interpret digital modulation bandwidth as a guaranteed RF tuning range around 110 or 200 MHz. Existing operating points 115/120/about180 MHz require efficiency-versus-frequency verification.",
+    "Use the supplied 397 nm specific datasheet, not generic series values, for this design.",
+    "Retain current 1/e^2 diameter convention only as a modeling assumption until the vendor confirms its beam diameter definition.",
+    "5 W/mm^2 damage threshold has no peak/average or temporal definition in this sheet; confirm allowed optical power for the intended beam and operating mode.",
+    "Reselect actual 12.7 mm optics and mounts; keep nominal focal lengths but recalculate actual 397 nm EFL, principal-plane distances and clearance."
+  ],
+  "actions": {
+    "optiverse_project_modified": false,
+    "baseline_layout_modified": false,
+    "manufacturing_hole_pattern_created": false
+  }
+}

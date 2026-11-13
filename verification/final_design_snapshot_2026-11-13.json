@@ -1,0 +1,1213 @@
+{
+  "snapshot_date": "2026-11-13",
+  "repository": "astarrf/EIT-cooling-design",
+  "base_commit": "b0010fb1725567f2bfe38a18bc0b7a45a2158a14",
+  "designs": {
+    "doppler_pumping": "edge ports V3; 600 x 450 mm",
+    "eit": "independent V1; 450 x 450 mm; historical frequency review included",
+    "original_platform": "compact V6; 914.4 x 609.6 mm"
+  },
+  "reviewed_file_count_excluding_this_manifest": 237,
+  "reviewed_total_bytes": 437518302,
+  "local_repository_links_checked": 127,
+  "delivery_file_hashes_checked": 26,
+  "python_syntax_files_checked": 30,
+  "credential_pattern_matches": 0,
+  "recorded_nominal_checks_passed": true,
+  "manufacturing_ready": false,
+  "verification_scope": "Packaging, hashes, source syntax and link closure; existing CAD checks were read and their exported artifact hashes verified. No geometry was changed and no new bench-performance claim is made.",
+  "excluded_local_only": [
+    "Python environments and caches",
+    "mesh and font caches",
+    "logs and workstation records",
+    "earlier D/P heavy intermediate exports and old duplicate ZIP",
+    "Optiverse application checkout"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 585,
+      "sha256": "90662a1b4213db6c67b07dbe28c450f3d21e7cfa7d29cc09f80534ac178c5c27"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1861,
+      "sha256": "37236183dde118482da28191cd737f2a375101646647a258dc2058593cbd19a2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11553,
+      "sha256": "aef0880369f393086b8f8a5eec473753d1ea9968fca0f31d26733c667a254543"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/397nm_DP_overview.png",
+      "bytes": 200141,
+      "sha256": "995c37a20783bc706facd27efe1fce0c2749d82db3cfbb614f453615cbb122f5"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/397nm_DP_overview.svg",
+      "bytes": 50313,
+      "sha256": "a23e1388b2d2e54e22ca38da3aa809ebb4829faed7dc6cfdae529be07599a950"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/397nm_Doppler_Pumping_v1.optiverse.json",
+      "bytes": 64322,
+      "sha256": "c37de5da2c733e134ae3c55230d8e04c8d9e6496cf3784e1913d85a344fc783d"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/assets/aom_body.png",
+      "bytes": 2051,
+      "sha256": "55fb370c57e5745ecdade8371df38082fc7ec766f132791e050590fa951bf943"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/assets/selector.png",
+      "bytes": 1360,
+      "sha256": "da6dc3a04c6ae1f8d27087c62868c0fd4cbb7d822172081adf6f7a9b4f2d5e67"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/build_dp_draft.py",
+      "bytes": 24810,
+      "sha256": "0c90e376cac8ed4a8851186030e00ad8996a2231e89d2251b9d9076159e2fe82"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/components.json",
+      "bytes": 12999,
+      "sha256": "ec19543686a5a5a6e3d540500611994c91fbddaf9ab5be76377c0f8e4997bd65"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/ray_trace.json",
+      "bytes": 113930,
+      "sha256": "6c47b73cae5aebf218d7ec912d180bdaa44f036c6b954ff30d6a99c19a09f707"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/verification.json",
+      "bytes": 3390,
+      "sha256": "e842f360a73bdbe3202735ac907bd38fde80d32665f2d7d7fedbc3f9b5f159d2"
+    },
+    {
+      "path": "layouts/397nm_DP_optiverse_v1/设计说明.html",
+      "bytes": 4403,
+      "sha256": "05245cd336c0d230b84b56a4fd2befccd1a96496788c542ad9b8b855eebf8c14"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/397nm_fiber_compact_mechanical.png",
+      "bytes": 567232,
+      "sha256": "eb9850348f293ab78b06060543fad7c4b46847fdd39e6e924d8fade42f73d4b3"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/397nm_fiber_compact_mechanical.svg",
+      "bytes": 130841,
+      "sha256": "9ef897fda6133fd7515a9562a991e8dc7683ae8e1de1ce23ab0dfe2df959cc25"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/397nm_fiber_compact_native.png",
+      "bytes": 296374,
+      "sha256": "55e6eff67a2f6a3d1de7ef4d9ada1cb5f0f5bad7a3d45efbaa2a58ac39d1cd40"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/397nm_fiber_compact_native.svg",
+      "bytes": 992648,
+      "sha256": "7eff3ef70b4604d6c621cb3e72074cd9ca51eb00ffca87878a11da876f9ba7a4"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/397nm_fiber_compact_v6.json",
+      "bytes": 142437,
+      "sha256": "a574f9c7f43ae092afaf9df17e5b48850978d533ac8c5441f07026c6deab390d"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/397nm_fiber_compact_v6_review.html",
+      "bytes": 14051,
+      "sha256": "58ce6016de536becfab2da131cc8e501b029fea9857d598ef134d1098f8d71da"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/README.md",
+      "bytes": 1761,
+      "sha256": "fdb9e2ee0a8002962a912535d4cb632ff9c23b7163422f177a34aae34cbdb2d1"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/build_fiber_compact_layout.py",
+      "bytes": 27249,
+      "sha256": "40e79863ac9c4def9191ce9a8e53c9774917372b1f718f724480ce59bcd6f07a"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/component_changes_v5_to_v6.json",
+      "bytes": 1531,
+      "sha256": "ed52df33e6d9a25e8e1904ee4e908d5c666cc12074e02386544b3e0af9018d79"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/component_positions.json",
+      "bytes": 13511,
+      "sha256": "30cc587c0b9c3c311b59ccccb7cc632c0b1986f07c8b898d99dcaf7692ab0ebd"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/geometry_search_result.json",
+      "bytes": 19052,
+      "sha256": "4201e983beff321fe1c27b4ee2fd8ecb1983aeb8ddfc858c4a16a69102869488"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/render_compact_review.py",
+      "bytes": 18308,
+      "sha256": "dcd7e2f15a101f1d1dbd8da44c6f91921fb59026296c4f464c8fdcf25bc6f34d"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/saved_v5/397nm_schemeB_Thorlabs_v5.json",
+      "bytes": 186537,
+      "sha256": "f9a387de550ce4ea23c2ca76ca96a6d8cbf4f442acc37959a99984cc1de37361"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/search_installation.py",
+      "bytes": 1750,
+      "sha256": "425a997456cbf04ec35d0c0e218bc0a7b304a88dc77c55f4173c5040209d7cb0"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/ui_verification.json",
+      "bytes": 602,
+      "sha256": "ce662f5a283a854d6b65648dff740c202042612f481a6447bd36f6e9948b822e"
+    },
+    {
+      "path": "layouts/397nm_fiber_compact_v6/verification.json",
+      "bytes": 36822,
+      "sha256": "4bf25700b18eca9ece4362ce3f8c5fd6350d938568b02ee81d59743571cda133"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/README.md",
+      "bytes": 3853,
+      "sha256": "bf40fb69bcc9644b10ba73678fd741fd0e8c0d3dc352c9776aba06d4c083c463"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/D_sampled_propagation.json",
+      "bytes": 133186,
+      "sha256": "2dc8ff71de64f644a12f0e85115fa368e9c599ade2de69af04c719c123922798"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/P_sampled_propagation.json",
+      "bytes": 136711,
+      "sha256": "8cac43519de42a9d81bc0e6322967c7e920e679cac986da4c99865c116de46f8"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/aom_waist_and_input_adjustment.png",
+      "bytes": 182768,
+      "sha256": "166a26a1f2175b8a771309dfec37820ad3320e17214da6487a4dd58b8e5e40b6"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/aom_waist_and_input_adjustment.svg",
+      "bytes": 76420,
+      "sha256": "781099e0af74c873d3d5e732350c1d099dcf320d6fe2fedd4660a0fa345d1bb8"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/gaussian_results.json",
+      "bytes": 38802,
+      "sha256": "22089832d642064b34c113671cc7337a2ea3519dc006d0f21a3f99e52fce9ead"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/gaussian_roundtrip.png",
+      "bytes": 294514,
+      "sha256": "0b4157824036bd78208b9d8e9e73a6fb574cb52c45d026feb27d64c179a9cab5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/gaussian_roundtrip.svg",
+      "bytes": 137031,
+      "sha256": "3f2bfc88d091f562affaabf58749fe7d079c20bef67aae63530ec2371212c9b6"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis/independent_snell_verification.json",
+      "bytes": 2227,
+      "sha256": "babdae05e0d91860acb50556a390cd0707bdc82326c66e74f1f62fbae41e8882"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis_edge_ports_v3/edge_ports_gaussian_comparison.png",
+      "bytes": 198647,
+      "sha256": "38369af9749021288f8eed4825b5d484a82db21cc0c17936d28d086a3a1f4d28"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis_edge_ports_v3/edge_ports_gaussian_comparison.svg",
+      "bytes": 71758,
+      "sha256": "77fcffa1032eb06535881c1a61614d335417b8aa3d20e9ca4953f48ce7c29c10"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/analysis_edge_ports_v3/gaussian_results_edge_ports.json",
+      "bytes": 16825,
+      "sha256": "693e2d3cf293b767084fd10f9dd27aed2ac7436b5d8cbf08e674fdb7b9d8b994"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad/assembly_manifest.json",
+      "bytes": 140466,
+      "sha256": "b780f9d62e2b4766e03f819f8166c87c48737d79b827e44e7bb48b2e1a62828d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_3d_isometric.png",
+      "bytes": 245811,
+      "sha256": "a64e0bea435750bb6804451c0b9895a175df3bc65ef0e2a5c02df0d1d35a405a"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_3d_top.png",
+      "bytes": 135570,
+      "sha256": "5a1e24005132d2bde7c6fac5ec0bbfc3ca0931aee7fc58180087baf99371e0ec"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_edge_ports.glb",
+      "bytes": 25119552,
+      "sha256": "15c790ad08bc6731179f43a3efcc077bfa9ddeb6689a7156d72144314c8676c7"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_edge_ports.step",
+      "bytes": 100343562,
+      "sha256": "23303d8d66f0878a975fd313073d2a7400fa0873c0bc8aac7d389508f5f03a2d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_gaussian_3d.png",
+      "bytes": 432840,
+      "sha256": "9aebae12e2e376421d105a870299eb9ccf6c209f86ac11eb6fcf69519a23ff9c"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_gaussian_overlay.html",
+      "bytes": 29525298,
+      "sha256": "ad7011e7963d68298ebc638587b70f698575ebf5f7db693c3e920416e5b5cf90"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_interactive_3d.html",
+      "bytes": 28771422,
+      "sha256": "16e03c825b50c820462aa5f2c5d472a153cafa8bc88e25db0df36030cc25302b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/assembly_manifest.json",
+      "bytes": 98128,
+      "sha256": "ae15a187331de339d2ee0f086ce3fe0c866680dd288d70154986ba721c7db4f8"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/edge_L_bracket_detail.png",
+      "bytes": 122372,
+      "sha256": "93d8e6ecc7cb81509a8a97e434d3e63c55f0eb60c4817bca9446d7f05b0d9e28"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/edge_ports_design.json",
+      "bytes": 65635,
+      "sha256": "55a79d146af5cc68460390abeaa9f516a8ebed63838386808a34d1865be1dde1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/edge_ports_plan.png",
+      "bytes": 85790,
+      "sha256": "a86a836867ff71dd58bd45e94bd9e3bfcdb2bf3324820aba244cb7cb2e25a1e4"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/edge_ports_plan.svg",
+      "bytes": 57789,
+      "sha256": "1b2e6195df78e656d350007ff52d3ba22105992b67d1ca50ad619dfaf4ad91a5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/interference_candidates.json",
+      "bytes": 94,
+      "sha256": "10ca343ef6a663f63d7e0ead0659b076278d8ab901e48420027e69a9f2535023"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/verification_edge_ports.json",
+      "bytes": 24269,
+      "sha256": "e9461673308df60e593923ce702f8d1ff675515306ba9209df0d24d22dbcc23b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/delivery_edge_ports_v3.json",
+      "bytes": 3623,
+      "sha256": "ee939654e7f423e35fe145aed404ba5d592e9ddf409f417f646e7a4188ada7d0"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/index.html",
+      "bytes": 10296,
+      "sha256": "4b71819b509cd19d43e3eebb63342b40e425eb13ce75426bdba37fdcecab043f"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/index_edge_ports.html",
+      "bytes": 10296,
+      "sha256": "4b71819b509cd19d43e3eebb63342b40e425eb13ce75426bdba37fdcecab043f"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/acquire_models.py",
+      "bytes": 4937,
+      "sha256": "25933e15be89ccc8f8cfa3a757b6ce4078471b6273e8aa0176c94c89cd6cc121"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/analyze_edge_ports.py",
+      "bytes": 5487,
+      "sha256": "8b27c92cf1a0616898d41149b9f534b21b0008dce2aee61d9517f664af5bedd5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_assembly.py",
+      "bytes": 25057,
+      "sha256": "e7ddceec01dcbf3f602742f14272cb522f5bdf0fc042af4fb5af0b5a33fece4d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_edge_ports.py",
+      "bytes": 19590,
+      "sha256": "09432a9432525794f1d1d3aa609dbb317304eb3a581c3238895e84a5832cfaec"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_edge_ports_review.py",
+      "bytes": 10233,
+      "sha256": "1c62168152c1b4352543828b0c1e93d4a14bd91b3214270bcab975db6dfb6501"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_low_axis.py",
+      "bytes": 19191,
+      "sha256": "e5355c188f3f2583e0b9e83c681e805fe9248bd3283d3d1aa7ddb89cce4512f0"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_low_axis_review.py",
+      "bytes": 8999,
+      "sha256": "39ba582b2bca7835d5c97c93592d97fa1f3615ee254eeb51c2f43fd55b90f08b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_postless.py",
+      "bytes": 5171,
+      "sha256": "96376d56c2397d0ea4cac26e02a4d7d968b824ba4dcc6bd5dbad25753cffb7d5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/build_review.py",
+      "bytes": 17225,
+      "sha256": "efd9658dcd2ee386250ea477fe2fe9a2eeba1ca0b78da006b2e1376389f568fa"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/edge_ports_config.py",
+      "bytes": 4633,
+      "sha256": "40a019c6475c9a2ea48c0fe939fe8ea91c438c47524008c21b0aa99ec0a8746e"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/gaussian_model.py",
+      "bytes": 15852,
+      "sha256": "c4fbf56443f06fde319661a728101463e29579dd78b2eee59f9c9113ce6a8455"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/render_edge_ports_details.py",
+      "bytes": 4383,
+      "sha256": "3d3af7ec6335270cd8765081083e7cd4a5587ce3395814f292a7acf3d4562ba3"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/render_low_axis_details.py",
+      "bytes": 4076,
+      "sha256": "d0479ed1e0ca0a1de0d531f8ad23eb81674ff18a5771c847987d0a2e1ec5f447"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/review_style.css",
+      "bytes": 2428,
+      "sha256": "0245b5c9da9a2c3e2b85360f9d62fbb04fda1d3e6f4676c4324b8ce63bbf07e8"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/verify_deliverables.py",
+      "bytes": 3687,
+      "sha256": "e7f85bc8c02219524dbf17b65593395b7a5d527d997a3ee365ec342f4c8b243b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/verify_edge_ports.py",
+      "bytes": 10982,
+      "sha256": "c2476524a064a4a645788fb2b1c1dffefe6f03737174ada3e8dfe6aca5bf305d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/verify_low_axis.py",
+      "bytes": 7421,
+      "sha256": "06c516515e913eec231aabd825e442f187a10f5cc4ecce8569a7bf89f21792b5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/scripts/verify_optics.py",
+      "bytes": 2752,
+      "sha256": "8e86a6f2d71159b8c23d17574a92b7a1f7e100b9d38e2f40a60d6a7fd944ed63"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BA1S/0079-e0w.pdf",
+      "bytes": 120372,
+      "sha256": "12bb57f634c3b2697dea463d0e59ad181b9df97d34c314bda1efaa85b27b1463"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BA1S/0079-e0w.step",
+      "bytes": 1002077,
+      "sha256": "29d684e2e4fd47ba74995826154dd9b1461fa03d4f226ab3f982ed53d60a64b3"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BA1S/drawing.png",
+      "bytes": 86394,
+      "sha256": "63dc85dfc6178bae139b206f19ed2d4c88e342d0b4c74b763207d0c2b5182890"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BA1S/drawing_text.txt",
+      "bytes": 586,
+      "sha256": "00f7bcd25d41d8cd7b76055b1b4c0ad5cf01f2d8a5655490ea86630d852e90cb"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BA1S/product.json",
+      "bytes": 3727,
+      "sha256": "39a235ffd038362bcadb0db318d5aa884f328a3150b049102f73edab86f486fe"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BSH05/drawing.png",
+      "bytes": 142785,
+      "sha256": "eefadce611a2ebd8d55f3ecea51b8c0d8771ed41ccde9aed985fdb50fd4b1634"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BSH05/drawing_text.txt",
+      "bytes": 1138,
+      "sha256": "52f38610bc06933c8c0c05ecb985f310d2f6a2087977cec2ed2697cf044f2bb9"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BSH05/product.json",
+      "bytes": 3923,
+      "sha256": "70b0233ff911d89cc47a485f0089e860d87e91bcfcb13746b0d90cb283029566"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BSH05/ttn157497-e0w.pdf",
+      "bytes": 161680,
+      "sha256": "d977819009186984a210446353ba232c8e7a4786a156bdf17563fc32ac578cc5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/BSH05/ttn157497-e0w.step",
+      "bytes": 2402807,
+      "sha256": "ade0651eed14b8969c95d56a83df7ffa2f4dfa12d0da7eb961e6bba341cfd969"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/Brimrose_TEM110_drawing.png",
+      "bytes": 375419,
+      "sha256": "f027077ac628ee7b6ce11eeca6328e778cc06bec1dbc2b67ebc3037f29d1c1c6"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/C453TMD-A/product.json",
+      "bytes": 5035,
+      "sha256": "312e82d8b1f49091a3392c7b601d3fcdb343b7d0e093c393f94df945640c9096"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/C453TMD-A/ttn202424-e0w.pdf",
+      "bytes": 126413,
+      "sha256": "5165fd17f05dde6fbf5646242869518dc88f1473232a2bd6ada29e0af47b7be1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/C453TMD-A/ttn202424-e0w.step",
+      "bytes": 563482,
+      "sha256": "19397f26cb1f9772f95a20470241f6f6c4f12260bff0063cf73ae85958cf19f6"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/C453TMD-A/ttn202424-s02.zar",
+      "bytes": 165672,
+      "sha256": "c0f3b6d4a3f647fb70b7974b2e5653c1970a18e8654a9cd2fffd554711c1ab67"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/C453TMD-A/ttn202424-s03.zmx",
+      "bytes": 6234,
+      "sha256": "ed827463dcda846ff50615520fba025eca5be1b792a783362b93e89d03d1bd9b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CF125C/cf125c-e0w.pdf",
+      "bytes": 93247,
+      "sha256": "16e06a45c50ddb5392af5fc46f8b0b204c29bdd923e1c01e8352ae6ca17469d0"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CF125C/cf125c-e0w.step",
+      "bytes": 1602936,
+      "sha256": "4fc8a3b7c8f2bde1d3fad6868251f88ff9f13230364717b6171b03466847fa22"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CF125C/drawing.png",
+      "bytes": 123400,
+      "sha256": "c83050743c8e6bb0238aef2db36875b5cff44493ba090dd2cc9b1ccee87e0b45"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CF125C/drawing_text.txt",
+      "bytes": 931,
+      "sha256": "13314dbdf106c1f7c6e05740d73af38cdbbf647feec915d447ca33c674772fb0"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CF125C/product.json",
+      "bytes": 3928,
+      "sha256": "4bc0d4b5447885d2c65d78dbfef7b8550eba6795c246d4461393347e30dabff7"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CP08FP/22264-e0w.pdf",
+      "bytes": 175044,
+      "sha256": "39598260620ccf6f2b6e95c97a099781b1714eb1479387d2edaffe432abd44f1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CP08FP/22264-e0w.step",
+      "bytes": 2420124,
+      "sha256": "0a5f3db10d606a24ace76a906d120e88c98e33d31a4724a255253d4b7a5da228"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CP08FP/drawing.png",
+      "bytes": 142659,
+      "sha256": "91ca61263702332296a4a4bb86e7b1e8a28441cac7f67b482ce664c62f7939a1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CP08FP/drawing_text.txt",
+      "bytes": 982,
+      "sha256": "b477d2940f6a76db941ba13cf7aa5d830c69086e195c5cada46f0437d8ef9097"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/CP08FP/product.json",
+      "bytes": 3921,
+      "sha256": "804fb1046458ac9d56c44ff08facc02850d374ef41ce5f127e13ac849034ae55"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/ELL15/drawing.png",
+      "bytes": 228256,
+      "sha256": "43116ac0d91f6c29528569b510f756ac6a87013281dca6c59add4f9408e5fb2d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/ELL15/drawing_text.txt",
+      "bytes": 1098,
+      "sha256": "49a536322fce2e2b7015a1579abc1b7e2e13f840479f3cf8a771c9f6ef6bf3b6"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/ELL15/dtn000949-e0w.pdf",
+      "bytes": 684992,
+      "sha256": "0fe64599b071b8b5ab1db82d7deab5bd60afd9f47d36add190f78521cc2a930e"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/ELL15/dtn000949-e0w.step",
+      "bytes": 33452676,
+      "sha256": "3a59d83ba17c114fe300c3d0493bc35be8767d458da50c5c5d68e8b16b48fbfd"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/ELL15/product.json",
+      "bytes": 4399,
+      "sha256": "164f0d0939218ae078d3f5cda9aa7bb082d6620e3895e20e530a0822584f4f37"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4327-A/ctn017529-e0w.pdf",
+      "bytes": 151214,
+      "sha256": "c8ae3f6b1803fb702b4c067d677bfadaf90baca1421f0a28b512e6ac5ee8632d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4327-A/ctn017529-e0w.step",
+      "bytes": 138398,
+      "sha256": "6d0c44fc426702be40232415bfc05d9624da06a20234ecf251dc9b4809586c82"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4327-A/ctn017529-s02.zar",
+      "bytes": 140980,
+      "sha256": "b664f91e3ceb36f1ec40b55587ba6e134784f2502f878ce3ebffba2e121ba44d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4327-A/ctn017529-s03.zmx",
+      "bytes": 5984,
+      "sha256": "24c8da470bec47fc3ad5663517184903b4a1b9d47369038e7604951a01d67c3c"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4327-A/product.json",
+      "bytes": 5120,
+      "sha256": "cdd1de00232ab29efedebd16dd23a4b2ab7235d805ef6de5345d9cf8503a5a8d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4600-A/ctn017531-e0w.pdf",
+      "bytes": 150793,
+      "sha256": "5505dd09ba390416d6cf9cea518310b5f7d820caf78ade6a91b2ee588c77fc91"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4600-A/ctn017531-e0w.step",
+      "bytes": 178503,
+      "sha256": "b6eeac0cc612a42f1e12d849cb572e9d6e49c0526920092f7f565adf77036420"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4600-A/ctn017531-s02.zar",
+      "bytes": 140997,
+      "sha256": "2f91797ccc9da9a9988e8d387f68043a0138010fc3c050f5b8b19cf2e6f9137e"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4600-A/ctn017531-s03.zmx",
+      "bytes": 5986,
+      "sha256": "ca39105d70a868b458e021623d20110d301ca4a9cc40047c7987b9923e4e29fd"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LA4600-A/product.json",
+      "bytes": 5121,
+      "sha256": "c504ea44d439c568fbca3f814443db67ce932d9487433cf24ec046503b476f1b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LMR05/2606-e0w.pdf",
+      "bytes": 136164,
+      "sha256": "47bc3ed98d07b61715531b25ab7f79e9deee3e517054dc6a81d67ab8fa6da0cf"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LMR05/2606-e0w.step",
+      "bytes": 1303250,
+      "sha256": "5eefa00f14861a335a418fad389a67683d7826ff401432849e38792afa4686d2"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LMR05/drawing.png",
+      "bytes": 112992,
+      "sha256": "2987d6970cbaa372655b36541e3dcac1eefbf9539af133a6eb2f52e8f5debc66"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LMR05/drawing_text.txt",
+      "bytes": 824,
+      "sha256": "4ca6ea9aa2325274ed1336fce4a7d826cce4365a938bf332fe8bc7676bae4aca"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/LMR05/product.json",
+      "bytes": 3332,
+      "sha256": "a1b7ce5fb9259e684b21b5fdb361b963d135f0b76a6236fe8bf783f4894b0124"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PAF2A-5A/TTN132194-D02.pdf",
+      "bytes": 1223151,
+      "sha256": "2f3ffa583f22e45793008a6c864ad17be068341020205f589a7958313e3320a1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PAF2A-5A/drawing.png",
+      "bytes": 231249,
+      "sha256": "74713d44e84cdcf980507873d92d68cc873a6c2ae6aefca02f7a09f3130e7ab0"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PAF2A-5A/drawing_text.txt",
+      "bytes": 1478,
+      "sha256": "8f3a0936c19f4f8a454d535e9369e021e3be57fb044e5c8eda962caf9a682147"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PAF2A-5A/product.json",
+      "bytes": 4255,
+      "sha256": "80021e677e423dbed6f07e60552fba7b6a9df49897a9f274b31c6e233240c071"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PAF2A-5A/ttn210977-e0w.pdf",
+      "bytes": 262918,
+      "sha256": "c42836491f73a2d34c874d8a3181cc73f3a6bef358b808a20136b2737a7f6192"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PAF2A-5A/ttn210977-e0w.step",
+      "bytes": 5693734,
+      "sha256": "7ef63b229de9acd48837861a85103fd282227d1226c1edc23a96acfdb4cb5ec5"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PBS101/19026-e0w.pdf",
+      "bytes": 137693,
+      "sha256": "2985147b8f005f3e43cd09c2af6e5beb4db316615a4f48d90793111c3e79e2d7"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PBS101/19026-e0w.step",
+      "bytes": 633665,
+      "sha256": "b7944ae65e94ff2b85680ee7bbe02e4fd5c5d316f1651d5e1e8a3b7b05abdee7"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PBS101/product.json",
+      "bytes": 3921,
+      "sha256": "a5a7178578dd32d08ac9be296a1cfd347b4a51187b13152b7d2e07d634bfb567"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH082E/23767-e0w.pdf",
+      "bytes": 166096,
+      "sha256": "de6568269373efcc892a051428aaebbfb90776ebb9d7ecceae8d5af34726d5c1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH082E/23767-e0w.step",
+      "bytes": 2311049,
+      "sha256": "33769cdc5bf43aa811dee4f5c97523cc793916fdba51f19f7982063e37f9c063"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH082E/drawing.png",
+      "bytes": 127456,
+      "sha256": "ab84c588ba26beff6648fae25a09fec35cc670673d4b9194e0bdda741c28e2f1"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH082E/drawing_text.txt",
+      "bytes": 853,
+      "sha256": "4529b4dcff4feaab4bb23b431f74337db5a6003fc19a9773fe2389ce130e795d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH082E/product.json",
+      "bytes": 3892,
+      "sha256": "e9df1842b63c0689639b598660f22de1f1c659003f770bc6ef6c41019f1b93a3"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH1/0489-e0w.pdf",
+      "bytes": 205884,
+      "sha256": "7896621b41c27af052fe8a35370d2deb7809d504c8bfb274e600c117b476e40b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH1/0489-e0w.step",
+      "bytes": 2136672,
+      "sha256": "4e76dad8e7f231f01d9085295fc4c228721f8787d05953d68386ed23bc43e6bd"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH1/drawing.png",
+      "bytes": 104658,
+      "sha256": "869766d19717dd7ffb9373a5884640b49c40fc581e1361fc1ab4bae9cf647578"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/PH1/product.json",
+      "bytes": 3852,
+      "sha256": "da67dab849a5bdafe04842b0afb0a853f23d35774505439bd465d9586a40532d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/POLARIS-K05S1/drawing.png",
+      "bytes": 293206,
+      "sha256": "d700994b42ab9d124d1dad28bb6783eed62d29c563223259c52c6f03d9a36827"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/POLARIS-K05S1/drawing_text.txt",
+      "bytes": 1535,
+      "sha256": "0da935bb1b9fb1067ad3b54f61459cb461b0cf3bfd6f88115bf4a84117e7e450"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/POLARIS-K05S1/product.json",
+      "bytes": 4882,
+      "sha256": "9026510cbd7e9f734e39576213acda9c495543c673e444a17d682cdbcf231c54"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/POLARIS-K05S1/ttn023689-e0w.pdf",
+      "bytes": 2096169,
+      "sha256": "4717e20e4da8996007084de37e4d712d8f7af82cd25e261961e4d805c61b1faf"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/POLARIS-K05S1/ttn023689-e0w.step",
+      "bytes": 8765160,
+      "sha256": "7dfee147d6694229a36425e8ffbb732a5f3fd3f28a758ea9d0512e83db9884ca"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/POLARIS-K05S1/ttn023689-s01.pdf",
+      "bytes": 375503,
+      "sha256": "099a81a258cea9c974743c5062674eb4ae1a8c80acfee9ec4bde4886bc0e3dc6"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/RSP05/6576-e0w.pdf",
+      "bytes": 213704,
+      "sha256": "5dcdeb9de4a96a9bb5505269c054d9dd35def12f166603546dece211e4f9423b"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/RSP05/6576-e0w.step",
+      "bytes": 14093928,
+      "sha256": "fd58d08fa6f5e4482285265f60002766860f4be0d0a3f84ffd6dfedd7a15ad72"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/RSP05/drawing.png",
+      "bytes": 128164,
+      "sha256": "4d3cbdc317b13d05c3e39f842968341725a79e067a2e36d4926aa69123574db9"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/RSP05/drawing_text.txt",
+      "bytes": 928,
+      "sha256": "a29dcde3d13ac3db9da866b9ca1272e30edc861e47264709ae10a137aee269ed"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/RSP05/product.json",
+      "bytes": 3388,
+      "sha256": "79f1e6ae6f94fc2da78e98a03d14f1d2ddfd2798ea0d37fe084713a8438581a3"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/TR1/0333-e0w.pdf",
+      "bytes": 163792,
+      "sha256": "537274faf9cb3c391eb65e0ed0753d7caabd4e2463d7daf0015dad974089cf51"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/TR1/0333-e0w.step",
+      "bytes": 235838,
+      "sha256": "e5c48e86afd43c040464663f136158d2d27ddbb3b7ea22cd259d7707420a1936"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/TR1/drawing.png",
+      "bytes": 99144,
+      "sha256": "5a9f72f41e45e9fc9d18b83fd1aabaf6c1f2bb630295c71a4bcd29d52ded2bf4"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/TR1/drawing_text.txt",
+      "bytes": 730,
+      "sha256": "9cc4c520420e5f4166d1eb09fd05485bd8a765188c5d16ffb8d95eefc32856f2"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/TR1/product.json",
+      "bytes": 3873,
+      "sha256": "52545b64e925d86f2f627577dc441f18d41bf0dd1d5b4c330c4dfc26679b011f"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/additional_manufacturer_manifest.json",
+      "bytes": 3392,
+      "sha256": "93161eb7dd84e5f66945e0ea98839c81139f2c4cd4fcb1a564b058e9de99c14d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/baseline.optiverse.json",
+      "bytes": 64322,
+      "sha256": "c37de5da2c733e134ae3c55230d8e04c8d9e6496cf3784e1913d85a344fc783d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/baseline_components.json",
+      "bytes": 12999,
+      "sha256": "ec19543686a5a5a6e3d540500611994c91fbddaf9ab5be76377c0f8e4997bd65"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/manufacturer_manifest.json",
+      "bytes": 58056,
+      "sha256": "4ea03e476c50d4ad8752806f8270f20a4dedd3898241b0314b3d1f5786eb151d"
+    },
+    {
+      "path": "outputs/397nm_DP_3d_gaussian_2026-11-11/sources/step_geometry_audit.json",
+      "bytes": 90799,
+      "sha256": "f339092090f5f3619b59e7c642ab283cf19d2382ef26cc0167065ca4d887e43f"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/README.md",
+      "bytes": 3017,
+      "sha256": "b99638091a1bd9d1002bd91f404475c173e77047b8c06c4772f077e4f2dfa6a6"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/analysis/EIT_gaussian_roundtrip.png",
+      "bytes": 205257,
+      "sha256": "5b08aba45a4118b09c5963286a6765d4e6706db0d2e007aadfa2cdd6f2cb1c1a"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/analysis/EIT_gaussian_roundtrip.svg",
+      "bytes": 75305,
+      "sha256": "ea651375f1056ff143f26d5269653628eb2f8f33cc50da48940dd8ccf39a3c05"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/analysis/EIT_sensitivity_and_selector.png",
+      "bytes": 150316,
+      "sha256": "40eeeea482e1355c8dc395e51fadd97268d2f4527cac1d778e69c1ab6255c20d"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/analysis/EIT_sensitivity_and_selector.svg",
+      "bytes": 75399,
+      "sha256": "88e894b15cb9f994c2be69bbec86c67d1a669149d31b3b34d33186c7c1729c28"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/analysis/gaussian_results.json",
+      "bytes": 71851,
+      "sha256": "1fa9aaf1d1f193ea5370de788d02da776ebf003da4def0755b21699bd1444b85"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_gaussian_3d.png",
+      "bytes": 277157,
+      "sha256": "6efc654384fc79e83f09fae09c7d38c10e2f344df79c421a4c12fd0ced03de06"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_gaussian_overlay.html",
+      "bytes": 24403438,
+      "sha256": "69eb5192a2fda4bddfd1465c40f211b101a139b4b65c28202c2e759bbfebc42f"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_interactive_3d.html",
+      "bytes": 23902190,
+      "sha256": "f9d51a6657f3e06f67f15f2792b3310c0a4e4eb36e5241651cd7a9f2515020ea"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_isometric.png",
+      "bytes": 261160,
+      "sha256": "58b146a67a292273e0f7cf6517b648250a6775dc6a3b7a97f47df9571f884ae5"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_low_axis_v1.glb",
+      "bytes": 20694440,
+      "sha256": "a31573f5ff29d181c2a9f94a4f82b83d09cac3a4e0f3764d9c1290c917892d76"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_low_axis_v1.step",
+      "bytes": 50783605,
+      "sha256": "21f4f4312c31319af55ef1b11efc0ddf218c7d1adde337744de84df3d99b45cf"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/EIT_layout_plan.png",
+      "bytes": 86589,
+      "sha256": "ec77427c80127f0fbc56dbd43fc4aed14baa876172dc6b2d9fff8601f17dfcbb"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/EIT_layout_plan.svg",
+      "bytes": 60274,
+      "sha256": "b495c8a906ba8453162006a734c4bf1666c7148537cf219d5eda9c94af6c8fc0"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/EIT_mounting_details.png",
+      "bytes": 115163,
+      "sha256": "290b33ce7110ef9f5a89da1d4815f9d79d220b40ae77a225aa5136093ef17826"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/assembly_manifest.json",
+      "bytes": 147849,
+      "sha256": "bd57a39875efd7407c9ea36af63cb252c3b71d9f76cd2473ea198178a58f49a8"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/mesh_stats.json",
+      "bytes": 2659,
+      "sha256": "1e244c11812efb2ea403d0e0eda324ad272c9aa06dc045199ea8e9d50fe4e739"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/verification.json",
+      "bytes": 28070,
+      "sha256": "d5ec30bdd2681edd8d4bf20ad3320c16500db687fcffba71f89e1be858c47dc6"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/viewer_verification.json",
+      "bytes": 568,
+      "sha256": "1298b59f2342a3d82d585515fc38a0f47592927421ed1a7be78e1cb0636ec27b"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/delivery.json",
+      "bytes": 1414,
+      "sha256": "b7bd1803b37fe57d4f44dff13fe7602417818d2667155d70a6b7d8347c9ec484"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/design_inputs.json",
+      "bytes": 3158,
+      "sha256": "cf3ef428b341f6aa415cc0007f47bc9422f3fb0f61f83743e393824a23a824f5"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/frequency_reference.json",
+      "bytes": 3859,
+      "sha256": "69cff347d3b21c9d6892460a04704ffa398a85aac23183840dd0c148aa2443f1"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/index.html",
+      "bytes": 29255,
+      "sha256": "06257f768688a76166c2192b57fdf75c7deb01411b5bb124dcdf475af4d4cf3f"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/analyze_eit.py",
+      "bytes": 5627,
+      "sha256": "1c106ff1ccd9cf7079e123b076759b5096dfdfa7e6ee0e06c9c75e0766c443c7"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/build_eit.py",
+      "bytes": 15277,
+      "sha256": "9237ee4e3a609c25d43ab66c92f2109869fe5dba02c1dced60b5f164761ae441"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/build_report.py",
+      "bytes": 20383,
+      "sha256": "ae64dbd351252f7ce0571f03fcc10071cf92f54e2cd21d73357efcd34d285a0c"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/cad_common.py",
+      "bytes": 7858,
+      "sha256": "1b312f6d757bf2cfc76e358209b3489ff9a7eef7addf291d335d22d80cf570dc"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/eit_model.py",
+      "bytes": 11601,
+      "sha256": "0fa974da13fc5c36ec85f1744992ee99d4edd1eb3ea288cd5523ab8d77da2970"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/render_eit.py",
+      "bytes": 8163,
+      "sha256": "638a4db999b03e9949c4853cc8dd5be63ec2c07f9e4ff9092c8314a83d30f4cc"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/scripts/verify_eit.py",
+      "bytes": 8619,
+      "sha256": "7fe580866d297ca4e79e215b3d41af4d1c1c63d02bb92c2f51a712b2e3f48930"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/BSH05/drawing.png",
+      "bytes": 142785,
+      "sha256": "eefadce611a2ebd8d55f3ecea51b8c0d8771ed41ccde9aed985fdb50fd4b1634"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/BSH05/drawing_text.txt",
+      "bytes": 1138,
+      "sha256": "52f38610bc06933c8c0c05ecb985f310d2f6a2087977cec2ed2697cf044f2bb9"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/BSH05/product.json",
+      "bytes": 3923,
+      "sha256": "70b0233ff911d89cc47a485f0089e860d87e91bcfcb13746b0d90cb283029566"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/BSH05/ttn157497-e0w.pdf",
+      "bytes": 161680,
+      "sha256": "d977819009186984a210446353ba232c8e7a4786a156bdf17563fc32ac578cc5"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/BSH05/ttn157497-e0w.step",
+      "bytes": 2402807,
+      "sha256": "ade0651eed14b8969c95d56a83df7ffa2f4dfa12d0da7eb961e6bba341cfd969"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LA4327-A/ctn017529-e0w.pdf",
+      "bytes": 151214,
+      "sha256": "c8ae3f6b1803fb702b4c067d677bfadaf90baca1421f0a28b512e6ac5ee8632d"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LA4327-A/ctn017529-e0w.step",
+      "bytes": 138398,
+      "sha256": "6d0c44fc426702be40232415bfc05d9624da06a20234ecf251dc9b4809586c82"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LA4327-A/ctn017529-s02.zar",
+      "bytes": 140980,
+      "sha256": "b664f91e3ceb36f1ec40b55587ba6e134784f2502f878ce3ebffba2e121ba44d"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LA4327-A/ctn017529-s03.zmx",
+      "bytes": 5984,
+      "sha256": "24c8da470bec47fc3ad5663517184903b4a1b9d47369038e7604951a01d67c3c"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LA4327-A/product.json",
+      "bytes": 5120,
+      "sha256": "cdd1de00232ab29efedebd16dd23a4b2ab7235d805ef6de5345d9cf8503a5a8d"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LMR05/2606-e0w.pdf",
+      "bytes": 136164,
+      "sha256": "47bc3ed98d07b61715531b25ab7f79e9deee3e517054dc6a81d67ab8fa6da0cf"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LMR05/2606-e0w.step",
+      "bytes": 1303250,
+      "sha256": "5eefa00f14861a335a418fad389a67683d7826ff401432849e38792afa4686d2"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LMR05/drawing.png",
+      "bytes": 112992,
+      "sha256": "2987d6970cbaa372655b36541e3dcac1eefbf9539af133a6eb2f52e8f5debc66"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LMR05/drawing_text.txt",
+      "bytes": 824,
+      "sha256": "4ca6ea9aa2325274ed1336fce4a7d826cce4365a938bf332fe8bc7676bae4aca"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/LMR05/product.json",
+      "bytes": 3332,
+      "sha256": "a1b7ce5fb9259e684b21b5fdb361b963d135f0b76a6236fe8bf783f4894b0124"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/PAF2A-5A/TTN132194-D02.pdf",
+      "bytes": 1223151,
+      "sha256": "2f3ffa583f22e45793008a6c864ad17be068341020205f589a7958313e3320a1"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/PAF2A-5A/drawing.png",
+      "bytes": 231249,
+      "sha256": "74713d44e84cdcf980507873d92d68cc873a6c2ae6aefca02f7a09f3130e7ab0"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/PAF2A-5A/drawing_text.txt",
+      "bytes": 1478,
+      "sha256": "8f3a0936c19f4f8a454d535e9369e021e3be57fb044e5c8eda962caf9a682147"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/PAF2A-5A/product.json",
+      "bytes": 4255,
+      "sha256": "80021e677e423dbed6f07e60552fba7b6a9df49897a9f274b31c6e233240c071"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/PAF2A-5A/ttn210977-e0w.pdf",
+      "bytes": 262918,
+      "sha256": "c42836491f73a2d34c874d8a3181cc73f3a6bef358b808a20136b2737a7f6192"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/PAF2A-5A/ttn210977-e0w.step",
+      "bytes": 5693734,
+      "sha256": "7ef63b229de9acd48837861a85103fd282227d1226c1edc23a96acfdb4cb5ec5"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/POLARIS-K05S1/drawing.png",
+      "bytes": 293206,
+      "sha256": "d700994b42ab9d124d1dad28bb6783eed62d29c563223259c52c6f03d9a36827"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/POLARIS-K05S1/drawing_text.txt",
+      "bytes": 1535,
+      "sha256": "0da935bb1b9fb1067ad3b54f61459cb461b0cf3bfd6f88115bf4a84117e7e450"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/POLARIS-K05S1/product.json",
+      "bytes": 4882,
+      "sha256": "9026510cbd7e9f734e39576213acda9c495543c673e444a17d682cdbcf231c54"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/POLARIS-K05S1/ttn023689-e0w.pdf",
+      "bytes": 2096169,
+      "sha256": "4717e20e4da8996007084de37e4d712d8f7af82cd25e261961e4d805c61b1faf"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/POLARIS-K05S1/ttn023689-e0w.step",
+      "bytes": 8765160,
+      "sha256": "7dfee147d6694229a36425e8ffbb732a5f3fd3f28a758ea9d0512e83db9884ca"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/POLARIS-K05S1/ttn023689-s01.pdf",
+      "bytes": 375503,
+      "sha256": "099a81a258cea9c974743c5062674eb4ae1a8c80acfee9ec4bde4886bc0e3dc6"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/RSP05/6576-e0w.pdf",
+      "bytes": 213704,
+      "sha256": "5dcdeb9de4a96a9bb5505269c054d9dd35def12f166603546dece211e4f9423b"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/RSP05/6576-e0w.step",
+      "bytes": 14093928,
+      "sha256": "fd58d08fa6f5e4482285265f60002766860f4be0d0a3f84ffd6dfedd7a15ad72"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/RSP05/drawing.png",
+      "bytes": 128164,
+      "sha256": "4d3cbdc317b13d05c3e39f842968341725a79e067a2e36d4926aa69123574db9"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/RSP05/drawing_text.txt",
+      "bytes": 928,
+      "sha256": "a29dcde3d13ac3db9da866b9ca1272e30edc861e47264709ae10a137aee269ed"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/RSP05/product.json",
+      "bytes": 3388,
+      "sha256": "79f1e6ae6f94fc2da78e98a03d14f1d2ddfd2798ea0d37fe084713a8438581a3"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/TEM200_drawing.png",
+      "bytes": 247085,
+      "sha256": "f425a115368c8b3f38147f8eb3c827f2b84de60094c4c2fd2bca8d0017d49ffb"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/TEM85-110-200_397.pdf",
+      "bytes": 1121683,
+      "sha256": "aa043ac37d12c3a24347d58279679d5f546d707d5127ff8e5bf05f59b93b8713"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/brimrose_design_inputs.json",
+      "bytes": 6595,
+      "sha256": "f484889821470dad916bb0bd473231949e4895a37edd088157d4cd25c44e5a10"
+    },
+    {
+      "path": "outputs/397nm_EIT_3d_gaussian_2026-11-12/sources/provenance.json",
+      "bytes": 9269,
+      "sha256": "95adafc076ce7cbf16c4aecde513d3c21757864cc2d6c0d23c7c77a5b2e1d60b"
+    },
+    {
+      "path": "outputs/collimator_selection_mfd3p3_2026-11-10/397nm_collimator_selection_mfd3p3.html",
+      "bytes": 8282,
+      "sha256": "6df209c8969be23627d14c0a2338c7baee158c0111fe9039050682ceb0fb96d3"
+    },
+    {
+      "path": "outputs/collimator_selection_mfd3p3_2026-11-10/calculate_selection.py",
+      "bytes": 15520,
+      "sha256": "55202cf69540360e73c5ea4b8501619e6ad37bdff8c1692bd3c1f6c0545575b4"
+    },
+    {
+      "path": "outputs/collimator_selection_mfd3p3_2026-11-10/collimator_selection_mfd3p3.json",
+      "bytes": 17417,
+      "sha256": "0d00385c6e64ac451f3d63564c5219ada19971d5676b6da34c38dc095a0c9761"
+    },
+    {
+      "path": "outputs/fiber_input_feasibility_2026-11-10/397nm_fiber_input_feasibility.html",
+      "bytes": 12012,
+      "sha256": "a3099e7d497c90ebe403be6ee5b78df07966b8b49a471438876f8bcddfe39f7a"
+    },
+    {
+      "path": "outputs/fiber_input_feasibility_2026-11-10/calculate_feasibility.py",
+      "bytes": 24040,
+      "sha256": "d27b36a4c1ccc0a5ec4fd72aa398d1861d901b3d99988fa116a771816a4e1653"
+    },
+    {
+      "path": "outputs/fiber_input_feasibility_2026-11-10/feasibility_calculations.json",
+      "bytes": 27244,
+      "sha256": "ec85c4c6443c132adedf9d756ebf29f1031ce369df3762100e6baa104563f5e6"
+    },
+    {
+      "path": "outputs/fiber_input_feasibility_2026-11-10/fiber_input_feasibility.png",
+      "bytes": 205446,
+      "sha256": "bbb50af7901da55528c615c7a3a99525c236d6c3e6cb26faa87f6a61991873fe"
+    },
+    {
+      "path": "outputs/fiber_input_feasibility_2026-11-10/fiber_input_feasibility.svg",
+      "bytes": 111827,
+      "sha256": "96815a9db135e084a26a0beed06ff432afd66aca0b38cf5ab321b2fed42c3ea8"
+    },
+    {
+      "path": "requirements-cad.txt",
+      "bytes": 352,
+      "sha256": "883ec39f877dc2cc4baf33a017cddfc7ebdda02bb0fff3b4cd69b6a7839fe8af"
+    }
+  ]
+}

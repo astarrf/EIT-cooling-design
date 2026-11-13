@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>D/P Optiverse 初稿 v1</title>
+<style>body{font:17px/1.7 Segoe UI,Microsoft YaHei,sans-serif;max-width:1100px;margin:40px auto;padding:0 24px;color:#26354a}h1{font-size:30px}img{width:100%}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd5e0;padding:8px}.note{padding:15px;background:#fff4de}a{color:#086caa}</style>
+<h1>397 nm Doppler＋Pumping：Optiverse 本地初稿 v1</h1>
+<p>2026-11-11。方案一：DL pro 激光头及自由空间分光位于 D/P 板；EIT 支路通过 PM 光纤连接另一块板。本版仅设计 D/P 板。</p>
+<p><a href="397nm_Doppler_Pumping_v1.optiverse.json">可编辑原生文件</a> · <a href="verification.json">验证与假设</a> · <a href="components.json">元件坐标及备注</a> · <a href="397nm_DP_overview.svg">矢量总图</a></p>
+<img src="397nm_DP_overview.png" alt="Doppler Pumping board draft">
+<h2>布局与安装</h2><p>底板 600 × 450 mm，光轴暂取底板上方 49.8 mm。优先 1/2 英寸光学件，保留 150/100/75 mm 焦距组合。本次尚未选定具体半英寸透镜型号，因此模型将这些数值作为 397 nm 下的理想有效焦距，而不是沿用旧的一英寸透镜色散修正值。</p>
+<p>两个 TEM-110-25-397 各预留 80 × 70 mm 安装区；采用前后压片夹持可移动转接底座的概念。AOM 外壳示意 45.2 × 24.51 mm，朝向及相互作用点待机械图复核。按暂读光窗中心 15.6 mm，新增垫高总厚度约 34.2 mm；孔距、移动量、夹紧位置均未定，不用于加工。</p>
+<p>Doppler 的 QWP 移到 AOM 与猫眼透镜之间，仍位于 AOM 后侧，给猫眼透镜与回射镜之间的 ELL15 留出 50 × 50 mm 暂定包络。Pumping 使用固定选阶位置。实际零级光阱、衍射光间距与 rescue 同纤模式匹配尚未布置验证。</p>
+<h2>输入假设与传播</h2><p>仅用于本版计算：397 nm，M²＝1，圆高斯束，在 (300,345) mm 处束腰半径 0.35 mm（直径 0.70 mm）。这是待实测的等效输入条件。上游隔离器、圆化和匹配元件未建模；若激光输出需要长望远镜/柱面镜组，必须重新调整板面预算。</p>
+<table><tr><th>通道</th><th>聚焦镜→AOM (mm)</th><th>AOM→猫眼 / 猫眼→镜 (mm)</th><th>AOM 束腰直径 (µm)</th></tr><tr><td>D</td><td>156.19</td><td>100.00</td><td>104.06</td></tr><tr><td>P</td><td>158.54</td><td>75.00</td><td>99.20</td></tr></table>
+<p>原生偏振模型使用 HWP 控制分光、QWP 双程旋转偏振，由各通道 PBS 引出。按当前理想设定，WM 取 3%，剩余光 EIT/D/P 按 50%/25%/25% 分配。这些只用于显示与通路验证，不是最终功率预算；软件内部的分束器会剪掉 2% 以下支路，所以本草案没有用 1% 波长计取光。</p>
+<h2>已完成的检查</h2><p>应用原生加载、保存和重读一致；38 个原生元件/光源、33 个光学界面；实际引擎追迹得到四条终止于预期输出端口的光路。D/P 都到达回射镜并由各自 PBS 引出。列出的 AOM、ELL15、耦合器规划包络位于板内且互不重叠。</p>
+<p class="note">验证边界：AOM 是无衍射的占位件；光纤端口只是光线终点，没有效率、NA、MFD 或耦合损耗模型。激光外形和主要包络检查不能替代真实镜架、压叉、RF 电缆、工具空间和三维干涉检查。此版为可编辑光学布局草案，不是加工图或完整系统性能仿真。</p>
+<h2>下一轮需要收敛的量</h2><ol><li>实测激光输出 Dₓ、Dᵧ、束腰位置/发散和可用功率；确认隔离器及最终激光底座。</li><li>选定 397 nm 半英寸透镜、波片和镜架，再更新实际焦距、主平面和安装包络。</li><li>落实 AOM 晶体轴、偏振轴、RF 接头、垫高块与前后压片尺寸；配置零级光阱和 ELL15 rescue 两种状态。</li><li>四个出口目前采用单转向镜＋五轴 FiberPort，后续按耦合调整需求增设第二面转向镜，并完成 PM 轴对准。</li></ol>
+<p>桌面版官方来源：<a href="https://github.com/QPG-MIT/optiverse">QPG-MIT/optiverse</a>，v0.3.4，commit 2142eccae063594492ee176dae30b338c4e478a8。旧项目安装测试 57 项中 52 项通过、5 项失败，失败涉及过时保存格式/类型假设与颜色大小写；本原生 2.0 文件单独完成上述往返检查。</p></html>

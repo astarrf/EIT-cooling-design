@@ -1,0 +1,38 @@
+{
+  "entry_point": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_EIT_3d_gaussian_2026-11-12\\index.html",
+  "local_links_verified": 27,
+  "nominal_cad_checks_passed": true,
+  "browser_rotation_verified": false,
+  "frequency_reference_reviewed_on": "2026-11-13",
+  "manufacturing_ready": false,
+  "files": {
+    "index.html": {
+      "bytes": 29255,
+      "sha256": "06257f768688a76166c2192b57fdf75c7deb01411b5bb124dcdf475af4d4cf3f"
+    },
+    "cad\\397nm_EIT_low_axis_v1.step": {
+      "bytes": 50783605,
+      "sha256": "21f4f4312c31319af55ef1b11efc0ddf218c7d1adde337744de84df3d99b45cf"
+    },
+    "cad\\397nm_EIT_interactive_3d.html": {
+      "bytes": 23902190,
+      "sha256": "f9d51a6657f3e06f67f15f2792b3310c0a4e4eb36e5241651cd7a9f2515020ea"
+    },
+    "cad\\397nm_EIT_gaussian_overlay.html": {
+      "bytes": 24403438,
+      "sha256": "69eb5192a2fda4bddfd1465c40f211b101a139b4b65c28202c2e759bbfebc42f"
+    },
+    "analysis\\gaussian_results.json": {
+      "bytes": 71851,
+      "sha256": "1fa9aaf1d1f193ea5370de788d02da776ebf003da4def0755b21699bd1444b85"
+    },
+    "cad\\verification.json": {
+      "bytes": 28070,
+      "sha256": "d5ec30bdd2681edd8d4bf20ad3320c16500db687fcffba71f89e1be858c47dc6"
+    },
+    "frequency_reference.json": {
+      "bytes": 3859,
+      "sha256": "69cff347d3b21c9d6892460a04704ffa398a85aac23183840dd0c148aa2443f1"
+    }
+  }
+}

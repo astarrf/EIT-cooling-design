@@ -1,0 +1,1204 @@
+{
+  "retrieved_utc": "2026-11-12T00:08:23.204065+00:00",
+  "records": [
+    {
+      "part": "POLARIS-K05S1",
+      "product_url": "https://www.thorlabs.com/item/POLARIS-K05S1",
+      "downloads": [
+        {
+          "asset_name": "TTN023689-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.pdf?v=0116021918",
+          "file": "sources\\POLARIS-K05S1\\ttn023689-e0w.pdf",
+          "bytes": 2096169,
+          "sha256": "4717e20e4da8996007084de37e4d712d8f7af82cd25e261961e4d805c61b1faf",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "TTN023689-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.step?v=0116021926",
+          "file": "sources\\POLARIS-K05S1\\ttn023689-e0w.step",
+          "bytes": 8765160,
+          "sha256": "7dfee147d6694229a36425e8ffbb732a5f3fd3f28a758ea9d0512e83db9884ca",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "TTN023689-S01.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-s01.pdf?v=0116021927",
+          "file": "sources\\POLARIS-K05S1\\ttn023689-s01.pdf",
+          "bytes": 375503,
+          "sha256": "099a81a258cea9c974743c5062674eb4ae1a8c80acfee9ec4bde4886bc0e3dc6",
+          "content_type": "application/pdf"
+        }
+      ],
+      "id": "5eba1779-5f56-4b31-8bb1-2281a40d1ef4",
+      "name": "POLARIS-K05S1",
+      "assets": [
+        {
+          "id": "fd438bb6-b439-4aaf-a58c-a4e64d9a9d6e",
+          "name": "TTN023689-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.pdf?v=0116021918",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.pdf?v=0116021918"
+        },
+        {
+          "id": "00600a0f-56b7-4d0e-a872-215ec869e5ea",
+          "name": "TTN023689-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.dxf?v=0116021918",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.dxf?v=0116021918"
+        },
+        {
+          "id": "3d33f61c-f189-4da2-a898-c39b24ac1a75",
+          "name": "TTN023689-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.sldprt?v=0116021919",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.sldprt?v=0116021919"
+        },
+        {
+          "id": "8286fc90-d70b-482e-85eb-7d409454529a",
+          "name": "TTN023689-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.html?v=0116021920",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.html?v=0116021920"
+        },
+        {
+          "id": "ee2a5f43-7e57-4c6c-9242-9b543d06e047",
+          "name": "TTN023689-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.step?v=0116021926",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.step?v=0116021926"
+        },
+        {
+          "id": "8436a008-a0be-4d63-807b-c77e23c5a9ed",
+          "name": "TTN023689-S01.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-s01.pdf?v=0116021927",
+          "mimeType": null,
+          "group": "Spec Sheet",
+          "description": "Spec Sheet",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-s01.pdf?v=0116021927"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "RSP05",
+      "product_url": "https://www.thorlabs.com/item/RSP05",
+      "downloads": [
+        {
+          "asset_name": "6576-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.pdf?v=0116023804",
+          "file": "sources\\RSP05\\6576-e0w.pdf",
+          "bytes": 213704,
+          "sha256": "5dcdeb9de4a96a9bb5505269c054d9dd35def12f166603546dece211e4f9423b",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "6576-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.step?v=0116023806",
+          "file": "sources\\RSP05\\6576-e0w.step",
+          "bytes": 14093928,
+          "sha256": "fd58d08fa6f5e4482285265f60002766860f4be0d0a3f84ffd6dfedd7a15ad72",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "f5813744-79ba-46eb-a97f-b939b050c2e8",
+      "name": "RSP05",
+      "assets": [
+        {
+          "id": "ff0cd84b-f904-409c-bff1-827a9b82f935",
+          "name": "6576-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.pdf?v=0116023804",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.pdf?v=0116023804"
+        },
+        {
+          "id": "7df5b534-2bcb-4cb4-bc28-fb52f9041fed",
+          "name": "6576-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.dxf?v=0116023804",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.dxf?v=0116023804"
+        },
+        {
+          "id": "42fb99a5-a863-4813-a4d2-4497cbe0a7e0",
+          "name": "6576-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.sldprt?v=0116023805",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.sldprt?v=0116023805"
+        },
+        {
+          "id": "bafd96e7-4b56-4e0c-b09e-1ef8b06fa472",
+          "name": "6576-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.step?v=0116023806",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.step?v=0116023806"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "LMR05",
+      "product_url": "https://www.thorlabs.com/item/LMR05",
+      "downloads": [
+        {
+          "asset_name": "2606-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.pdf?v=0116125226",
+          "file": "sources\\LMR05\\2606-e0w.pdf",
+          "bytes": 136164,
+          "sha256": "47bc3ed98d07b61715531b25ab7f79e9deee3e517054dc6a81d67ab8fa6da0cf",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "2606-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.step?v=0116125226",
+          "file": "sources\\LMR05\\2606-e0w.step",
+          "bytes": 1303250,
+          "sha256": "5eefa00f14861a335a418fad389a67683d7826ff401432849e38792afa4686d2",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "9af2f245-baaf-4d51-9f30-b7f3a7acf13c",
+      "name": "LMR05",
+      "assets": [
+        {
+          "id": "525ec404-60b0-49a9-9bb8-d2a9396029f2",
+          "name": "2606-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.pdf?v=0116125226",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.pdf?v=0116125226"
+        },
+        {
+          "id": "d84d42c1-0bb8-492a-9b26-d12686f6c7cb",
+          "name": "2606-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.dxf?v=0116125226",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.dxf?v=0116125226"
+        },
+        {
+          "id": "763b8bb9-b4c2-4300-a180-9ce69a6ccb2b",
+          "name": "2606-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.sldprt?v=0116125226",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.sldprt?v=0116125226"
+        },
+        {
+          "id": "aa1c0663-e742-4eb0-b5e5-9721f6956f9e",
+          "name": "2606-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.step?v=0116125226",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.step?v=0116125226"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "PAF2A-5A",
+      "product_url": "https://www.thorlabs.com/item/PAF2A-5A",
+      "downloads": [
+        {
+          "asset_name": "TTN210977-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.pdf?v=0116015517",
+          "file": "sources\\PAF2A-5A\\ttn210977-e0w.pdf",
+          "bytes": 262918,
+          "sha256": "c42836491f73a2d34c874d8a3181cc73f3a6bef358b808a20136b2737a7f6192",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "TTN210977-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.step?v=0116015521",
+          "file": "sources\\PAF2A-5A\\ttn210977-e0w.step",
+          "bytes": 5693734,
+          "sha256": "7ef63b229de9acd48837861a85103fd282227d1226c1edc23a96acfdb4cb5ec5",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "8b440348-fc37-4445-870f-9c8eaad9233b",
+      "name": "PAF2A-5A",
+      "assets": [
+        {
+          "id": "981bdfb9-ff7a-4371-a420-8b4c119e50dc",
+          "name": "TTN210977-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.pdf?v=0116015517",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.pdf?v=0116015517"
+        },
+        {
+          "id": "31cbccce-fd24-4abd-ba46-3cebeb84e364",
+          "name": "TTN210977-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.dxf?v=0116015517",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.dxf?v=0116015517"
+        },
+        {
+          "id": "65ad46f7-40f7-42e7-b906-e28953da2042",
+          "name": "TTN210977-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.sldprt?v=0116015518",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.sldprt?v=0116015518"
+        },
+        {
+          "id": "2616d526-302d-4871-a03c-507944051461",
+          "name": "TTN210977-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.html?v=0116015520",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.html?v=0116015520"
+        },
+        {
+          "id": "94febaf7-d912-4092-816a-09035ba28167",
+          "name": "TTN210977-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.step?v=0116015521",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.step?v=0116015521"
+        },
+        {
+          "id": "e480ac18-e00f-47c9-b401-4244f546c583",
+          "name": "TTN132194-D02.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2-2a/ttn132194-d02.pdf?v=0116015613",
+          "mimeType": null,
+          "group": "Manual",
+          "description": "Manual",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2-2a/ttn132194-d02.pdf?v=0116015613"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "CP08FP",
+      "product_url": "https://www.thorlabs.com/item/CP08FP",
+      "downloads": [
+        {
+          "asset_name": "22264-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.pdf?v=0116110207",
+          "file": "sources\\CP08FP\\22264-e0w.pdf",
+          "bytes": 175044,
+          "sha256": "39598260620ccf6f2b6e95c97a099781b1714eb1479387d2edaffe432abd44f1",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "22264-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.step?v=0116110211",
+          "file": "sources\\CP08FP\\22264-e0w.step",
+          "bytes": 2420124,
+          "sha256": "0a5f3db10d606a24ace76a906d120e88c98e33d31a4724a255253d4b7a5da228",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "1f442c6c-33e6-4700-91aa-8f0f0b0f6d15",
+      "name": "CP08FP",
+      "assets": [
+        {
+          "id": "89f5422c-9092-4f7e-9ef5-2847e2a07502",
+          "name": "22264-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.pdf?v=0116110207",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.pdf?v=0116110207"
+        },
+        {
+          "id": "fe115694-be59-48af-9a21-9297562f0952",
+          "name": "22264-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.dxf?v=0116110208",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.dxf?v=0116110208"
+        },
+        {
+          "id": "7efccdc1-7a0d-4898-a835-710c9e0abd34",
+          "name": "22264-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.sldprt?v=0116110209",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.sldprt?v=0116110209"
+        },
+        {
+          "id": "4ce01bae-a4c0-48c1-8fbd-cd37d03ac152",
+          "name": "22264-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.html?v=0116110209",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.html?v=0116110209"
+        },
+        {
+          "id": "ac029646-db0f-49d0-aa30-140bb633a2c1",
+          "name": "22264-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.step?v=0116110211",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.step?v=0116110211"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "PH082E",
+      "product_url": "https://www.thorlabs.com/item/PH082E",
+      "downloads": [
+        {
+          "asset_name": "23767-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.pdf?v=0116020912",
+          "file": "sources\\PH082E\\23767-e0w.pdf",
+          "bytes": 166096,
+          "sha256": "de6568269373efcc892a051428aaebbfb90776ebb9d7ecceae8d5af34726d5c1",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "23767-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.step?v=0116020914",
+          "file": "sources\\PH082E\\23767-e0w.step",
+          "bytes": 2311049,
+          "sha256": "33769cdc5bf43aa811dee4f5c97523cc793916fdba51f19f7982063e37f9c063",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "98113c7c-e5c6-47cc-b541-089614a4e744",
+      "name": "PH082E",
+      "assets": [
+        {
+          "id": "52cf9501-2461-466d-952a-606e30c66b19",
+          "name": "23767-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.pdf?v=0116020912",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.pdf?v=0116020912"
+        },
+        {
+          "id": "ea98d6f4-717f-4393-a81c-1990cb4a2833",
+          "name": "23767-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.dxf?v=0116020912",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.dxf?v=0116020912"
+        },
+        {
+          "id": "448e71d4-d86c-479b-984e-a30fac0c6eb2",
+          "name": "23767-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.sldprt?v=0116020913",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.sldprt?v=0116020913"
+        },
+        {
+          "id": "cc12f016-7a28-404d-b20c-5ed95248e588",
+          "name": "23767-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.html?v=0116020913",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.html?v=0116020913"
+        },
+        {
+          "id": "b68009d9-8eef-4cb8-834d-6cc57e2de2fb",
+          "name": "23767-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph0/ph082e/23767-e0w.step?v=0116020914",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph0/ph082e/23767-e0w.step?v=0116020914"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "TR1",
+      "product_url": "https://www.thorlabs.com/item/TR1",
+      "downloads": [
+        {
+          "asset_name": "0333-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.pdf?v=0116032821",
+          "file": "sources\\TR1\\0333-e0w.pdf",
+          "bytes": 163792,
+          "sha256": "537274faf9cb3c391eb65e0ed0753d7caabd4e2463d7daf0015dad974089cf51",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "0333-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.step?v=0116032823",
+          "file": "sources\\TR1\\0333-e0w.step",
+          "bytes": 235838,
+          "sha256": "e5c48e86afd43c040464663f136158d2d27ddbb3b7ea22cd259d7707420a1936",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "b04461a3-ebb6-4c31-b2e7-1721b34815fc",
+      "name": "TR1",
+      "assets": [
+        {
+          "id": "823ed453-5159-4962-b964-abda5b669b76",
+          "name": "0333-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.pdf?v=0116032821",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.pdf?v=0116032821"
+        },
+        {
+          "id": "c8b39552-662e-44a9-b915-945f0593bc00",
+          "name": "0333-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.dxf?v=0116032822",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.dxf?v=0116032822"
+        },
+        {
+          "id": "3b79398b-386a-42c8-9c8a-eae8739c6390",
+          "name": "0333-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.sldprt?v=0116032822",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.sldprt?v=0116032822"
+        },
+        {
+          "id": "bcc640a1-cf7b-4181-be06-5d22e3ecd91d",
+          "name": "0333-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.step?v=0116032823",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.step?v=0116032823"
+        },
+        {
+          "id": "3260071f-361d-4cb7-9325-4b42238fe056",
+          "name": "0333-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.html?v=0116032823",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.html?v=0116032823"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "CF125C",
+      "product_url": "https://www.thorlabs.com/item/CF125C",
+      "downloads": [
+        {
+          "asset_name": "CF125C-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.pdf?v=0929060100",
+          "file": "sources\\CF125C\\cf125c-e0w.pdf",
+          "bytes": 93247,
+          "sha256": "16e06a45c50ddb5392af5fc46f8b0b204c29bdd923e1c01e8352ae6ca17469d0",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "CF125C-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.step?v=0929060100",
+          "file": "sources\\CF125C\\cf125c-e0w.step",
+          "bytes": 1602936,
+          "sha256": "4fc8a3b7c8f2bde1d3fad6868251f88ff9f13230364717b6171b03466847fa22",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "8d00c5ce-f2a1-4e8f-af4e-fb0e1c1abf15",
+      "name": "CF125C",
+      "assets": [
+        {
+          "id": "41117983-b713-43c8-8938-0c926e273d1b",
+          "name": "CF125C-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.pdf?v=0929060100",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.pdf?v=0929060100"
+        },
+        {
+          "id": "f72b9bde-a749-43fd-bdc8-260dde5f44c7",
+          "name": "CF125C-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.dxf?v=0929060059",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.dxf?v=0929060059"
+        },
+        {
+          "id": "b043c7a7-8433-4b87-a233-6c22412d3b99",
+          "name": "CF125C-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.sldprt?v=0929060100",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.sldprt?v=0929060100"
+        },
+        {
+          "id": "ee016566-e09b-4d9c-810e-b5ffdc72f79d",
+          "name": "CF125C-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.html?v=0929060100",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.html?v=0929060100"
+        },
+        {
+          "id": "33d3448a-0e2f-4c7e-b200-f48085c2d769",
+          "name": "CF125C-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.step?v=0929060100",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cf/cf1/cf125c/cf125c-e0w.step?v=0929060100"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "BA1S",
+      "product_url": "https://www.thorlabs.com/item/BA1S",
+      "downloads": [
+        {
+          "asset_name": "0079-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.pdf?v=0116103817",
+          "file": "sources\\BA1S\\0079-e0w.pdf",
+          "bytes": 120372,
+          "sha256": "12bb57f634c3b2697dea463d0e59ad181b9df97d34c314bda1efaa85b27b1463",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "0079-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.step?v=0116103819",
+          "file": "sources\\BA1S\\0079-e0w.step",
+          "bytes": 1002077,
+          "sha256": "29d684e2e4fd47ba74995826154dd9b1461fa03d4f226ab3f982ed53d60a64b3",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "b085f37a-2092-4ad6-a5c7-200f7a74d6a2",
+      "name": "BA1S",
+      "assets": [
+        {
+          "id": "224caf41-b98e-4323-80c8-1d1ce6e1de0f",
+          "name": "0079-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.pdf?v=0116103817",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.pdf?v=0116103817"
+        },
+        {
+          "id": "00a01eb1-813e-46af-b72c-d7db03fc8c4c",
+          "name": "0079-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.dxf?v=0116103817",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.dxf?v=0116103817"
+        },
+        {
+          "id": "111c575b-ad39-4cd6-9c95-c54e7c0d0419",
+          "name": "0079-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.sldprt?v=0116103817",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.sldprt?v=0116103817"
+        },
+        {
+          "id": "edbbf84c-cdde-4fdf-87fb-079f27aee9df",
+          "name": "0079-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.step?v=0116103819",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.step?v=0116103819"
+        },
+        {
+          "id": "9ce79320-0dca-4a8d-9c6b-b87b348bdb8b",
+          "name": "0079-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.html?v=0116103818",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.html?v=0116103818"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "ELL15",
+      "product_url": "https://www.thorlabs.com/item/ELL15",
+      "downloads": [
+        {
+          "asset_name": "DTN000949-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.pdf?v=0116111856",
+          "file": "sources\\ELL15\\dtn000949-e0w.pdf",
+          "bytes": 684992,
+          "sha256": "0fe64599b071b8b5ab1db82d7deab5bd60afd9f47d36add190f78521cc2a930e",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "DTN000949-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.step?v=0116111909",
+          "file": "sources\\ELL15\\dtn000949-e0w.step",
+          "bytes": 33452676,
+          "sha256": "3a59d83ba17c114fe300c3d0493bc35be8767d458da50c5c5d68e8b16b48fbfd",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "ecffc967-dee4-4844-87c7-6435ec0e1e79",
+      "name": "ELL15",
+      "assets": [
+        {
+          "id": "48da90a0-a762-4299-958e-052725931ced",
+          "name": "DTN000949-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.pdf?v=0116111856",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.pdf?v=0116111856"
+        },
+        {
+          "id": "081c33e9-a27e-493a-8ad6-1c3aed9f654b",
+          "name": "DTN000949-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.dxf?v=0116111857",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.dxf?v=0116111857"
+        },
+        {
+          "id": "f1b8b02e-109b-4325-b48c-313a93ca7a79",
+          "name": "DTN000949-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.sldprt?v=0116111858",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.sldprt?v=0116111858"
+        },
+        {
+          "id": "1cde63f8-e460-4b5a-8c10-a5877dc4e936",
+          "name": "DTN000949-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.html?v=0116111905",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.html?v=0116111905"
+        },
+        {
+          "id": "5cc72227-62e5-48dc-a311-569616f337a4",
+          "name": "DTN000949-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.step?v=0116111909",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.step?v=0116111909"
+        },
+        {
+          "id": "071fba39-2ff2-424c-9256-648330c64d82",
+          "name": "DTN000949-D02.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15k/dtn000949-d02.pdf?v=0116111909",
+          "mimeType": null,
+          "group": "Manual",
+          "description": "Manual",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15k/dtn000949-d02.pdf?v=0116111909"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "BSH05",
+      "product_url": "https://www.thorlabs.com/item/BSH05",
+      "downloads": [
+        {
+          "asset_name": "TTN157497-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.pdf?v=0116104514",
+          "file": "sources\\BSH05\\ttn157497-e0w.pdf",
+          "bytes": 161680,
+          "sha256": "d977819009186984a210446353ba232c8e7a4786a156bdf17563fc32ac578cc5",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "TTN157497-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.step?v=0116104517",
+          "file": "sources\\BSH05\\ttn157497-e0w.step",
+          "bytes": 2402807,
+          "sha256": "ade0651eed14b8969c95d56a83df7ffa2f4dfa12d0da7eb961e6bba341cfd969",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "7f50c182-89d1-4bbc-b5e4-60e47ef56161",
+      "name": "BSH05",
+      "assets": [
+        {
+          "id": "edd07c3e-74e6-4df6-9922-da7c99de82e0",
+          "name": "TTN157497-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.pdf?v=0116104514",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.pdf?v=0116104514"
+        },
+        {
+          "id": "635f8f89-b842-4528-87fe-46c3dfa375fd",
+          "name": "TTN157497-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.dxf?v=0116104515",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.dxf?v=0116104515"
+        },
+        {
+          "id": "8defe29a-1aef-4051-a72b-8ebd5dc7b9b6",
+          "name": "TTN157497-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.sldprt?v=0116104515",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.sldprt?v=0116104515"
+        },
+        {
+          "id": "77397080-a845-478a-b1f0-da2591f099cd",
+          "name": "TTN157497-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.html?v=0116104516",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.html?v=0116104516"
+        },
+        {
+          "id": "8ce52a23-8226-418c-aeda-f7e5442a39e1",
+          "name": "TTN157497-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.step?v=0116104517",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.step?v=0116104517"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "PBS101",
+      "product_url": "https://www.thorlabs.com/item/PBS101",
+      "downloads": [
+        {
+          "asset_name": "19026-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.pdf?v=0116015949",
+          "file": "sources\\PBS101\\19026-e0w.pdf",
+          "bytes": 137693,
+          "sha256": "2985147b8f005f3e43cd09c2af6e5beb4db316615a4f48d90793111c3e79e2d7",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "19026-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.step?v=0116015950",
+          "file": "sources\\PBS101\\19026-e0w.step",
+          "bytes": 633665,
+          "sha256": "b7944ae65e94ff2b85680ee7bbe02e4fd5c5d316f1651d5e1e8a3b7b05abdee7",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "c7e1c43d-3d06-4720-a244-90dc6e121637",
+      "name": "PBS101",
+      "assets": [
+        {
+          "id": "86534933-f2ed-4c1e-b591-fc660706bea7",
+          "name": "19026-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.pdf?v=0116015949",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.pdf?v=0116015949"
+        },
+        {
+          "id": "86594f6d-26f7-4ad8-a114-15bbc3564206",
+          "name": "19026-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.dxf?v=0116015950",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.dxf?v=0116015950"
+        },
+        {
+          "id": "7b1d4ca0-a638-4ee8-948c-939322ad4255",
+          "name": "19026-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.sldprt?v=0116015950",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.sldprt?v=0116015950"
+        },
+        {
+          "id": "b0f32c81-e020-402a-8988-41f2ec225f3b",
+          "name": "19026-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.step?v=0116015950",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.step?v=0116015950"
+        },
+        {
+          "id": "aa0dd147-b164-4f14-8f32-5b6be81c8199",
+          "name": "19026-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.html?v=0116015951",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.html?v=0116015951"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "LA4600-A",
+      "product_url": "https://www.thorlabs.com/item/LA4600-A",
+      "downloads": [
+        {
+          "asset_name": "CTN017531-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.pdf?v=0116121710",
+          "file": "sources\\LA4600-A\\ctn017531-e0w.pdf",
+          "bytes": 150793,
+          "sha256": "5505dd09ba390416d6cf9cea518310b5f7d820caf78ade6a91b2ee588c77fc91",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "CTN017531-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.step?v=0116121712",
+          "file": "sources\\LA4600-A\\ctn017531-e0w.step",
+          "bytes": 178503,
+          "sha256": "b6eeac0cc612a42f1e12d849cb572e9d6e49c0526920092f7f565adf77036420",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "CTN017531-S02.zar",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-s02.zar?v=0116121712",
+          "file": "sources\\LA4600-A\\ctn017531-s02.zar",
+          "bytes": 140997,
+          "sha256": "2f91797ccc9da9a9988e8d387f68043a0138010fc3c050f5b8b19cf2e6f9137e",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "CTN017531-S03.zmx",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-s03.zmx?v=0116121713",
+          "file": "sources\\LA4600-A\\ctn017531-s03.zmx",
+          "bytes": 5986,
+          "sha256": "ca39105d70a868b458e021623d20110d301ca4a9cc40047c7987b9923e4e29fd",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "a6a5b7e4-d856-48fc-90d1-886a1c582bba",
+      "name": "LA4600-A",
+      "assets": [
+        {
+          "id": "2a530e99-3526-4558-953b-ac311a1635f9",
+          "name": "CTN017531-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.pdf?v=0116121710",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.pdf?v=0116121710"
+        },
+        {
+          "id": "abce5ab6-e1e3-4539-8ec7-56a2832d7a12",
+          "name": "CTN017531-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.dxf?v=0116121710",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.dxf?v=0116121710"
+        },
+        {
+          "id": "441b832a-6760-438a-9285-0af02527f26c",
+          "name": "CTN017531-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.sldprt?v=0116121711",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.sldprt?v=0116121711"
+        },
+        {
+          "id": "2e91f329-4736-4775-96dc-fff8671745c5",
+          "name": "CTN017531-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.html?v=0116121711",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.html?v=0116121711"
+        },
+        {
+          "id": "dc5dc2f7-6eff-46f6-bf8a-b883a12f711a",
+          "name": "CTN017531-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.step?v=0116121712",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.step?v=0116121712"
+        },
+        {
+          "id": "34e400fc-039a-403b-8b86-f259948ec608",
+          "name": "CTN017531-S02.zar",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-s02.zar?v=0116121712",
+          "mimeType": null,
+          "group": "Zemax (ZAR)",
+          "description": "Zemax (ZAR)",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-s02.zar?v=0116121712"
+        },
+        {
+          "id": "291c1ad6-720a-4b1a-b97c-575ccc5d4063",
+          "name": "CTN017531-S03.zmx",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-s03.zmx?v=0116121713",
+          "mimeType": null,
+          "group": "Zemax (ZMX)",
+          "description": "Zemax (ZMX)",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-s03.zmx?v=0116121713"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "LA4327-A",
+      "product_url": "https://www.thorlabs.com/item/LA4327-A",
+      "downloads": [
+        {
+          "asset_name": "CTN017529-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.pdf?v=0116121609",
+          "file": "sources\\LA4327-A\\ctn017529-e0w.pdf",
+          "bytes": 151214,
+          "sha256": "c8ae3f6b1803fb702b4c067d677bfadaf90baca1421f0a28b512e6ac5ee8632d",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "CTN017529-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.step?v=0116121611",
+          "file": "sources\\LA4327-A\\ctn017529-e0w.step",
+          "bytes": 138398,
+          "sha256": "6d0c44fc426702be40232415bfc05d9624da06a20234ecf251dc9b4809586c82",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "CTN017529-S02.zar",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-s02.zar?v=0116121611",
+          "file": "sources\\LA4327-A\\ctn017529-s02.zar",
+          "bytes": 140980,
+          "sha256": "b664f91e3ceb36f1ec40b55587ba6e134784f2502f878ce3ebffba2e121ba44d",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "CTN017529-S03.zmx",
+          "url": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-s03.zmx?v=0116121611",
+          "file": "sources\\LA4327-A\\ctn017529-s03.zmx",
+          "bytes": 5984,
+          "sha256": "24c8da470bec47fc3ad5663517184903b4a1b9d47369038e7604951a01d67c3c",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "6c4b90aa-3177-4eee-8fa1-b85822c9486d",
+      "name": "LA4327-A",
+      "assets": [
+        {
+          "id": "1878817a-e27d-42e9-8de0-fbaa36ff3bc2",
+          "name": "CTN017529-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.pdf?v=0116121609",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.pdf?v=0116121609"
+        },
+        {
+          "id": "5517402e-9673-4b04-8dcc-868e6614d6c7",
+          "name": "CTN017529-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.dxf?v=0116121609",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.dxf?v=0116121609"
+        },
+        {
+          "id": "5cf174fd-36b5-48fe-b9b0-6a7610724034",
+          "name": "CTN017529-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.sldprt?v=0116121609",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.sldprt?v=0116121609"
+        },
+        {
+          "id": "b3fd140d-e773-4b0c-811b-e9c25da0eb14",
+          "name": "CTN017529-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.html?v=0116121610",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.html?v=0116121610"
+        },
+        {
+          "id": "cdeb0e25-6284-4b16-8e57-c725232954d3",
+          "name": "CTN017529-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.step?v=0116121611",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-e0w.step?v=0116121611"
+        },
+        {
+          "id": "9e091dbe-8985-43a1-9748-8c8dc9a110d3",
+          "name": "CTN017529-S02.zar",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-s02.zar?v=0116121611",
+          "mimeType": null,
+          "group": "Zemax (ZAR)",
+          "description": "Zemax (ZAR)",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-s02.zar?v=0116121611"
+        },
+        {
+          "id": "0326e777-d7be-4871-a1bb-4b1c36644245",
+          "name": "CTN017529-S03.zmx",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4327-a/ctn017529-s03.zmx?v=0116121611",
+          "mimeType": null,
+          "group": "Zemax (ZMX)",
+          "description": "Zemax (ZMX)",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4327-a/ctn017529-s03.zmx?v=0116121611"
+        }
+      ],
+      "status": "metadata_retrieved"
+    },
+    {
+      "part": "C453TMD-A",
+      "product_url": "https://www.thorlabs.com/item/C453TMD-A",
+      "downloads": [
+        {
+          "asset_name": "TTN202424-E0W.pdf",
+          "url": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.pdf?v=0116104944",
+          "file": "sources\\C453TMD-A\\ttn202424-e0w.pdf",
+          "bytes": 126413,
+          "sha256": "5165fd17f05dde6fbf5646242869518dc88f1473232a2bd6ada29e0af47b7be1",
+          "content_type": "application/pdf"
+        },
+        {
+          "asset_name": "TTN202424-E0W.step",
+          "url": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.step?v=0116104946",
+          "file": "sources\\C453TMD-A\\ttn202424-e0w.step",
+          "bytes": 563482,
+          "sha256": "19397f26cb1f9772f95a20470241f6f6c4f12260bff0063cf73ae85958cf19f6",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "TTN202424-S02.zar",
+          "url": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s02.zar?v=0116104947",
+          "file": "sources\\C453TMD-A\\ttn202424-s02.zar",
+          "bytes": 165672,
+          "sha256": "c0f3b6d4a3f647fb70b7974b2e5653c1970a18e8654a9cd2fffd554711c1ab67",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "asset_name": "TTN202424-S03.zmx",
+          "url": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s03.zmx?v=0116104947",
+          "file": "sources\\C453TMD-A\\ttn202424-s03.zmx",
+          "bytes": 6234,
+          "sha256": "ed827463dcda846ff50615520fba025eca5be1b792a783362b93e89d03d1bd9b",
+          "content_type": "application/octet-stream"
+        }
+      ],
+      "id": "dcd671dc-c431-4f59-984b-2e1f9e88a9b9",
+      "name": "C453TMD-A",
+      "assets": [
+        {
+          "id": "997e77c1-a45e-4bc6-ab8b-72768019ca02",
+          "name": "TTN202424-E0W.pdf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.pdf?v=0116104944",
+          "mimeType": null,
+          "group": "CAD PDF",
+          "description": "CAD PDF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.pdf?v=0116104944"
+        },
+        {
+          "id": "c9fad57f-ed1d-4d8f-ac4d-a2acd2962d19",
+          "name": "TTN202424-E0W.dxf",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.dxf?v=0116104945",
+          "mimeType": null,
+          "group": "CAD DXF",
+          "description": "CAD DXF",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.dxf?v=0116104945"
+        },
+        {
+          "id": "f441e249-7b29-432e-8d07-10a00ff5369e",
+          "name": "TTN202424-E0W.sldprt",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.sldprt?v=0116104945",
+          "mimeType": null,
+          "group": "Solidworks",
+          "description": "Solidworks",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.sldprt?v=0116104945"
+        },
+        {
+          "id": "971e85cc-a580-4eef-8cd4-793e30a298b8",
+          "name": "TTN202424-E0W.html",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.html?v=0116104946",
+          "mimeType": null,
+          "group": "eDrawing / 3D Model",
+          "description": "eDrawing / 3D Model",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.html?v=0116104946"
+        },
+        {
+          "id": "a189f1bc-4125-4b54-a422-4f3c51da00f8",
+          "name": "TTN202424-E0W.step",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.step?v=0116104946",
+          "mimeType": null,
+          "group": "Step",
+          "description": "Step",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.step?v=0116104946"
+        },
+        {
+          "id": "34fdcc66-bd8c-4ccd-97e7-47c6d75906e4",
+          "name": "TTN202424-S02.zar",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s02.zar?v=0116104947",
+          "mimeType": null,
+          "group": "Zemax (ZAR)",
+          "description": "Zemax (ZAR)",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s02.zar?v=0116104947"
+        },
+        {
+          "id": "97d3a22e-cc23-488e-bbb9-8362853f4461",
+          "name": "TTN202424-S03.zmx",
+          "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s03.zmx?v=0116104947",
+          "mimeType": null,
+          "group": "Zemax (ZMX)",
+          "description": "Zemax (ZMX)",
+          "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s03.zmx?v=0116104947"
+        }
+      ],
+      "status": "metadata_retrieved"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-10",
+  "application": "Optical Layout Designer",
+  "observed_window_title": "397nm_fiber_compact_v6.json — Optical Layout Designer",
+  "observed_tab": "Layout",
+  "observed_board_mm": [914.4, 609.6],
+  "observed_parts": 95,
+  "observed_beam_segments": 93,
+  "native_file_loaded": true,
+  "unsaved_indicator_observed": false,
+  "visual_review": "Native layout and separate installation-envelope export inspected. Original v5 and BOM hashes verified unchanged.",
+  "scope": "2D optical layout and planning envelopes; full mechanical CAD and experimental validation remain open."
+}

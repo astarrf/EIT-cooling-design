@@ -1,0 +1,111 @@
+{
+  "id": "c7e1c43d-3d06-4720-a244-90dc6e121637",
+  "code": "PBS101",
+  "name": "PBS101",
+  "assets": [
+    {
+      "id": "86534933-f2ed-4c1e-b591-fc660706bea7",
+      "name": "19026-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.pdf?v=0116015949",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.pdf?v=0116015949"
+    },
+    {
+      "id": "86594f6d-26f7-4ad8-a114-15bbc3564206",
+      "name": "19026-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.dxf?v=0116015950",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.dxf?v=0116015950"
+    },
+    {
+      "id": "7b1d4ca0-a638-4ee8-948c-939322ad4255",
+      "name": "19026-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.sldprt?v=0116015950",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.sldprt?v=0116015950"
+    },
+    {
+      "id": "b0f32c81-e020-402a-8988-41f2ec225f3b",
+      "name": "19026-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.step?v=0116015950",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.step?v=0116015950"
+    },
+    {
+      "id": "aa0dd147-b164-4f14-8f32-5b6be81c8199",
+      "name": "19026-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pb/pbs/pbs101/19026-e0w.html?v=0116015951",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pb/pbs/pbs101/19026-e0w.html?v=0116015951"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "Title",
+      "content": "10 mm Polarizing Beamsplitter Cube, 420 - 680 nm"
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Broadband Polarizing Beamsplitter Cubes"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Broadband Polarizing Beamsplitter Cubes\",\"/broadband-polarizing-beamsplitter-cubes\"],[\"Polarizing Beamsplitting Cubes\",\"/polarizing-beamsplitting-cubes\"],[\"Polarizing Beamsplitters\",\"/polarizing-beamsplitters\"],[\"Polarizers\",\"/polarizers\"],[\"Polarization Optics\",\"/polarization-optics\"],[\"Optics\",\"/optics\"],[\"All Products\",\"/main-visual-navigation\"],[\"PBS101\",\"/item/pbs101\"]]"
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/pbs101"
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/broadband-polarizing-beamsplitter-cubes"
+    }
+  ]
+}

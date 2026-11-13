@@ -1,0 +1,561 @@
+[
+  {
+    "ref": "WM-PICK",
+    "kind": "beam_splitter",
+    "x_mm": 265,
+    "y_mm": 345,
+    "group": "Input and splitting",
+    "notes": "3% is a visualization assumption, not a selected splitter or actual power requirement. Optiverse drops beams below its internal 2% splitter cutoff.",
+    "footprint_mm": null,
+    "model": {
+      "split_T": 97,
+      "split_R": 3
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-EIT",
+    "kind": "polarizing_interface",
+    "x_mm": 230,
+    "y_mm": 345,
+    "group": "Input and splitting",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 22.5
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "PBS-EIT",
+    "kind": "beam_splitter",
+    "x_mm": 190,
+    "y_mm": 345,
+    "group": "Input and splitting",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "is_polarizing": true,
+      "pbs_transmission_axis_deg": 0
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "M-IN",
+    "kind": "mirror",
+    "x_mm": 90,
+    "y_mm": 345,
+    "group": "Input and splitting",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "+",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-DP",
+    "kind": "polarizing_interface",
+    "x_mm": 90,
+    "y_mm": 300,
+    "group": "Input and splitting",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 22.5
+    },
+    "line": "h",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "PBS-DP",
+    "kind": "beam_splitter",
+    "x_mm": 90,
+    "y_mm": 245.0,
+    "group": "Input and splitting",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "is_polarizing": true,
+      "pbs_transmission_axis_deg": 0
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "M-P-IN",
+    "kind": "mirror",
+    "x_mm": 90,
+    "y_mm": 100,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "M-EIT",
+    "kind": "mirror",
+    "x_mm": 190,
+    "y_mm": 425,
+    "group": "EIT link",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-EIT-OUT",
+    "kind": "polarizing_interface",
+    "x_mm": 145,
+    "y_mm": 425,
+    "group": "EIT link",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 45
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "Q-EIT-OUT",
+    "kind": "polarizing_interface",
+    "x_mm": 110,
+    "y_mm": 425,
+    "group": "EIT link",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 90,
+      "fast_axis_deg": 0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "EIT PM OUT",
+    "kind": "beam_block",
+    "x_mm": 60,
+    "y_mm": 425,
+    "group": "EIT link",
+    "notes": "397 nm PM; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+    "footprint_mm": [
+      40.6,
+      40.6
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "M-WM",
+    "kind": "mirror",
+    "x_mm": 265,
+    "y_mm": 425,
+    "group": "Wavemeter",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "+",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "WM OUT",
+    "kind": "beam_block",
+    "x_mm": 360,
+    "y_mm": 425,
+    "group": "Wavemeter",
+    "notes": "397 nm fiber; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+    "footprint_mm": [
+      40.6,
+      40.6
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-D",
+    "kind": "polarizing_interface",
+    "x_mm": 120,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 45
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "PBS-D",
+    "kind": "beam_splitter",
+    "x_mm": 155,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "is_polarizing": true,
+      "pbs_transmission_axis_deg": 0
+    },
+    "line": "+",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "L-D",
+    "kind": "lens",
+    "x_mm": 210.0,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "12.7 mm optic priority. EFL=150 mm at 397 nm is an ideal planning assumption, not a selected vendor part.",
+    "footprint_mm": null,
+    "model": {
+      "efl_mm": 150.0,
+      "clear_aperture_mm": 11.0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "AOM-D",
+    "kind": "placeholder",
+    "x_mm": 366.1879751241743,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "Brimrose TEM-110-25-397. 80 x 70 mm provisional reservation includes riser, front/rear clamp concept and connector access; travel and hole pattern TBD. AOM optical axis is only a reference marker; no diffraction or frequency shift simulated.",
+    "footprint_mm": [
+      80,
+      70
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 25
+  },
+  {
+    "ref": "CAT-D",
+    "kind": "lens",
+    "x_mm": 466.1879751241743,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "Ideal design EFL at 397 nm; actual half-inch lens and principal planes TBD.",
+    "footprint_mm": null,
+    "model": {
+      "efl_mm": 100.0,
+      "clear_aperture_mm": 11.0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "Q-D",
+    "kind": "polarizing_interface",
+    "x_mm": 426.1879751241743,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "D QWP moved before cat lens to free space for ELL15. It stays downstream of AOM and is traversed twice.",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 90,
+      "fast_axis_deg": 45
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "ELL15",
+    "kind": "placeholder",
+    "x_mm": 516.1879751241743,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "Order selector planning envelope only. ELL15 50 x 50 mm provisional reserve carried from v6; rescue 0/0 to same fiber unverified. No aperture/order separation simulated.",
+    "footprint_mm": [
+      50,
+      50
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "RET-D",
+    "kind": "mirror",
+    "x_mm": 566.1879751241743,
+    "y_mm": 245.0,
+    "group": "Doppler",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "M-D-OUT",
+    "kind": "mirror",
+    "x_mm": 155,
+    "y_mm": 185,
+    "group": "Doppler",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-D-OUT",
+    "kind": "polarizing_interface",
+    "x_mm": 205,
+    "y_mm": 185,
+    "group": "Doppler",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 45
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "Q-D-OUT",
+    "kind": "polarizing_interface",
+    "x_mm": 245,
+    "y_mm": 185,
+    "group": "Doppler",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 90,
+      "fast_axis_deg": 0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "D FIBER",
+    "kind": "beam_block",
+    "x_mm": 305,
+    "y_mm": 185,
+    "group": "Doppler",
+    "notes": "397 nm fiber; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+    "footprint_mm": [
+      40.6,
+      40.6
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-P",
+    "kind": "polarizing_interface",
+    "x_mm": 120,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "PBS-P",
+    "kind": "beam_splitter",
+    "x_mm": 155,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "is_polarizing": true,
+      "pbs_transmission_axis_deg": 0
+    },
+    "line": "+",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "L-P",
+    "kind": "lens",
+    "x_mm": 210.0,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "12.7 mm optic priority. EFL=150 mm at 397 nm is an ideal planning assumption, not a selected vendor part.",
+    "footprint_mm": null,
+    "model": {
+      "efl_mm": 150.0,
+      "clear_aperture_mm": 11.0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "AOM-P",
+    "kind": "placeholder",
+    "x_mm": 368.5354418837761,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "Brimrose TEM-110-25-397. 80 x 70 mm provisional reservation includes riser, front/rear clamp concept and connector access; travel and hole pattern TBD. AOM optical axis is only a reference marker; no diffraction or frequency shift simulated.",
+    "footprint_mm": [
+      80,
+      70
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 25
+  },
+  {
+    "ref": "CAT-P",
+    "kind": "lens",
+    "x_mm": 443.5354418837761,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "Ideal design EFL at 397 nm; actual half-inch lens and principal planes TBD.",
+    "footprint_mm": null,
+    "model": {
+      "efl_mm": 75.0,
+      "clear_aperture_mm": 11.0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "Q-P",
+    "kind": "polarizing_interface",
+    "x_mm": 468.5354418837761,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "D QWP moved before cat lens to free space for ELL15. It stays downstream of AOM and is traversed twice.",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 90,
+      "fast_axis_deg": 45
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "SEL-P",
+    "kind": "placeholder",
+    "x_mm": 493.5354418837761,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "Order selector planning envelope only. ELL15 50 x 50 mm provisional reserve carried from v6; rescue 0/0 to same fiber unverified. No aperture/order separation simulated.",
+    "footprint_mm": [
+      16,
+      16
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "RET-P",
+    "kind": "mirror",
+    "x_mm": 518.5354418837761,
+    "y_mm": 100.0,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "M-P-OUT",
+    "kind": "mirror",
+    "x_mm": 155,
+    "y_mm": 40,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "reflectivity": 100
+    },
+    "line": "-",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "H-P-OUT",
+    "kind": "polarizing_interface",
+    "x_mm": 205,
+    "y_mm": 40,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 180,
+      "fast_axis_deg": 45
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "Q-P-OUT",
+    "kind": "polarizing_interface",
+    "x_mm": 245,
+    "y_mm": 40,
+    "group": "Pumping",
+    "notes": "",
+    "footprint_mm": null,
+    "model": {
+      "polarizer_subtype": "waveplate",
+      "phase_shift_deg": 90,
+      "fast_axis_deg": 0
+    },
+    "line": "v",
+    "size_mm": 12.7
+  },
+  {
+    "ref": "P FIBER",
+    "kind": "beam_block",
+    "x_mm": 305,
+    "y_mm": 40,
+    "group": "Pumping",
+    "notes": "397 nm PM; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+    "footprint_mm": [
+      40.6,
+      40.6
+    ],
+    "model": {},
+    "line": "v",
+    "size_mm": 12.7
+  }
+]

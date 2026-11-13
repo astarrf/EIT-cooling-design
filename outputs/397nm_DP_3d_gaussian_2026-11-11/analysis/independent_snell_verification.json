@@ -1,0 +1,55 @@
+{
+  "method": "Independent vector Snell refraction with exact spherical intersections, compared with ABCD at matching vertex planes",
+  "finite_sample_domain": "ray heights -1.8..1.8 mm, incoming angles -14,0,+14 mrad; diagnostic, not a full aberration wave-optics calculation",
+  "results": [
+    {
+      "lens": "focus",
+      "reverse": false,
+      "near_axis_max_height_error_nm": 5.4886000258602685e-08,
+      "near_axis_max_angle_error_nrad": 2.054995950696078e-06,
+      "sampled_field_max_height_error_um": 0.2928887954065651,
+      "sampled_field_max_angle_error_mrad": 0.009454414142605729
+    },
+    {
+      "lens": "focus",
+      "reverse": true,
+      "near_axis_max_height_error_nm": 4.962176503031657e-08,
+      "near_axis_max_angle_error_nrad": 1.11295216478121e-06,
+      "sampled_field_max_height_error_um": 0.3871187302035839,
+      "sampled_field_max_angle_error_mrad": 0.015347185185247969
+    },
+    {
+      "lens": "D",
+      "reverse": false,
+      "near_axis_max_height_error_nm": 1.111159775302184e-07,
+      "near_axis_max_angle_error_nrad": 3.7293657880821743e-06,
+      "sampled_field_max_height_error_um": 0.781849316014771,
+      "sampled_field_max_angle_error_mrad": 0.03959202264353784
+    },
+    {
+      "lens": "D",
+      "reverse": true,
+      "near_axis_max_height_error_nm": 1.030536333351817e-07,
+      "near_axis_max_angle_error_nrad": 4.779212198347926e-06,
+      "sampled_field_max_height_error_um": 0.564195721460381,
+      "sampled_field_max_angle_error_mrad": 0.023206134746359477
+    },
+    {
+      "lens": "P",
+      "reverse": false,
+      "near_axis_max_height_error_nm": 1.9751106132559482e-07,
+      "near_axis_max_angle_error_nrad": 8.838031557143779e-06,
+      "sampled_field_max_height_error_um": 1.3201199381178697,
+      "sampled_field_max_angle_error_mrad": 0.08147885130909555
+    },
+    {
+      "lens": "P",
+      "reverse": true,
+      "near_axis_max_height_error_nm": 1.6572897568178924e-07,
+      "near_axis_max_angle_error_nrad": 9.191925310638414e-06,
+      "sampled_field_max_height_error_um": 0.9212637726923045,
+      "sampled_field_max_angle_error_mrad": 0.04624065143748329
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,120 @@
+{
+  "id": "8b440348-fc37-4445-870f-9c8eaad9233b",
+  "code": "PAF2A-5A",
+  "name": "PAF2A-5A",
+  "assets": [
+    {
+      "id": "981bdfb9-ff7a-4371-a420-8b4c119e50dc",
+      "name": "TTN210977-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.pdf?v=0116015517",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.pdf?v=0116015517"
+    },
+    {
+      "id": "31cbccce-fd24-4abd-ba46-3cebeb84e364",
+      "name": "TTN210977-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.dxf?v=0116015517",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.dxf?v=0116015517"
+    },
+    {
+      "id": "65ad46f7-40f7-42e7-b906-e28953da2042",
+      "name": "TTN210977-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.sldprt?v=0116015518",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.sldprt?v=0116015518"
+    },
+    {
+      "id": "2616d526-302d-4871-a03c-507944051461",
+      "name": "TTN210977-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.html?v=0116015520",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.html?v=0116015520"
+    },
+    {
+      "id": "94febaf7-d912-4092-816a-09035ba28167",
+      "name": "TTN210977-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.step?v=0116015521",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2a-5a/ttn210977-e0w.step?v=0116015521"
+    },
+    {
+      "id": "e480ac18-e00f-47c9-b401-4244f546c583",
+      "name": "TTN132194-D02.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/pa/paf/paf2-2a/ttn132194-d02.pdf?v=0116015613",
+      "mimeType": null,
+      "group": "Manual",
+      "description": "Manual",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/pa/paf/paf2-2a/ttn132194-d02.pdf?v=0116015613"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/fiberport-collimators-couplers"
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "FiberPort Collimators / Couplers"
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"FiberPort Collimators / Couplers\",\"/fiberport-collimators-couplers\"],[\"Fiber Optomechanics\",\"/fiber-optomechanics\"],[\"Fiber\",\"/fiber\"],[\"All Products\",\"/main-visual-navigation\"],[\"PAF2A-5A\",\"/item/paf2a-5a\"]]"
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/paf2a-5a"
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "FiberPort, FC/APC, f=4.6 mm, 350 - 700 nm, Ø0.75 mm Waist"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    }
+  ]
+}

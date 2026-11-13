@@ -1,0 +1,102 @@
+{
+  "id": "f5813744-79ba-46eb-a97f-b939b050c2e8",
+  "code": "RSP05",
+  "name": "RSP05",
+  "assets": [
+    {
+      "id": "ff0cd84b-f904-409c-bff1-827a9b82f935",
+      "name": "6576-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.pdf?v=0116023804",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.pdf?v=0116023804"
+    },
+    {
+      "id": "7df5b534-2bcb-4cb4-bc28-fb52f9041fed",
+      "name": "6576-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.dxf?v=0116023804",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.dxf?v=0116023804"
+    },
+    {
+      "id": "42fb99a5-a863-4813-a4d2-4497cbe0a7e0",
+      "name": "6576-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.sldprt?v=0116023805",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.sldprt?v=0116023805"
+    },
+    {
+      "id": "bafd96e7-4b56-4e0c-b09e-1ef8b06fa472",
+      "name": "6576-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/r/rs/rsp/rsp05/6576-e0w.step?v=0116023806",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/r/rs/rsp/rsp05/6576-e0w.step?v=0116023806"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Manual, Continuous Rotation Mounts\",\"/manual-continuous-rotation-mounts\"],[\"Rotation Mounts\",\"/rotation-mounts\"],[\"Optomechanical Mounts\",\"/optomechanical-mounts\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"RSP05\",\"/item/rsp05\"]]"
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Manual, Continuous Rotation Mounts"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "Rotation Mount for Ø1/2\" (Ø12.7 mm) Optics, 8-32 Tap"
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/manual-continuous-rotation-mounts"
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/rsp05"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    }
+  ]
+}

@@ -37,3 +37,27 @@ outputs/*/bom_work/*.png
 !outputs/*/bom_work/budget_price_gaps.png
 !outputs/*/bom_work/budget_open_scope.png
 outputs/*/bom_work/*.ndjson
+
+# Regenerable CAD/plot caches and local work records
+**/mesh_cache*/
+**/mpl_cache/
+outputs/**/*.log
+outputs/**/work_checkpoint.txt
+outputs/**/preview_server.json
+
+# Historical D/P intermediate exports are kept locally. Share the V3 final
+# assembly, source inputs and the original placement manifest used by checks.
+outputs/397nm_DP_3d_gaussian_2026-11-11/*.zip
+outputs/397nm_DP_3d_gaussian_2026-11-11/cad/*
+!outputs/397nm_DP_3d_gaussian_2026-11-11/cad/assembly_manifest.json
+outputs/397nm_DP_3d_gaussian_2026-11-11/cad_postless/
+outputs/397nm_DP_3d_gaussian_2026-11-11/cad_low_axis_v2/
+outputs/397nm_DP_3d_gaussian_2026-11-11/index_high_axis.html
+outputs/397nm_DP_3d_gaussian_2026-11-11/index_low_axis.html
+outputs/397nm_DP_3d_gaussian_2026-11-11/delivery_low_axis_v2.json
+outputs/397nm_DP_3d_gaussian_2026-11-11/delivery_manifest.json
+outputs/397nm_DP_3d_gaussian_2026-11-11/verification.json
+outputs/397nm_DP_3d_gaussian_2026-11-11/verification_postless.json
+outputs/397nm_DP_3d_gaussian_2026-11-11/sources/thorlabs_frontend.js
+outputs/397nm_DP_3d_gaussian_2026-11-11/sources/pyopticl_tree.json
+outputs/397nm_EIT_3d_gaussian_2026-11-12/revisions/

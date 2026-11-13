@@ -1,0 +1,79 @@
+{
+  "reviewed_on": "2026-11-13",
+  "status": "Historical frequency calculation recovered; conditional example, not a newly measured laboratory calibration",
+  "user_confirmed_baseline": {
+    "laser_offset_from_common_reference_MHz": -240.0,
+    "aom_model": "TEM-200-50-397",
+    "aom_nominal_center_MHz": 200.0,
+    "approximate_drive_per_channel_MHz": 180.0,
+    "double_pass_orders": [1, 1]
+  },
+  "historical_calculation_conditions": {
+    "magnetic_field_G": 3.5,
+    "lambda_system": "Previously discussed sigma-plus and pi Lambda system",
+    "blue_detuning_from_each_addressed_transition_MHz": 120.0,
+    "RF_formula": "f_RF = (240 + 120 + transition_Zeeman_shift_MHz) / 2",
+    "output_formula": "offset_from_common_reference_MHz = -240 + 2 * f_RF",
+    "precision_note": "Values are rounded to 0.01 MHz as recorded previously; they are not exact resonance calibrations."
+  },
+  "historical_channel_mapping": [
+    {
+      "channel": "E1",
+      "old_label": "sigma+ 1",
+      "RF_MHz": 183.27,
+      "output_offset_from_common_reference_MHz": 126.54,
+      "condition": "Same magnetic field and addressed transition as the historical example"
+    },
+    {
+      "channel": "E2",
+      "old_label": "sigma+ 2",
+      "RF_MHz": 183.27,
+      "output_offset_from_common_reference_MHz": 126.54,
+      "condition": "Same RF as E1 only if E2 drives the same transition with the same intended detuning"
+    },
+    {
+      "channel": "E3",
+      "old_label": "pi",
+      "RF_MHz": 178.36,
+      "output_offset_from_common_reference_MHz": 116.72,
+      "condition": "Same magnetic field and addressed transition as the historical example"
+    }
+  ],
+  "historical_earlier_100_MHz_blue_detuning_example": {
+    "sigma_plus_RF_MHz": 173.27,
+    "pi_RF_MHz": 168.36,
+    "note": "Earlier option superseded in the selected baseline by 120 MHz blue detuning; retained here only to distinguish the old records."
+  },
+  "sources": [
+    {
+      "title": "AOM选型建议",
+      "conversation_id": "6ae16863-9804-83e8-b197-bed95238d352",
+      "message_id": "f86f57e2-6c5f-508e-96eb-d7bc5ba18592",
+      "url": "https://chatgpt.com/c/6ae16863-9804-83e8-b197-bed95238d352",
+      "evidence": "Prior response explicitly lists 183.27 / 178.36 MHz at 3.5 G for 120 MHz blue detuning from each addressed transition."
+    },
+    {
+      "file": "../../layouts/397nm_EIT_draft/397nm光路初稿_说明.md",
+      "lines": [13, 17],
+      "date": "2026-11-05",
+      "evidence": "Retains sigma+/sigma+/pi provisional mapping, second-sigma same-transition condition, and 3.5 G RF example."
+    },
+    {
+      "file": "../../layouts/397nm_EIT_grouped_v2/397nm分组布局与透镜初选.md",
+      "lines": [28, 34],
+      "date": "2026-11-07",
+      "evidence": "Repeats the selected -240 MHz laser baseline and the 183.27 / 178.36 MHz conditional example."
+    }
+  ],
+  "current_layout_check": {
+    "model": "scripts/eit_model.py run(channel, existing_design, rf_mhz=historical_frequency)",
+    "existing_geometry_RF_MHz": 180.0,
+    "aperture_diameter_mm": 1.2,
+    "results": {
+      "E1": {"first_order_separation_mm": 1.3443898834780734, "shift_from_180_um": 23.98731335719595, "existing_aperture_first_order_fraction": 0.9963505758564296, "AOM_diameter_change_um": 0.0},
+      "E2": {"first_order_separation_mm": 1.3443898834780734, "shift_from_180_um": 23.98731335719595, "existing_aperture_first_order_fraction": 0.9945981199242016, "AOM_diameter_change_um": 0.0},
+      "E3": {"first_order_separation_mm": 1.3083722355931093, "shift_from_180_um": -12.030334527768138, "existing_aperture_first_order_fraction": 0.9917800178838396, "AOM_diameter_change_um": 0.0}
+    },
+    "scope": "Paraxial geometry and aperture calculation only. Does not predict actual AOM efficiency versus RF. Current STEP and nominal Gaussian data remain the 180 MHz layout baseline."
+  }
+}

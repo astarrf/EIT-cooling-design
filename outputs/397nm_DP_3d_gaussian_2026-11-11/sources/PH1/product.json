@@ -1,0 +1,111 @@
+{
+  "id": "649dd583-7432-49dc-8eb8-289d3dedf7b3",
+  "code": "PH1",
+  "name": "PH1",
+  "assets": [
+    {
+      "id": "a8f6dafd-3b92-41e4-bd2a-b831ca3053c0",
+      "name": "0489-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.pdf?v=0116020918",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.pdf?v=0116020918"
+    },
+    {
+      "id": "2102419f-db9e-412c-9b26-5bfdd66fca12",
+      "name": "0489-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.dxf?v=0116020918",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.dxf?v=0116020918"
+    },
+    {
+      "id": "98cc058a-8859-4097-992e-cc341082272e",
+      "name": "0489-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.sldprt?v=0116020919",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.sldprt?v=0116020919"
+    },
+    {
+      "id": "0366947a-4657-4f67-a69d-fc5f09bb4998",
+      "name": "0489-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.step?v=0116020919",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.step?v=0116020919"
+    },
+    {
+      "id": "c08e5c1c-be52-45f7-8c20-3a9e0a957519",
+      "name": "0489-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.html?v=0116020920",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/ph/ph1/ph1-st/0489-e0w.html?v=0116020920"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/ph1"
+    },
+    {
+      "reviewType": "Title",
+      "content": "Ø1/2\" Post Holder, Spring-Loaded Hex-Locking Thumbscrew, L = 1\""
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"\\u00D81/2\\u0022 Post Holders\",\"/half-inch-post-holders\"],[\"\\u00D81/2\\u0022 Optical Post Assemblies\",\"/half-inch-optical-post-assemblies\"],[\"Optical Post Assemblies\",\"/optical-post-assemblies\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"PH1\",\"/item/ph1\"]]"
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Ø1/2\" Post Holders"
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/half-inch-post-holders"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    }
+  ]
+}

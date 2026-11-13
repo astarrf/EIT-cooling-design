@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>397 nm D/P · 同侧 L 形光纤接口 V3</title><style>
+:root{--ink:#162d3c;--muted:#586c77;--line:#d9e2e5;--paper:#f1f4f2;--purple:#6655bd;--teal:#147f79;--gold:#ab762e}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1180px;margin:auto;padding:42px 28px 80px}a{color:var(--teal);text-underline-offset:3px}header{padding:32px;background:#152f3b;color:#fff;border-radius:18px}.eyebrow{font-size:13px;letter-spacing:2px;color:#aad1c5}h1{font-size:36px;line-height:1.3;margin:16px 0}header p{max-width:850px;color:#d4e4e7}.tag{display:inline-block;border:1px solid #68828a;border-radius:99px;padding:4px 12px;font-size:13px;margin:4px 7px 4px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.button{padding:11px 18px;border-radius:8px;text-decoration:none;background:#d2eee2;color:#123f38;font-weight:650}.button.secondary{background:#fff;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}.card,section{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;margin:20px 0}.card{margin:0}.number{font-size:29px;font-weight:700;line-height:1.3}.label{font-size:14px;color:var(--muted)}h2{font-size:24px;line-height:1.45;margin:4px 0 16px}h3{font-size:18px;margin:24px 0 10px}p{margin:10px 0}figure{margin:20px 0}img{width:100%;height:auto;display:block;border-radius:8px}figcaption{font-size:13px;color:var(--muted);margin:8px 0}.notice{padding:14px 18px;border-left:4px solid var(--gold);background:#fbf5e8;margin:20px 0}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left}thead{background:#edf2f3}tbody th{font-weight:500;width:50%}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}ul{padding-left:23px}li{margin:8px 0}.small{font-size:13px;color:var(--muted)}summary{cursor:pointer;font-weight:650;padding:8px 0}code{font-family:Consolas,monospace;font-size:.93em}.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}.footer{font-size:13px;color:var(--muted)}@media(max-width:740px){main{padding:18px 12px}header,section{padding:20px}h1{font-size:29px}.grid,.two{grid-template-columns:1fr}.number{font-size:25px}}@media print{main{max-width:none;padding:0}section,.card{break-inside:avoid}.actions{display:none}body{background:white}}
+</style></head><body><main><header><div class="eyebrow">397 nm · DOPPLER + PUMPING · EDGE PORTS V3</div>
+<h1>五个光纤接口，集中到同一侧</h1><p>输入、Doppler、Pumping、EIT 和波长计接口统一放在右侧板边。每个 FiberPort 用独立 L 形支架固定在竖直面上，光纤接头朝板外，自由空间光束朝板内。</p>
+<span class="tag">12.7 mm 低光轴</span><span class="tag">5 个可拆 L 形支架</span><span class="tag">装配设计稿 · 尚未发布加工</span>
+<div class="actions"><a class="button" href="cad_edge_ports_v3/397nm_DP_interactive_3d.html">旋转查看新版三维模型 ↗</a><a class="button secondary" href="cad_edge_ports_v3/397nm_DP_edge_ports.step" download>下载新版 STEP</a><a class="button secondary" href="cad_edge_ports_v3/397nm_DP_gaussian_overlay.html">三维高斯包络 ↗</a></div></header>
+<section><h2>接口集中在右侧板边</h2><figure><img src="cad_edge_ports_v3/397nm_DP_3d_isometric.png" alt="所有光纤接口通过 L 形支架安装在同一侧"><figcaption>蓝灰色为厂家模型，浅棕色为定制 L 形支架等结构概念。基板仍为 600 × 450 × 12.7 mm。</figcaption></figure>
+<figure><img src="cad_edge_ports_v3/edge_ports_plan.png" alt="右侧从下到上为 Pumping、Doppler、输入、波长计、EIT"><figcaption>按俯视图从下到上：Pumping 输出、Doppler 输出、光纤输入、波长计输出、EIT 输出。图示光路为名义参考轴。</figcaption></figure>
+<p>五个光学参考口位于 x = 600 mm，光轴距基板上表面 12.7 mm。端口沿边的位置为 y = 40、185、345、385、425 mm。激光头与入纤部分仍位于板外。</p></section>
+<section><h2>L 形支架怎样安装</h2><figure><img src="cad_edge_ports_v3/edge_L_bracket_detail.png" alt="L 形支架的板内侧与光纤接头侧"><figcaption>左图从板内看竖直面及通光孔；右图从板外看 FiberPort 和光纤连接口。</figcaption></figure>
+<p>原来的 5 个 CP08FP 安装板已从这一版装配中移除。FiberPort 法兰直接固定到定制支架的竖直面，支架的水平底脚固定在基板上。竖直面按 6 mm 厚、水平底脚按 4 mm 厚建模，支架宽度 36 mm；各支架独立，便于拆装。</p>
+<p>四个法兰螺孔的轴线从 PAF2A-5A 厂家 STEP 提取，约为 16.7 × 28.9 mm 的孔距。基板边缘有局部避让，容纳低光轴下伸到板面以下的法兰和支架部分。孔径、螺纹、螺钉长度、加工圆角及公差仍需在出加工图时定稿。</p>
+<p><a href="sources/PAF2A-5A/ttn210977-e0w.pdf">PAF2A-5A 厂家图纸</a> · <a href="cad_edge_ports_v3/edge_ports_design.json">新版位置、支架及基板特征记录</a></p></section>
+<section><h2>连接光路的调整</h2><p>两套 D/P 双程核心的聚焦透镜、AOM、猫眼透镜、QWP、选级器和回射镜保留 V2 位置。EIT 支路的输出转向镜改为向右出光，两片输出波片随之移到右侧；波长计转向镜从 y = 425 mm 移至 y = 385 mm，留出独立的输出行。没有增加反射镜数量。</p>
+<div class="table-wrap"><table><thead><tr><th>参考点间的几何光程</th><th>V2</th><th>V3</th></tr></thead><tbody>
+<tr><td>输入 → Doppler 聚焦透镜</td><td>430 mm</td><td>730 mm</td></tr>
+<tr><td>输入 → Pumping 聚焦透镜</td><td>575 mm</td><td>875 mm</td></tr>
+<tr><td>D/P 聚焦透镜 → 各自输出口</td><td>265 mm</td><td>560 mm</td></tr>
+<tr><td>输入 → EIT 输出口</td><td>320 mm</td><td>900 mm</td></tr>
+<tr><td>输入 → 波长计输出口</td><td>210 mm</td><td>710 mm</td></tr>
+</tbody></table></div><p class="small">表格是光学参考点之间的几何长度；高斯计算另外计入透镜厚度与所列玻璃材料假设。输入、输出的端点均使用机械口面作为内部主面的近似参考。</p></section>
+<section><h2>按新光程重算高斯光束</h2><p>沿用 MFD = 3.3 µm、准直器等效焦距 4.6 mm、名义纤端间距 4.6 mm、M² = 1，以及此前的厚透镜处方。接口位置移动后，自由空间传播发生变化，因此下面使用 V3 新数值。</p>
+<div class="table-wrap"><table><thead><tr><th>强度 1/e² 直径／位置</th><th>Doppler</th><th>Pumping</th></tr></thead><tbody><tr><th>AOM 前向束径</th><td>91.17 µm</td><td>86.09 µm</td></tr><tr><th>AOM 回程束径</th><td>94.37 µm</td><td>92.94 µm</td></tr><tr><th>束腰位置 − AOM 参考点</th><td>-0.70 mm</td><td>-2.11 mm</td></tr></tbody></table></div>
+<p>负号表示束腰在 AOM 参考点之前。当前计算的束腰位置更接近 AOM 参考点，但束径也变小了；这不代表实物效率已经提高。</p>
+<figure><img src="analysis_edge_ports_v3/edge_ports_gaussian_comparison.png" alt="V2 与 V3 的束腰比较及新版双程传播"><figcaption>左图比较搬移接口前后的束腰；右图为新版的完整 D/P 往返传播。</figcaption></figure>
+<details><summary>输出端模式匹配试算</summary><div class="table-wrap"><table><thead><tr><th>输出端</th><th>名义纤端间距</th><th>各输出端独立轴向重调</th></tr></thead><tbody><tr><th>Doppler</th><td>95.9%</td><td>99.1%</td></tr><tr><th>Pumping</th><td>88.3%</td><td>97.9%</td></tr><tr><th>EIT 输出</th><td>83.2%</td><td>91.7%</td></tr><tr><th>波长计输出</th><td>88.7%</td><td>95.9%</td></tr></tbody></table></div>
+<p>这些百分比只表示同轴、无损模型下的模式重合上限，不是实测入纤效率。轴向调节仍不能完全消除 EIT／波长计输出的模式尺寸失配；若需要更高耦合，后续应结合实测模式选择输出准直器或匹配透镜。未计入主光线对准误差、偏振、AOM 衍射效率、截光及镀膜损失。</p></details>
+<p>AOM 内部晶体与作用面、FiberPort 完整光学处方、部分 397 nm 偏振件和波长计取样片仍有资料缺口，因此结果是带明确假设的设计计算。</p>
+<p><a href="analysis_edge_ports_v3/gaussian_results_edge_ports.json">新版高斯结果、比较与假设</a></p></section>
+<section><h2>完成的检查</h2><ul>
+<li>新版 STEP 重新读入，89 个装配实例与清单对应。</li>
+<li>基板实体有效；44 项基板与器件相交检查未发现体积穿透。</li>
+<li>5 个 L 形支架与厂家 FiberPort 实体配合、4 孔轴线和名义螺钉通路检查通过。</li>
+<li>5 个连接器都朝同一侧板外；新增或延长的 6 段光路通过半径 1 mm 的通道检查，未发现非目标结构遮挡。</li>
+<li>D/P 核心放置变换保持 V2 数值；独立前向矩阵计算与新版高斯结果一致。</li>
+<li>旧版模型与结果保留，原 Optiverse 文件未改动。</li></ul>
+<p>检查覆盖当前名义实体、有限的调节端点和新增光束通道。完整紧固件、线缆护套与弯曲半径、热稳定性、加工公差及全部调节范围尚未验证。</p>
+<p><a href="cad_edge_ports_v3/verification_edge_ports.json">导出与装配检查记录</a></p></section>
+<section><h2>文件与版本</h2><div class="actions"><a class="button" href="cad_edge_ports_v3/397nm_DP_edge_ports.step" download>V3 STEP</a><a class="button secondary" href="cad_edge_ports_v3/397nm_DP_edge_ports.glb" download>V3 GLB</a><a class="button secondary" href="cad_edge_ports_v3/397nm_DP_gaussian_overlay.html">V3 三维高斯包络</a><a class="button secondary" href="README.md">版本、文件及复现说明</a></div><p class="small">STEP 使用 mm，GLB 使用 m。三维 HTML 包含离线查看器。仓库提供本次 V3 完整交付及其源数据；更早的 D/P 中间三维导出保留在原工作站。</p></section></main></body></html>

@@ -1,0 +1,120 @@
+{
+  "id": "ecffc967-dee4-4844-87c7-6435ec0e1e79",
+  "code": "ELL15",
+  "name": "ELL15",
+  "assets": [
+    {
+      "id": "48da90a0-a762-4299-958e-052725931ced",
+      "name": "DTN000949-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.pdf?v=0116111856",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.pdf?v=0116111856"
+    },
+    {
+      "id": "081c33e9-a27e-493a-8ad6-1c3aed9f654b",
+      "name": "DTN000949-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.dxf?v=0116111857",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.dxf?v=0116111857"
+    },
+    {
+      "id": "f1b8b02e-109b-4325-b48c-313a93ca7a79",
+      "name": "DTN000949-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.sldprt?v=0116111858",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.sldprt?v=0116111858"
+    },
+    {
+      "id": "1cde63f8-e460-4b5a-8c10-a5877dc4e936",
+      "name": "DTN000949-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.html?v=0116111905",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.html?v=0116111905"
+    },
+    {
+      "id": "5cc72227-62e5-48dc-a311-569616f337a4",
+      "name": "DTN000949-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15/dtn000949-e0w.step?v=0116111909",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15/dtn000949-e0w.step?v=0116111909"
+    },
+    {
+      "id": "071fba39-2ff2-424c-9256-648330c64d82",
+      "name": "DTN000949-D02.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/e/el/ell/ell15k/dtn000949-d02.pdf?v=0116111909",
+      "mimeType": null,
+      "group": "Manual",
+      "description": "Manual",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/e/el/ell/ell15k/dtn000949-d02.pdf?v=0116111909"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/motorized-irises-with-resonant-piezoelectric-motors"
+    },
+    {
+      "reviewType": "Title",
+      "content": "SM1 Motorized Iris (&#0216;1.0 mm - &#0216;11.5 mm)"
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Motorized Irises with Resonant Piezoelectric Motors"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/ell15"
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Motorized Irises with Resonant Piezoelectric Motors\",\"/motorized-irises-with-resonant-piezoelectric-motors\"],[\"Iris Diaphragms\",\"/iris-diaphragms\"],[\"Irises / Apertures\",\"/irises-apertures\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"ELL15\",\"/item/ell15\"]]"
+    }
+  ]
+}

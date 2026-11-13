@@ -1,0 +1,6598 @@
+{
+  "assembly": "397 nm Doppler + Pumping; optical input from external laser via fiber",
+  "units": "mm; GLB uses meters",
+  "coordinate_convention": "Baseline layout x/y; board top z=0, optics z=49.8 mm",
+  "source_layout_sha256": "c37de5da2c733e134ae3c55230d8e04c8d9e6496cf3784e1913d85a344fc783d",
+  "baseline_optical_positions_preserved": true,
+  "part_definitions": {
+    "BOARD_600x450": {
+      "source": "600 x 450 mm baseline plan; 12.7 mm thickness is provisional. No machining holes released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -1e-07,
+        -1e-07,
+        -12.700000099999999,
+        600.0000001,
+        450.0000001,
+        1e-07
+      ]
+    },
+    "MIRROR_DISC_12p7": {
+      "source": "Provisional 12.7 x 3 mm mirror substrate; 397 nm coating and actual thickness TBD",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -1.5000001,
+        6.3500001,
+        6.3500001,
+        1.5000001
+      ]
+    },
+    "WAVEPLATE_DISC_12p7": {
+      "source": "Unselected 397 nm waveplate; 2 mm substrate is a simulation assumption, not vendor CAD",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -1.0000001,
+        6.3500001,
+        6.3500001,
+        1.0000001
+      ]
+    },
+    "PBS_397_PENDING": {
+      "source": "Generic 12.7 mm cube. PBS101 is excluded because its 420-680 nm band does not include 397 nm; exact 397 nm PBS TBD.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -6.3500001,
+        6.3500001,
+        6.3500001,
+        6.3500001
+      ]
+    },
+    "EO_11_675_reconstructed": {
+      "source": "Edmund 11-675 official R=68.85 mm, CT=1.50 mm, diameter 12.7 mm. Analytic reconstruction; no manufacturer STEP.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.35000010000176,
+        -6.35000010000176,
+        -0.7500001,
+        6.35000010000176,
+        6.35000010000176,
+        0.7500001
+      ]
+    },
+    "POLARIS-K05S1": {
+      "source": "sources\\POLARIS-K05S1\\ttn023689-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -15.075977006551044,
+        -15.104674337550708,
+        -9.817764452408374,
+        13.628871779096743,
+        13.557621687520095,
+        9.752439530987036
+      ]
+    },
+    "PH1": {
+      "source": "sources\\PH1\\0489-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -12.50042421729966,
+        -12.700424217299659,
+        -12.50042421729966,
+        12.50042421729966,
+        12.700424217299659,
+        22.914424217299665
+      ]
+    },
+    "TR1": {
+      "source": "sources\\TR1\\0333-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -6.337670145422183,
+        -0.00037014542218232187,
+        -6.3377316558594705,
+        6.337670145422183,
+        29.527870145422213,
+        6.337731655859471
+      ]
+    },
+    "RSP05": {
+      "source": "sources\\RSP05\\6576-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -11.970980499850896,
+        -13.97584790505336,
+        -5.715562355920419,
+        11.97098049985089,
+        11.80627680678746,
+        5.71556235592098
+      ]
+    },
+    "BSH05": {
+      "source": "sources\\BSH05\\ttn157497-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -12.55518966178089,
+        14.704269891252508,
+        -19.69798127645637,
+        5.225542432354916,
+        22.960001985388395,
+        -0.9012491823205573
+      ]
+    },
+    "PH082E": {
+      "source": "sources\\PH082E\\23767-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -28.8371709153104,
+        -16.470881161615264,
+        -8.269267161835147,
+        2.913677519288915,
+        8.929967272984058,
+        30.634487901081123
+      ]
+    },
+    "PAF2A-5A": {
+      "source": "sources\\PAF2A-5A\\ttn210977-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -14.288268813542112,
+        -19.050768813542106,
+        -12.176768813542157,
+        14.288268813542105,
+        19.050768813542106,
+        6.934682115654085
+      ]
+    },
+    "CP08FP": {
+      "source": "sources\\CP08FP\\22264-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -20.75183781096757,
+        -20.320037810967577,
+        -4.445037810967579,
+        20.75183781096757,
+        20.320037810967577,
+        4.445037810967582
+      ]
+    },
+    "LMR05": {
+      "source": "sources\\LMR05\\2606-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -8.890000099999995,
+        -16.0020001,
+        -7.6200000999999995,
+        8.890000099999995,
+        8.890000099999995,
+        1.0000000049301276e-07
+      ]
+    },
+    "TEM110_housing_reconstructed": {
+      "source": "Envelope from user supplied Brimrose drawing. Window height 15.6 and transverse datum 28.4 are inferred. Crystal and true internal cavity unknown.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -12.25500015,
+        -28.40000015,
+        -15.60000015,
+        12.255000150000003,
+        16.800000150000006,
+        6.800000149999999
+      ]
+    },
+    "AOM-D_adapter": {
+      "source": "Provisional unmachined adapter/riser envelope; clamp holes and travel unspecified",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -40.0000001,
+        -35.0000001,
+        -49.8000001,
+        40.0000001,
+        35.0000001,
+        -43.799999899999996
+      ]
+    },
+    "AOM-D_riser": {
+      "source": "Provisional unmachined adapter/riser envelope; clamp holes and travel unspecified",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -24.0000001,
+        -32.0000001,
+        -43.8000001,
+        24.0000001,
+        22.0000001,
+        -15.599999900000002
+      ]
+    },
+    "AOM-D_SMA_envelope": {
+      "source": "Approximate connector clearance only; not manufacturer geometry",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -3.2000001,
+        -3.2000001,
+        -4.0000001,
+        3.2000001,
+        3.2000001,
+        4.0000001
+      ]
+    },
+    "LA4600-A": {
+      "source": "sources\\LA4600-A\\ctn017531-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -5.32873693770031,
+        1.2789192182495681,
+        10.697773854862257,
+        7.371263262299689,
+        13.978919418249566,
+        12.937774105077677
+      ]
+    },
+    "ELL15": {
+      "source": "sources\\ELL15\\dtn000949-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -33.99675008511825,
+        -8.394191083917278,
+        -33.00275085627125,
+        48.509864093848314,
+        10.702750603917233,
+        33.00275060391724
+      ]
+    },
+    "AOM-P_adapter": {
+      "source": "Provisional unmachined adapter/riser envelope; clamp holes and travel unspecified",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -40.0000001,
+        -35.0000001,
+        -49.8000001,
+        40.0000001,
+        35.0000001,
+        -43.799999899999996
+      ]
+    },
+    "AOM-P_riser": {
+      "source": "Provisional unmachined adapter/riser envelope; clamp holes and travel unspecified",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -24.0000001,
+        -32.0000001,
+        -43.8000001,
+        24.0000001,
+        22.0000001,
+        -15.599999900000002
+      ]
+    },
+    "AOM-P_SMA_envelope": {
+      "source": "Approximate connector clearance only; not manufacturer geometry",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -3.2000001,
+        -3.2000001,
+        -4.0000001,
+        3.2000001,
+        3.2000001,
+        4.0000001
+      ]
+    },
+    "LA4327-A": {
+      "source": "sources\\LA4327-A\\ctn017529-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -5.584903803240619,
+        5.430342068747533,
+        7.5093678862110975,
+        7.115096396759381,
+        18.130342268747533,
+        9.899368086211096
+      ]
+    },
+    "P_SELECTOR_ENVELOPE": {
+      "source": "Pumping order selector not selected; envelope only",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -4.0000001,
+        -8.0000001,
+        -8.0000001,
+        4.0000001,
+        8.0000001,
+        8.0000001
+      ]
+    }
+  },
+  "instances": [
+    {
+      "part": "BOARD_600x450",
+      "name": "Board / undrilled study plate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#d8dde1",
+      "group": "board",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        -1e-07,
+        -1e-07,
+        -12.700000099999999,
+        600.0000001,
+        450.0000001,
+        1e-07
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "WM-PICK / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          257.9462563042736
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          338.3054665491164
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "WM-PICK",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        240.3899146044562,
+        321.7723827687224,
+        34.44132566244929,
+        274.5255317795851,
+        355.9079999438513,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "WM-PICK / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          255.6488663721985
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          335.64886637219854
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "WM-PICK",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        243.14844215489885,
+        312.7344421548989,
+        -0.0004242172996598015,
+        268.14929058949815,
+        348.1492905894982,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "WM-PICK / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          255.6488663721985
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          335.64886637219854
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "WM-PICK",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        249.31119622677633,
+        329.3111347163391,
+        11.699629854577813,
+        261.9865365176207,
+        341.986598028058,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "WM-PICK / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          263.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          343.93933982822017
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "WM-PICK",
+      "notes": "WM-PICK uses this disc as a geometric sampler envelope only.",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        258.3885514544844,
+        338.3885514544844,
+        43.449999899999995,
+        269.49012820195594,
+        349.49012820195594,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-EIT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          228.968
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-EIT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        223.252437644079,
+        333.0290195001491,
+        35.82415209494664,
+        234.6835623559204,
+        356.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "H-EIT / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          229.60299999999998
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-EIT",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        217.1025757827003,
+        322.08557578270035,
+        -0.0004242172996598015,
+        242.10342421729965,
+        357.50042421729967,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-EIT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          229.60299999999998
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-EIT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        223.2653298545778,
+        338.66226834414056,
+        10.424329854577811,
+        235.94067014542216,
+        351.33773165585944,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-EIT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          230.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-EIT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        228.9999999,
+        338.6499999,
+        43.449999899999995,
+        231.0000001,
+        351.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-EIT / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          203.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          348.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          22.3954
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-EIT",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        183.60061872354362,
+        336.1096103382191,
+        37.0996698912525,
+        202.39735081767944,
+        353.89034243235494,
+        45.3554019853884
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "PBS-EIT / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          179.2753
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          337.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "PBS-EIT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        176.36162248071108,
+        329.12453283816484,
+        -0.00038116161526247083,
+        208.11247091531038,
+        368.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "PBS-EIT / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          192.237
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "PBS-EIT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        185.89932985457781,
+        338.66226834414056,
+        11.699629854577813,
+        198.57467014542217,
+        351.3377316558595,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-EIT / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          190.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-EIT",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        183.6499999,
+        338.6499999,
+        43.449999899999995,
+        196.3500001,
+        351.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-IN / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          83.30546654911636
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          352.0537436957264
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-IN",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        66.7723827687224,
+        335.4744682204149,
+        34.44132566244929,
+        100.90799994385127,
+        369.61008539554376,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "M-IN / PH082E",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476,
+          66.1051648074317
+        ],
+        [
+          0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          358.13804399444604
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "M-IN",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        58.197628789774846,
+        331.8998300044177,
+        -0.00038116161526247083,
+        108.15797804491487,
+        381.86017925955775,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "M-IN / TR1",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476,
+          80.6488663721985
+        ],
+        [
+          0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          354.35113362780146
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "M-IN",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        71.68600380424806,
+        345.38827105985104,
+        11.699629854577813,
+        89.61172894014894,
+        363.3139961957519,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-IN / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          88.93933982822018
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          346.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-IN",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        83.38855145448443,
+        340.50987179804406,
+        43.449999899999995,
+        94.49012820195594,
+        351.6114485455156,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-DP / RSP05",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          298.968
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-DP",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        78.0290195001491,
+        293.252437644079,
+        35.82415209494664,
+        101.9709804998509,
+        304.68356235592046,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "H-DP / PH082E",
+      "transform_mm": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          -1.0,
+          97.6062
+        ],
+        [
+          -1.0,
+          0.0,
+          -6.123233995736766e-17,
+          286.6413
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-DP",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        66.97171209891889,
+        283.7276224807111,
+        -0.00038116161526247083,
+        105.87546716183515,
+        315.4784709153104,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-DP / TR1",
+      "transform_mm": [
+        [
+          6.123233995736766e-17,
+          0.0,
+          -1.0,
+          90.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -6.123233995736766e-17,
+          299.603
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-DP",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        83.66226834414053,
+        293.26532985457783,
+        10.424329854577811,
+        96.33773165585947,
+        305.9406701454222,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-DP / 397 nm optic pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          300.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-DP",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        83.6499999,
+        298.9999999,
+        43.449999899999995,
+        96.3500001,
+        301.0000001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-DP / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          103.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          248.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          22.3954
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-DP",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        83.60061872354362,
+        236.1096103382191,
+        37.0996698912525,
+        102.39735081767944,
+        253.89034243235494,
+        45.3554019853884
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "PBS-DP / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          92.237
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "PBS-DP",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        79.73657578270033,
+        222.08557578270035,
+        -0.0004242172996598015,
+        104.73742421729966,
+        257.50042421729967,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "PBS-DP / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          92.237
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "PBS-DP",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        85.89932985457781,
+        238.66226834414053,
+        11.699629854577813,
+        98.57467014542217,
+        251.33773165585947,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-DP / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-DP",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        83.6499999,
+        238.6499999,
+        43.449999899999995,
+        96.3500001,
+        251.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-P-IN / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          82.94625630427359
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          93.30546654911636
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-P-IN",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        65.3899146044562,
+        76.7723827687224,
+        34.44132566244929,
+        99.52553177958507,
+        110.90799994385127,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "M-P-IN / PH082E",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865476,
+          76.86195600555395
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          76.1051648074317
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "M-P-IN",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        53.139820740442254,
+        68.19762878977485,
+        -0.00038116161526247083,
+        103.10016999558228,
+        118.15797804491487,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "M-P-IN / TR1",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865476,
+          80.6488663721985
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          90.6488663721985
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "M-P-IN",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        71.68600380424806,
+        81.68600380424806,
+        11.699629854577813,
+        89.61172894014894,
+        99.61172894014894,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-P-IN / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          88.93933982822018
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          98.93933982822018
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-P-IN",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        83.38855145448443,
+        93.38855145448443,
+        43.449999899999995,
+        94.49012820195594,
+        104.49012820195594,
+        56.1500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-EIT / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          197.0537436957264
+        ],
+        [
+          0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          431.6945334508836
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-EIT",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        180.47446822041493,
+        414.0920000561487,
+        34.44132566244929,
+        214.61008539554382,
+        448.2276172312776,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "M-EIT / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          199.35113362780152
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          434.35113362780146
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "M-EIT",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        186.85070941050185,
+        411.4367094105018,
+        -0.0004242172996598015,
+        211.85155784510118,
+        446.8515578451011,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "M-EIT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          199.35113362780152
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          434.35113362780146
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "M-EIT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        193.01346348237934,
+        428.013401971942,
+        11.699629854577813,
+        205.6888037732237,
+        440.6888652836609,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-EIT / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          191.06066017177983
+        ],
+        [
+          0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          426.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-EIT",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        185.5098717980441,
+        420.50987179804406,
+        43.449999899999995,
+        196.61144854551557,
+        431.6114485455156,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-EIT-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          143.968
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-EIT-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        138.252437644079,
+        413.0290195001491,
+        35.82415209494664,
+        149.6835623559204,
+        436.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "H-EIT-OUT / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          131.64129999999997
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          417.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-EIT-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        128.72762248071106,
+        409.12453283816484,
+        -0.00038116161526247083,
+        160.47847091531037,
+        448.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-EIT-OUT / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          144.60299999999998
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-EIT-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        138.2653298545778,
+        418.66226834414056,
+        10.424329854577811,
+        150.94067014542216,
+        431.3377316558595,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-EIT-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          145.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-EIT-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        143.9999999,
+        418.6499999,
+        43.449999899999995,
+        146.0000001,
+        431.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-EIT-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          108.968
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-EIT-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        103.25243764407902,
+        413.0290195001491,
+        35.82415209494664,
+        114.68356235592043,
+        436.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "Q-EIT-OUT / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          96.6413
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          417.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "Q-EIT-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        93.72762248071109,
+        409.12453283816484,
+        -0.00038116161526247083,
+        125.4784709153104,
+        448.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "Q-EIT-OUT / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          109.60300000000001
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "Q-EIT-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        103.26532985457783,
+        418.66226834414056,
+        10.424329854577811,
+        115.94067014542219,
+        431.3377316558595,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-EIT-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          110.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-EIT-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        108.9999999,
+        418.6499999,
+        43.449999899999995,
+        111.0000001,
+        431.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "EIT PM OUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          47.951
+        ],
+        [
+          -1.0,
+          0.0,
+          -0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "EIT PM OUT",
+      "notes": "Mechanical exit aperture is used as an optical reference proxy. Actual H1/H2 offset unavailable; simulation EFL black box is explicitly separate.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        41.016317884345916,
+        410.7117311864579,
+        30.74923118645789,
+        60.12776881354216,
+        439.2882688135421,
+        68.8507688135421
+      ]
+    },
+    {
+      "part": "CP08FP",
+      "name": "EIT PM OUT / CP08FP",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          63.318
+        ],
+        [
+          -1.0,
+          0.0,
+          -0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "EIT PM OUT",
+      "notes": "Mount plane provisionally matches PAF flange native Z=-10.922 to CP08FP front face +4.445. Thread engagement needs assembly review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        58.872962189032414,
+        404.2481621890324,
+        29.47996218903242,
+        67.76303781096757,
+        445.7518378109676,
+        70.12003781096757
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "EIT PM OUT / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          -1.2246467991473532e-16,
+          50.3563
+        ],
+        [
+          -1.2246467991473532e-16,
+          0.0,
+          1.0,
+          417.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "EIT PM OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        47.44262248071108,
+        409.12453283816484,
+        -0.00038116161526247083,
+        79.1934709153104,
+        448.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "EIT PM OUT / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          -1.2246467991473532e-16,
+          63.318
+        ],
+        [
+          -1.2246467991473532e-16,
+          0.0,
+          1.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.079999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "EIT PM OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        56.98032985457782,
+        418.66226834414056,
+        4.079629854577816,
+        69.65567014542218,
+        431.3377316558595,
+        33.60787014542221
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-WM / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          258.3054665491164
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          432.0537436957264
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-WM",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        241.77238276872242,
+        415.4744682204149,
+        34.44132566244929,
+        275.9079999438513,
+        449.61008539554376,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "M-WM / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          255.6488663721985
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          434.35113362780146
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "M-WM",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        243.14844215489885,
+        411.4367094105018,
+        -0.0004242172996598015,
+        268.14929058949815,
+        446.8515578451011,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "M-WM / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          255.6488663721985
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          434.35113362780146
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "M-WM",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        249.31119622677633,
+        428.013401971942,
+        11.699629854577813,
+        261.9865365176207,
+        440.6888652836609,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-WM / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          263.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          426.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-WM",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        258.3885514544844,
+        420.50987179804406,
+        43.449999899999995,
+        269.49012820195594,
+        431.6114485455156,
+        56.1500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "WM OUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          372.049
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          425.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "WM OUT",
+      "notes": "Mechanical exit aperture is used as an optical reference proxy. Actual H1/H2 offset unavailable; simulation EFL black box is explicitly separate.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        359.87223118645784,
+        410.7117311864579,
+        30.74923118645789,
+        378.98368211565406,
+        439.2882688135421,
+        68.8507688135421
+      ]
+    },
+    {
+      "part": "CP08FP",
+      "name": "WM OUT / CP08FP",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          356.682
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          425.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "WM OUT",
+      "notes": "Mount plane provisionally matches PAF flange native Z=-10.922 to CP08FP front face +4.445. Thread engagement needs assembly review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        352.23696218903245,
+        404.2481621890324,
+        29.47996218903242,
+        361.1270378109676,
+        445.7518378109676,
+        70.12003781096757
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "WM OUT / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          369.6437
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          432.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "WM OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        340.8065290846896,
+        401.9717120989189,
+        -0.00038116161526247083,
+        372.55737751928893,
+        440.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "WM OUT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          356.682
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.079999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "WM OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        350.34432985457784,
+        418.66226834414056,
+        4.079629854577816,
+        363.0196701454222,
+        431.33773165585944,
+        33.60787014542221
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-D / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          121.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-D",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        115.31643764407957,
+        233.0290195001491,
+        35.82415209494664,
+        126.74756235592098,
+        256.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "H-D / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          120.39699999999999
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-D",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        107.89657578270032,
+        222.08557578270035,
+        -0.0004242172996598015,
+        132.89742421729966,
+        257.50042421729967,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-D / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          120.39699999999999
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-D",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        114.05932985457781,
+        238.66226834414053,
+        10.424329854577811,
+        126.73467014542217,
+        251.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-D / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          120.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-D",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        118.9999999,
+        238.6499999,
+        43.449999899999995,
+        121.0000001,
+        251.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-D / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          168.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          248.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          22.3954
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-D",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        148.60061872354362,
+        236.1096103382191,
+        37.0996698912525,
+        167.39735081767944,
+        253.89034243235494,
+        45.3554019853884
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "PBS-D / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          144.2753
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          237.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "PBS-D",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        141.36162248071108,
+        229.12453283816484,
+        -0.00038116161526247083,
+        173.11247091531038,
+        268.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "PBS-D / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          157.237
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "PBS-D",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        150.89932985457781,
+        238.66226834414053,
+        11.699629854577813,
+        163.57467014542217,
+        251.33773165585947,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-D / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          155.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-D",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        148.6499999,
+        238.6499999,
+        43.449999899999995,
+        161.3500001,
+        251.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "L-D / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          213.81
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "L-D",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        206.1899999,
+        236.1099999,
+        33.79799989999999,
+        213.8100001,
+        253.8900001,
+        58.69000009999999
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "L-D / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          197.0383
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          237.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "L-D",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        194.12462248071108,
+        229.12453283816484,
+        -0.00038116161526247083,
+        225.8754709153104,
+        268.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "L-D / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          210.0
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.398000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "L-D",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        203.66232985457782,
+        238.66226834414053,
+        8.39762985457782,
+        216.33767014542218,
+        251.33773165585947,
+        37.925870145422216
+      ]
+    },
+    {
+      "part": "EO_11_675_reconstructed",
+      "name": "L-D / EO 11-675",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          210.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "L-D",
+      "notes": "",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        209.2499999,
+        238.64999989999825,
+        43.44999989999824,
+        210.7500001,
+        251.35000010000175,
+        56.150000100001755
+      ]
+    },
+    {
+      "part": "TEM110_housing_reconstructed",
+      "name": "AOM-D / Brimrose envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          366.1879751241743
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-D",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        353.9329749741743,
+        216.59999985,
+        34.19999985,
+        378.4429752741743,
+        261.80000015,
+        56.60000015
+      ]
+    },
+    {
+      "part": "AOM-D_adapter",
+      "name": "AOM-D / adapter pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          366.1879751241743
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-D",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        326.18797502417425,
+        209.9999999,
+        -1.0000000116860974e-07,
+        406.1879752241743,
+        280.0000001,
+        6.000000100000001
+      ]
+    },
+    {
+      "part": "AOM-D_riser",
+      "name": "AOM-D / riser pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          366.1879751241743
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-D",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        342.18797502417425,
+        212.9999999,
+        5.999999899999999,
+        390.1879752241743,
+        267.0000001,
+        34.2000001
+      ]
+    },
+    {
+      "part": "AOM-D_SMA_envelope",
+      "name": "AOM-D / SMA reserve",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          366.1879751241743
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          212.6
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          45.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-D",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        362.98797502417426,
+        208.5999999,
+        42.5999999,
+        369.3879752241743,
+        216.6000001,
+        49.000000099999994
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "CAT-D / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          469.9979751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "CAT-D",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        462.37797502417425,
+        236.1099999,
+        33.79799989999999,
+        469.9979752241743,
+        253.8900001,
+        58.69000009999999
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "CAT-D / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          453.22627512417426
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          237.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "CAT-D",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        450.31259760488535,
+        229.12453283816484,
+        -0.00038116161526247083,
+        482.0634460394847,
+        268.0282879010811,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "CAT-D / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          466.1879751241743
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.398000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "CAT-D",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        459.8503049787521,
+        238.66226834414053,
+        8.39762985457782,
+        472.52564526959645,
+        251.33773165585947,
+        37.925870145422216
+      ]
+    },
+    {
+      "part": "LA4600-A",
+      "name": "CAT-D / LA4600-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          454.3702011442043
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          243.9787368377003
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          42.17108068175043
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "CAT-D",
+      "notes": "Factory glass STEP; native +Z convex face points toward retro mirror. Center-thickness midpoint is the baseline reference.",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        465.06797499906656,
+        238.64999989999998,
+        43.4499999,
+        467.307975249282,
+        251.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-D / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          427.21997512417425
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-D",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        421.5044127682538,
+        233.0290195001491,
+        35.82415209494664,
+        432.93553748009526,
+        256.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "Q-D / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          439.54667512417427
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          252.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "Q-D",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        410.70950420886385,
+        221.97171209891889,
+        -0.00038116161526247083,
+        442.4603526434632,
+        260.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "Q-D / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          426.58497512417426
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "Q-D",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        420.2473049787521,
+        238.66226834414053,
+        10.424329854577811,
+        432.92264526959644,
+        251.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-D / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          426.1879751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-D",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        425.18797502417425,
+        238.6499999,
+        43.449999899999995,
+        427.1879752241743,
+        251.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "ELL15",
+      "name": "ELL15 / factory motorized iris",
+      "transform_mm": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          512.9913751241743
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          244.9999
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          49.8009
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#80534f",
+      "group": "ELL15",
+      "notes": "Aperture axial plane inferred from internal ring; vertical orientation puts PCB bottom about 1.3 mm above board. Mount bracket and cable bend not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        504.597184040257,
+        211.99714939608276,
+        1.2910359061516843,
+        523.6941257280915,
+        278.00265085627126,
+        83.79765008511825
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-D / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          575.9094751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          244.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-D",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        566.0917106717659,
+        229.67002299344895,
+        34.44132566244929,
+        585.6619146551614,
+        258.37487177909674,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "RET-D / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          592.3741751241743
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          252.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "RET-D",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        563.5370042088639,
+        221.97171209891889,
+        -0.00038116161526247083,
+        595.2878526434632,
+        260.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "RET-D / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          579.4124751241743
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "RET-D",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        573.0748049787521,
+        238.66226834414053,
+        11.699629854577813,
+        585.7501452695965,
+        251.33773165585947,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-D / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          567.6879751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-D",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        566.1879750241743,
+        238.6499999,
+        43.449999899999995,
+        569.1879752241742,
+        251.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-D-OUT / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          147.9462563042736
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          178.30546654911637
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-D-OUT",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        130.38991460445618,
+        161.77238276872242,
+        34.44132566244929,
+        164.52553177958507,
+        195.90799994385128,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "M-D-OUT / PH082E",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865476,
+          141.86195600555394
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          161.10516480743172
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "M-D-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        118.13982074044225,
+        153.19762878977485,
+        -0.00038116161526247083,
+        168.10016999558226,
+        203.1579780449149,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "M-D-OUT / TR1",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865476,
+          145.64886637219848
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          175.6488663721985
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "M-D-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        136.68600380424806,
+        166.6860038042481,
+        11.699629854577813,
+        154.6117289401489,
+        184.61172894014896,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-D-OUT / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          153.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          183.93933982822017
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-D-OUT",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        148.38855145448443,
+        178.38855145448443,
+        43.449999899999995,
+        159.4901282019559,
+        189.4901282019559,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-D-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          206.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-D-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        200.3164376440796,
+        173.0290195001491,
+        35.82415209494664,
+        211.747562355921,
+        196.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "H-D-OUT / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          218.35870000000003
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          192.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-D-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        189.52152908468963,
+        161.97171209891889,
+        -0.00038116161526247083,
+        221.27237751928894,
+        200.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-D-OUT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          205.39700000000002
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-D-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        199.05932985457784,
+        178.66226834414053,
+        10.424329854577811,
+        211.7346701454222,
+        191.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-D-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          205.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-D-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        203.9999999,
+        178.6499999,
+        43.449999899999995,
+        206.0000001,
+        191.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-D-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          246.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-D-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        240.3164376440796,
+        173.0290195001491,
+        35.82415209494664,
+        251.747562355921,
+        196.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "Q-D-OUT / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          258.3587
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          192.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "Q-D-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        229.5215290846896,
+        161.97171209891889,
+        -0.00038116161526247083,
+        261.2723775192889,
+        200.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "Q-D-OUT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.39700000000002
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "Q-D-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        239.05932985457784,
+        178.66226834414053,
+        10.424329854577811,
+        251.7346701454222,
+        191.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-D-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-D-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        243.9999999,
+        178.6499999,
+        43.449999899999995,
+        246.0000001,
+        191.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "D FIBER / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          317.049
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          185.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "D FIBER",
+      "notes": "Mechanical exit aperture is used as an optical reference proxy. Actual H1/H2 offset unavailable; simulation EFL black box is explicitly separate.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        304.87223118645784,
+        170.71173118645788,
+        30.74923118645789,
+        323.98368211565406,
+        199.28826881354212,
+        68.8507688135421
+      ]
+    },
+    {
+      "part": "CP08FP",
+      "name": "D FIBER / CP08FP",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          301.682
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          185.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "D FIBER",
+      "notes": "Mount plane provisionally matches PAF flange native Z=-10.922 to CP08FP front face +4.445. Thread engagement needs assembly review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        297.23696218903245,
+        164.24816218903243,
+        29.47996218903242,
+        306.1270378109676,
+        205.75183781096757,
+        70.12003781096757
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "D FIBER / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          314.6437
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          192.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "D FIBER",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        285.8065290846896,
+        161.97171209891889,
+        -0.00038116161526247083,
+        317.55737751928893,
+        200.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "D FIBER / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          301.682
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.079999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "D FIBER",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        295.34432985457784,
+        178.66226834414053,
+        4.079629854577816,
+        308.0196701454222,
+        191.33773165585947,
+        33.60787014542221
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-P / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          121.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-P",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        115.31643764407957,
+        88.0290195001491,
+        35.82415209494664,
+        126.74756235592098,
+        111.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "H-P / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          133.3587
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          107.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-P",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        104.5215290846896,
+        76.97171209891889,
+        -0.00038116161526247083,
+        136.2723775192889,
+        115.87546716183515,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-P / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          120.39699999999999
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-P",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        114.05932985457781,
+        93.66226834414053,
+        10.424329854577811,
+        126.73467014542217,
+        106.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-P / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          120.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-P",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        118.9999999,
+        93.6499999,
+        43.449999899999995,
+        121.0000001,
+        106.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-P / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          168.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          103.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          22.3954
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-P",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        148.60061872354362,
+        91.10961033821911,
+        37.0996698912525,
+        167.39735081767944,
+        108.89034243235491,
+        45.3554019853884
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "PBS-P / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          144.2753
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          92.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "PBS-P",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        141.36162248071108,
+        84.12453283816485,
+        -0.00038116161526247083,
+        173.11247091531038,
+        123.02828790108111,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "PBS-P / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          157.237
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "PBS-P",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        150.89932985457781,
+        93.66226834414053,
+        11.699629854577813,
+        163.57467014542217,
+        106.33773165585947,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-P / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          155.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-P",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        148.6499999,
+        93.6499999,
+        43.449999899999995,
+        161.3500001,
+        106.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "L-P / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          213.81
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "L-P",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        206.1899999,
+        91.1099999,
+        33.79799989999999,
+        213.8100001,
+        108.8900001,
+        58.69000009999999
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "L-P / PH082E",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          197.0383
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          92.3938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "L-P",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        194.12462248071108,
+        84.12453283816485,
+        -0.00038116161526247083,
+        225.8754709153104,
+        123.02828790108111,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "L-P / TR1",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          1.2246467991473532e-16,
+          210.0
+        ],
+        [
+          1.2246467991473532e-16,
+          0.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.398000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "L-P",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        203.66232985457782,
+        93.66226834414053,
+        8.39762985457782,
+        216.33767014542218,
+        106.33773165585947,
+        37.925870145422216
+      ]
+    },
+    {
+      "part": "EO_11_675_reconstructed",
+      "name": "L-P / EO 11-675",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          210.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "L-P",
+      "notes": "",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        209.2499999,
+        93.64999989999824,
+        43.44999989999824,
+        210.7500001,
+        106.35000010000176,
+        56.150000100001755
+      ]
+    },
+    {
+      "part": "TEM110_housing_reconstructed",
+      "name": "AOM-P / Brimrose envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          368.5354418837761
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        356.2804417337761,
+        71.59999985,
+        34.19999985,
+        380.7904420337761,
+        116.80000015,
+        56.60000015
+      ]
+    },
+    {
+      "part": "AOM-P_adapter",
+      "name": "AOM-P / adapter pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          368.5354418837761
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        328.5354417837761,
+        64.9999999,
+        -1.0000000116860974e-07,
+        408.53544198377614,
+        135.0000001,
+        6.000000100000001
+      ]
+    },
+    {
+      "part": "AOM-P_riser",
+      "name": "AOM-P / riser pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          368.5354418837761
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        344.5354417837761,
+        67.9999999,
+        5.999999899999999,
+        392.53544198377614,
+        122.0000001,
+        34.2000001
+      ]
+    },
+    {
+      "part": "AOM-P_SMA_envelope",
+      "name": "AOM-P / SMA reserve",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          368.5354418837761
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          67.6
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          45.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        365.3354417837761,
+        63.59999989999999,
+        42.5999999,
+        371.7354419837761,
+        71.60000009999999,
+        49.000000099999994
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "CAT-P / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          447.3454418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "CAT-P",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        439.7254417837761,
+        91.1099999,
+        33.79799989999999,
+        447.34544198377614,
+        108.8900001,
+        58.69000009999999
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "CAT-P / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          443.5354418837761
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "CAT-P",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        431.03501766647645,
+        77.08557578270033,
+        -0.0004242172996598015,
+        456.0358661010758,
+        112.50042421729967,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "CAT-P / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          443.5354418837761
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.398000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "CAT-P",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        437.19777173835394,
+        93.66226834414053,
+        8.39762985457782,
+        449.8731120291983,
+        106.33773165585947,
+        37.925870145422216
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "CAT-P / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          434.83107389756503
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          99.23490370324062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          38.01965783125247
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "CAT-P",
+      "notes": "Factory glass STEP; native +Z convex face points toward retro mirror. Center-thickness midpoint is the baseline reference.",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        442.34044178377616,
+        93.6499999,
+        43.4499999,
+        444.73044198377613,
+        106.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-P / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          469.5674418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-P",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        463.85187952785566,
+        88.0290195001491,
+        35.82415209494664,
+        475.2830042396971,
+        111.9709804998509,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH1",
+      "name": "Q-P / PH1 compact candidate",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          468.9324418837761
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "Q-P",
+      "notes": "25 mm diameter compact holder candidate replaces interfering 31.75 mm pedestal without moving optic/post center. Requires final underside fixing holes; 18.5 mm post bore depth checked.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        456.43201766647644,
+        77.08557578270033,
+        -0.0004242172996598015,
+        481.4328661010758,
+        112.50042421729967,
+        25.40042421729966
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "Q-P / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          468.9324418837761
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "Q-P",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        462.5947717383539,
+        93.66226834414053,
+        10.424329854577811,
+        475.2701120291983,
+        106.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-P / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          468.5354418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-P",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        467.5354417837761,
+        93.6499999,
+        43.449999899999995,
+        469.53544198377614,
+        106.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "P_SELECTOR_ENVELOPE",
+      "name": "SEL-P / selection pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          493.5354418837761
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "SEL-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        489.5354417837761,
+        91.9999999,
+        41.799999899999996,
+        497.53544198377614,
+        108.0000001,
+        57.8000001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-P / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          528.2569418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          99.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-P",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        518.4391774313677,
+        84.67002299344895,
+        34.44132566244929,
+        538.0093814147632,
+        113.37487177909674,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "RET-P / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          544.7216418837761
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          107.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "RET-P",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        515.8844709684657,
+        76.97171209891889,
+        -0.00038116161526247083,
+        547.6353194030651,
+        115.87546716183515,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "RET-P / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          531.7599418837762
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "RET-P",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        525.422271738354,
+        93.66226834414053,
+        11.699629854577813,
+        538.0976120291983,
+        106.33773165585947,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-P / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          520.0354418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-P",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        518.5354417837762,
+        93.6499999,
+        43.449999899999995,
+        521.5354419837761,
+        106.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-P-OUT / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          147.9462563042736
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          33.30546654911636
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-P-OUT",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        130.38991460445618,
+        16.772382768722398,
+        34.44132566244929,
+        164.52553177958507,
+        50.907999943851266,
+        63.103621687520096
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "M-P-OUT / PH082E",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865476,
+          141.86195600555394
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          16.10516480743171
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "M-P-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        118.13982074044225,
+        8.197628789774852,
+        -0.00038116161526247083,
+        168.10016999558226,
+        58.157978044914884,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "M-P-OUT / TR1",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865476,
+          145.64886637219848
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865475,
+          30.6488663721985
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.699999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "M-P-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        136.68600380424806,
+        21.686003804248067,
+        11.699629854577813,
+        154.6117289401489,
+        39.611728940148936,
+        41.22787014542221
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-P-OUT / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          153.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          38.93933982822018
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-P-OUT",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        148.38855145448443,
+        33.38855145448442,
+        43.449999899999995,
+        159.4901282019559,
+        44.49012820195593,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-P-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          206.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-P-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        200.3164376440796,
+        28.029019500149104,
+        35.82415209494664,
+        211.747562355921,
+        51.97098049985089,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "H-P-OUT / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          218.35870000000003
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          47.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "H-P-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        189.52152908468963,
+        16.97171209891888,
+        -0.00038116161526247083,
+        221.27237751928894,
+        55.87546716183515,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "H-P-OUT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          205.39700000000002
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "H-P-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        199.05932985457784,
+        33.66226834414053,
+        10.424329854577811,
+        211.7346701454222,
+        46.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-P-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          205.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-P-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        203.9999999,
+        33.6499999,
+        43.449999899999995,
+        206.0000001,
+        46.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-P-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          246.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-P-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        240.3164376440796,
+        28.029019500149104,
+        35.82415209494664,
+        251.747562355921,
+        51.97098049985089,
+        61.606276806787456
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "Q-P-OUT / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          258.3587
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          47.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "Q-P-OUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        229.5215290846896,
+        16.97171209891888,
+        -0.00038116161526247083,
+        261.2723775192889,
+        55.87546716183515,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "Q-P-OUT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.39700000000002
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.424699999999994
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "Q-P-OUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        239.05932985457784,
+        33.66226834414053,
+        10.424329854577811,
+        251.7346701454222,
+        46.33773165585947,
+        39.95257014542221
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-P-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-P-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        243.9999999,
+        33.6499999,
+        43.449999899999995,
+        246.0000001,
+        46.3500001,
+        56.1500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "P FIBER / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          317.049
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          40.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "P FIBER",
+      "notes": "Mechanical exit aperture is used as an optical reference proxy. Actual H1/H2 offset unavailable; simulation EFL black box is explicitly separate.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        304.87223118645784,
+        25.71173118645789,
+        30.74923118645789,
+        323.98368211565406,
+        54.2882688135421,
+        68.8507688135421
+      ]
+    },
+    {
+      "part": "CP08FP",
+      "name": "P FIBER / CP08FP",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          301.682
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          40.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "P FIBER",
+      "notes": "Mount plane provisionally matches PAF flange native Z=-10.922 to CP08FP front face +4.445. Thread engagement needs assembly review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        297.23696218903245,
+        19.24816218903243,
+        29.47996218903242,
+        306.1270378109676,
+        60.75183781096757,
+        70.12003781096757
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "P FIBER / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          314.6437
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          47.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "P FIBER",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        285.8065290846896,
+        16.97171209891888,
+        -0.00038116161526247083,
+        317.55737751928893,
+        55.87546716183515,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "P FIBER / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          301.682
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.079999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "P FIBER",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        295.34432985457784,
+        33.66226834414053,
+        4.079629854577816,
+        308.0196701454222,
+        46.33773165585947,
+        33.60787014542221
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "FIBER INPUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          312.049
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          345.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "FIBER INPUT",
+      "notes": "Mechanical exit aperture is used as an optical reference proxy. Actual H1/H2 offset unavailable; simulation EFL black box is explicitly separate.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        299.87223118645784,
+        330.7117311864579,
+        30.74923118645789,
+        318.98368211565406,
+        359.2882688135421,
+        68.8507688135421
+      ]
+    },
+    {
+      "part": "CP08FP",
+      "name": "FIBER INPUT / CP08FP",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          296.682
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0,
+          345.0
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          49.8
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "FIBER INPUT",
+      "notes": "Mount plane provisionally matches PAF flange native Z=-10.922 to CP08FP front face +4.445. Thread engagement needs assembly review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        292.23696218903245,
+        324.2481621890324,
+        29.47996218903242,
+        301.1270378109676,
+        365.7518378109676,
+        70.12003781096757
+      ]
+    },
+    {
+      "part": "PH082E",
+      "name": "FIBER INPUT / PH082E",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          309.6437
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          352.6062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.4705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#364352",
+      "group": "FIBER INPUT",
+      "notes": "Factory imperial geometry; base is seated on board. Clamp/fixing screw and metric substitution not finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        280.8065290846896,
+        321.9717120989189,
+        -0.00038116161526247083,
+        312.55737751928893,
+        360.87546716183516,
+        25.40046727298406
+      ]
+    },
+    {
+      "part": "TR1",
+      "name": "FIBER INPUT / TR1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          296.682
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.079999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b3bdc7",
+      "group": "FIBER INPUT",
+      "notes": "25.4 mm post body; stud shown by factory CAD. Thread adaptation and locking screw require final BOM review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        290.34432985457784,
+        338.66226834414056,
+        4.079629854577816,
+        303.0196701454222,
+        351.33773165585944,
+        33.60787014542221
+      ]
+    }
+  ],
+  "mesh_stats": {
+    "BOARD_600x450": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "MIRROR_DISC_12p7": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "WAVEPLATE_DISC_12p7": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "PBS_397_PENDING": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "EO_11_675_reconstructed": {
+      "vertices": 137,
+      "triangles": 131
+    },
+    "POLARIS-K05S1": {
+      "vertices": 73199,
+      "triangles": 78428
+    },
+    "PH1": {
+      "vertices": 13003,
+      "triangles": 17360
+    },
+    "TR1": {
+      "vertices": 2012,
+      "triangles": 2040
+    },
+    "RSP05": {
+      "vertices": 32290,
+      "triangles": 28718
+    },
+    "BSH05": {
+      "vertices": 13265,
+      "triangles": 12536
+    },
+    "PH082E": {
+      "vertices": 16175,
+      "triangles": 21704
+    },
+    "PAF2A-5A": {
+      "vertices": 72582,
+      "triangles": 89043
+    },
+    "CP08FP": {
+      "vertices": 11934,
+      "triangles": 11192
+    },
+    "LMR05": {
+      "vertices": 4676,
+      "triangles": 4222
+    },
+    "TEM110_housing_reconstructed": {
+      "vertices": 48,
+      "triangles": 32
+    },
+    "AOM-D_adapter": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "AOM-D_riser": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "AOM-D_SMA_envelope": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LA4600-A": {
+      "vertices": 1094,
+      "triangles": 1184
+    },
+    "ELL15": {
+      "vertices": 120900,
+      "triangles": 128622
+    },
+    "AOM-P_adapter": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "AOM-P_riser": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "AOM-P_SMA_envelope": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LA4327-A": {
+      "vertices": 948,
+      "triangles": 1022
+    },
+    "P_SELECTOR_ENVELOPE": {
+      "vertices": 24,
+      "triangles": 12
+    }
+  },
+  "limitations": [
+    "ELL15 actual envelope is 66 x 82.5 x 19.1 mm. Its centered aperture at the saved reference cannot pass offset +1 while rejecting on-axis zero order; lateral alignment is required for that mode.",
+    "Only existing optical reference coordinates are frozen. Manufacturer mounting interfaces are placed with explicitly recorded provisional optical-to-mechanical datums.",
+    "Laser and launch coupler are outside this board as requested. Fiber and connector seating/PM key compatibility remain to be confirmed.",
+    "Pedestal clamp forks, fastening screws, final plate holes, ELL15 bracket and cable service clearances are not finalized. Raw CF125C and BA1S CAD are included in the source library, not claimed installed.",
+    "AOM envelope is reconstructed, not a vendor solid model. Optical interaction point, internal crystal and housing/window offset need factory confirmation.",
+    "EO 11-675 is a non-Thorlabs 1/2-inch 150 mm nominal lens candidate. Final BOM substitution was not committed.",
+    "Eight support positions use PH1 25 mm diameter candidates to avoid the larger pedestal flange and keep edge supports within the board. CAT-P/Q-P holder radial clearance is only about 0.4 mm nominal; machining tolerances and final attachment still require review.",
+    "3D rays are at optical-axis height. Gaussian beam radii in the 3D review are enlarged for visibility; numerical plots use true radii."
+  ],
+  "step_bytes": 107057214
+}

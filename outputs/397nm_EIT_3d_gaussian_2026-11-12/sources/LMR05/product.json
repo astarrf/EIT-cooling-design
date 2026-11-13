@@ -1,0 +1,102 @@
+{
+  "id": "9af2f245-baaf-4d51-9f30-b7f3a7acf13c",
+  "code": "LMR05",
+  "name": "LMR05",
+  "assets": [
+    {
+      "id": "525ec404-60b0-49a9-9bb8-d2a9396029f2",
+      "name": "2606-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.pdf?v=0116125226",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.pdf?v=0116125226"
+    },
+    {
+      "id": "d84d42c1-0bb8-492a-9b26-d12686f6c7cb",
+      "name": "2606-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.dxf?v=0116125226",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.dxf?v=0116125226"
+    },
+    {
+      "id": "763b8bb9-b4c2-4300-a180-9ce69a6ccb2b",
+      "name": "2606-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.sldprt?v=0116125226",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.sldprt?v=0116125226"
+    },
+    {
+      "id": "aa1c0663-e742-4eb0-b5e5-9721f6956f9e",
+      "name": "2606-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/lm/lmr/lmr05/2606-e0w.step?v=0116125226",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/lm/lmr/lmr05/2606-e0w.step?v=0116125226"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/lmr05"
+    },
+    {
+      "reviewType": "Title",
+      "content": "Lens Mount with Retaining Ring for Ø1/2\" Optics, 8-32 Tap"
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/fixed-lens-mounts"
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Fixed Lens Mounts\",\"/fixed-lens-mounts\"],[\"Fixed Optic Mounts\",\"/fixed-optic-mounts\"],[\"Optomechanical Mounts\",\"/optomechanical-mounts\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"LMR05\",\"/item/lmr05\"]]"
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Fixed Lens Mounts"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    }
+  ]
+}

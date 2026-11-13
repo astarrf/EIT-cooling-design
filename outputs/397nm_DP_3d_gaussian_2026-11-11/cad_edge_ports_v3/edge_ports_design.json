@@ -1,0 +1,2382 @@
+{
+  "version": "edge_ports_v3",
+  "optical_height_mm": 12.7,
+  "vertical_translation_mm": -37.099999999999994,
+  "board_dimensions_mm": [
+    600,
+    450,
+    12.7
+  ],
+  "whole_board_feet_height_mm": 15,
+  "ordinary_direct_mount_positions": 29,
+  "direct_on_main_top_count": 13,
+  "direct_on_recessed_floor_count": 16,
+  "independent_optical_height_blocks": 0,
+  "thin_AOM_carriers": 2,
+  "supports": [
+    {
+      "reference": "WM-PICK",
+      "xy_mm": [
+        255.6488663721985,
+        335.64886637219854
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": -2.356194490192345
+    },
+    {
+      "reference": "H-EIT",
+      "xy_mm": [
+        229.60299999999998,
+        345.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793,
+      "pocket_xy_bounds_mm": [
+        221.752437644079,
+        331.5290195001491,
+        236.18356235592043,
+        358.4709804998509
+      ]
+    },
+    {
+      "reference": "PBS-EIT",
+      "xy_mm": [
+        192.237,
+        345.0
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793
+    },
+    {
+      "reference": "M-IN",
+      "xy_mm": [
+        80.6488663721985,
+        354.35113362780146
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 2.356194490192345
+    },
+    {
+      "reference": "H-DP",
+      "xy_mm": [
+        90.0,
+        299.603
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": -1.5707963267948966,
+      "pocket_xy_bounds_mm": [
+        76.5290195001491,
+        291.75243764407907,
+        103.4709804998509,
+        306.18356235592046
+      ]
+    },
+    {
+      "reference": "PBS-DP",
+      "xy_mm": [
+        92.237,
+        245.0
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793
+    },
+    {
+      "reference": "M-P-IN",
+      "xy_mm": [
+        80.6488663721985,
+        90.6488663721985
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": -2.356194490192345
+    },
+    {
+      "reference": "M-EIT",
+      "xy_mm": [
+        180.6488663721985,
+        434.35113362780146
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 2.356194490192345
+    },
+    {
+      "reference": "H-EIT-OUT",
+      "xy_mm": [
+        235.39700000000002,
+        425.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        228.81643764407957,
+        411.5290195001491,
+        243.247562355921,
+        438.4709804998509
+      ]
+    },
+    {
+      "reference": "Q-EIT-OUT",
+      "xy_mm": [
+        280.397,
+        425.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        273.81643764407954,
+        411.5290195001491,
+        288.24756235592093,
+        438.4709804998509
+      ]
+    },
+    {
+      "reference": "M-WM",
+      "xy_mm": [
+        255.6488663721985,
+        394.35113362780146
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 2.356194490192345
+    },
+    {
+      "reference": "H-D",
+      "xy_mm": [
+        120.39699999999999,
+        245.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        113.81643764407957,
+        231.5290195001491,
+        128.247562355921,
+        258.4709804998509
+      ]
+    },
+    {
+      "reference": "PBS-D",
+      "xy_mm": [
+        157.237,
+        245.0
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793
+    },
+    {
+      "reference": "L-D",
+      "xy_mm": [
+        210.0,
+        245.0
+      ],
+      "native_axis_height_mm": 16.001999999999995,
+      "seat_z_mm": -3.3019999999999925,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793,
+      "pocket_xy_bounds_mm": [
+        202.6899999,
+        234.60999990000002,
+        217.3100001,
+        255.39000009999998
+      ],
+      "proposed_axial_setup_travel_mm": [
+        -2,
+        2
+      ]
+    },
+    {
+      "reference": "CAT-D",
+      "xy_mm": [
+        466.1879751241743,
+        245.0
+      ],
+      "native_axis_height_mm": 16.001999999999995,
+      "seat_z_mm": -3.3019999999999925,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793,
+      "pocket_xy_bounds_mm": [
+        458.87797502417425,
+        234.60999990000002,
+        473.4979752241743,
+        255.39000009999998
+      ],
+      "proposed_axial_setup_travel_mm": [
+        -2,
+        2
+      ]
+    },
+    {
+      "reference": "Q-D",
+      "xy_mm": [
+        426.58497512417426,
+        245.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        420.0044127682538,
+        231.5290195001491,
+        434.4355374800952,
+        258.4709804998509
+      ]
+    },
+    {
+      "reference": "RET-D",
+      "xy_mm": [
+        579.4124751241743,
+        245.0
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0
+    },
+    {
+      "reference": "M-D-OUT",
+      "xy_mm": [
+        145.64886637219848,
+        175.6488663721985
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": -2.356194490192345
+    },
+    {
+      "reference": "H-D-OUT",
+      "xy_mm": [
+        205.39700000000002,
+        185.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        198.81643764407957,
+        171.5290195001491,
+        213.247562355921,
+        198.4709804998509
+      ]
+    },
+    {
+      "reference": "Q-D-OUT",
+      "xy_mm": [
+        245.39700000000002,
+        185.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        238.81643764407957,
+        171.5290195001491,
+        253.247562355921,
+        198.4709804998509
+      ]
+    },
+    {
+      "reference": "H-P",
+      "xy_mm": [
+        120.39699999999999,
+        100.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        113.81643764407957,
+        86.5290195001491,
+        128.247562355921,
+        113.4709804998509
+      ]
+    },
+    {
+      "reference": "PBS-P",
+      "xy_mm": [
+        157.237,
+        100.0
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793
+    },
+    {
+      "reference": "L-P",
+      "xy_mm": [
+        210.0,
+        100.0
+      ],
+      "native_axis_height_mm": 16.001999999999995,
+      "seat_z_mm": -3.3019999999999925,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793,
+      "pocket_xy_bounds_mm": [
+        202.6899999,
+        89.6099999,
+        217.3100001,
+        110.3900001
+      ],
+      "proposed_axial_setup_travel_mm": [
+        -2,
+        2
+      ]
+    },
+    {
+      "reference": "CAT-P",
+      "xy_mm": [
+        443.5354418837761,
+        100.0
+      ],
+      "native_axis_height_mm": 16.001999999999995,
+      "seat_z_mm": -3.3019999999999925,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 3.141592653589793,
+      "pocket_xy_bounds_mm": [
+        436.2254417837761,
+        89.6099999,
+        450.84544198377614,
+        110.3900001
+      ],
+      "proposed_axial_setup_travel_mm": [
+        -2,
+        2
+      ]
+    },
+    {
+      "reference": "Q-P",
+      "xy_mm": [
+        468.9324418837761,
+        100.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        462.35187952785566,
+        86.5290195001491,
+        476.78300423969705,
+        113.4709804998509
+      ]
+    },
+    {
+      "reference": "RET-P",
+      "xy_mm": [
+        531.7599418837762,
+        100.0
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0
+    },
+    {
+      "reference": "M-P-OUT",
+      "xy_mm": [
+        145.64886637219848,
+        30.6488663721985
+      ],
+      "native_axis_height_mm": 12.700000000000003,
+      "seat_z_mm": 0.0,
+      "style": "direct_top",
+      "mounting_axis": "vertical",
+      "phi_rad": -2.356194490192345
+    },
+    {
+      "reference": "H-P-OUT",
+      "xy_mm": [
+        205.39700000000002,
+        40.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        198.81643764407957,
+        26.529019500149104,
+        213.247562355921,
+        53.47098049985089
+      ]
+    },
+    {
+      "reference": "Q-P-OUT",
+      "xy_mm": [
+        245.39700000000002,
+        40.0
+      ],
+      "native_axis_height_mm": 13.975300000000004,
+      "seat_z_mm": -1.2753000000000014,
+      "style": "direct_recess",
+      "mounting_axis": "vertical",
+      "phi_rad": 0.0,
+      "pocket_xy_bounds_mm": [
+        238.81643764407957,
+        26.529019500149104,
+        253.247562355921,
+        53.47098049985089
+      ]
+    }
+  ],
+  "features": [
+    {
+      "reference": "SEL-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        493.5354418837761,
+        100.96964822014395
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        1
+      ],
+      "purpose": "Underside attachment concept for future selected aperture holder",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "WM-PICK",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        255.6488663721985,
+        335.64886637219854
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-EIT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        221.752437644079,
+        331.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        236.18356235592043,
+        358.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-EIT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        229.60299999999998,
+        345.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "PBS-EIT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        192.237,
+        345.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "M-IN",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        80.6488663721985,
+        354.35113362780146
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-DP",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        76.5290195001491,
+        291.75243764407907,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        103.4709804998509,
+        306.18356235592046,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-DP",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        90.0,
+        299.603
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "PBS-DP",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        92.237,
+        245.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "M-P-IN",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        80.6488663721985,
+        90.6488663721985
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "M-EIT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        180.6488663721985,
+        434.35113362780146
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-EIT-OUT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        228.81643764407957,
+        411.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        243.247562355921,
+        438.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-EIT-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        235.39700000000002,
+        425.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "Q-EIT-OUT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        273.81643764407954,
+        411.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        288.24756235592093,
+        438.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "Q-EIT-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        280.397,
+        425.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "M-WM",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        255.6488663721985,
+        394.35113362780146
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-D",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        113.81643764407957,
+        231.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        128.247562355921,
+        258.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        120.39699999999999,
+        245.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "PBS-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        157.237,
+        245.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "L-D",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        202.6899999,
+        234.60999990000002,
+        -3.3019999999999925
+      ],
+      "max_xyz_mm": [
+        217.3100001,
+        255.39000009999998,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane; lens pocket includes proposed +/-2 mm axial setup allowance",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "L-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        210.0,
+        245.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -3.1019999999999923
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "CAT-D",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        458.87797502417425,
+        234.60999990000002,
+        -3.3019999999999925
+      ],
+      "max_xyz_mm": [
+        473.4979752241743,
+        255.39000009999998,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane; lens pocket includes proposed +/-2 mm axial setup allowance",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "CAT-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        466.1879751241743,
+        245.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -3.1019999999999923
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "Q-D",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        420.0044127682538,
+        231.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        434.4355374800952,
+        258.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "Q-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        426.58497512417426,
+        245.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "RET-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.4124751241743,
+        245.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "M-D-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        145.64886637219848,
+        175.6488663721985
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-D-OUT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        198.81643764407957,
+        171.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        213.247562355921,
+        198.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-D-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        205.39700000000002,
+        185.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "Q-D-OUT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        238.81643764407957,
+        171.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        253.247562355921,
+        198.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "Q-D-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        245.39700000000002,
+        185.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-P",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        113.81643764407957,
+        86.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        128.247562355921,
+        113.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        120.39699999999999,
+        100.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "PBS-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        157.237,
+        100.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "L-P",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        202.6899999,
+        89.6099999,
+        -3.3019999999999925
+      ],
+      "max_xyz_mm": [
+        217.3100001,
+        110.3900001,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane; lens pocket includes proposed +/-2 mm axial setup allowance",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "L-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        210.0,
+        100.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -3.1019999999999923
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "CAT-P",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        436.2254417837761,
+        89.6099999,
+        -3.3019999999999925
+      ],
+      "max_xyz_mm": [
+        450.84544198377614,
+        110.3900001,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane; lens pocket includes proposed +/-2 mm axial setup allowance",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "CAT-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        443.5354418837761,
+        100.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -3.1019999999999923
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "Q-P",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        462.35187952785566,
+        86.5290195001491,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        476.78300423969705,
+        113.4709804998509,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "Q-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        468.9324418837761,
+        100.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "RET-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        531.7599418837762,
+        100.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "M-P-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        145.64886637219848,
+        30.6488663721985
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "purpose": "M4 tapped-hole pilot concept for top-access mirror fixing; no thread modeled",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "H-P-OUT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        198.81643764407957,
+        26.529019500149104,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        213.247562355921,
+        53.47098049985089,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "H-P-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        205.39700000000002,
+        40.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "Q-P-OUT",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        238.81643764407957,
+        26.529019500149104,
+        -1.2753000000000014
+      ],
+      "max_xyz_mm": [
+        253.247562355921,
+        53.47098049985089,
+        0.1
+      ],
+      "purpose": "Full submerged envelope clearance to native seating plane",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "Q-P-OUT",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        245.39700000000002,
+        40.0
+      ],
+      "radius_mm": 2.2,
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "purpose": "Through clearance for underside screw into the existing 8-32 holder thread; screw length TBD",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "AOM-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        344.1879751241743,
+        240.0
+      ],
+      "radius_mm": 1.25,
+      "z_mm": [
+        -13,
+        -5.800000000000001
+      ],
+      "purpose": "M3 tapped pilot concept beneath slotted thin carrier; final clamping design pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "AOM-D",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        388.1879751241743,
+        240.0
+      ],
+      "radius_mm": 1.25,
+      "z_mm": [
+        -13,
+        -5.800000000000001
+      ],
+      "purpose": "M3 tapped pilot concept beneath slotted thin carrier; final clamping design pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "AOM-D",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        330.1879751241743,
+        209.0,
+        -5.9
+      ],
+      "max_xyz_mm": [
+        402.1879751241743,
+        271.0,
+        0.1
+      ],
+      "purpose": "Thin AOM carrier and housing clearance; approximate +/-2 mm coarse x/y and small yaw setup reserve",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "AOM-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        346.5354418837761,
+        95.0
+      ],
+      "radius_mm": 1.25,
+      "z_mm": [
+        -13,
+        -5.800000000000001
+      ],
+      "purpose": "M3 tapped pilot concept beneath slotted thin carrier; final clamping design pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "AOM-P",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        390.5354418837761,
+        95.0
+      ],
+      "radius_mm": 1.25,
+      "z_mm": [
+        -13,
+        -5.800000000000001
+      ],
+      "purpose": "M3 tapped pilot concept beneath slotted thin carrier; final clamping design pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "AOM-P",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        332.5354418837761,
+        64.0,
+        -5.9
+      ],
+      "max_xyz_mm": [
+        404.5354418837761,
+        126.0,
+        0.1
+      ],
+      "purpose": "Thin AOM carrier and housing clearance; approximate +/-2 mm coarse x/y and small yaw setup reserve",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "ELL15 bridge",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        491.59993464417425,
+        221.2378801479496
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.1
+      ],
+      "purpose": "M4 fixing pilot beneath transverse bridge slot; final drive and locking scheme pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "ELL15 bridge",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        491.59993464417425,
+        271.23788014794957
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -13,
+        0.1
+      ],
+      "purpose": "M4 fixing pilot beneath transverse bridge slot; final drive and locking scheme pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "ELL15 through-window",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        503.59718404025693,
+        208.24113006283136,
+        -13.0
+      ],
+      "max_xyz_mm": [
+        524.6941257280915,
+        298.7477442417979,
+        0.1
+      ],
+      "purpose": "Through-window for the rolled iris, including proposed +/-3 mm transverse adjustment and 1 mm edge clearance",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "ELL15 lower connector reserve",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        478.59718404025693,
+        283.7377801479496,
+        -5.0
+      ],
+      "max_xyz_mm": [
+        505.59718404025693,
+        299.7377801479496,
+        0.1
+      ],
+      "purpose": "Provisional mating-plug/lead channel; includes transverse adjustment allowance. Exact connector envelope and cable bend remain unverified",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "P FIBER L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        28.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "P FIBER L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        52.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "P FIBER edge relief",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        594.627,
+        21.5,
+        -8.0
+      ],
+      "max_xyz_mm": [
+        600.1,
+        58.5,
+        0.1
+      ],
+      "purpose": "Open-edge relief for the low-axis vertical bracket and FiberPort lower flange",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "D FIBER L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        173.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "D FIBER L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        197.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "D FIBER edge relief",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        594.627,
+        166.5,
+        -8.0
+      ],
+      "max_xyz_mm": [
+        600.1,
+        203.5,
+        0.1
+      ],
+      "purpose": "Open-edge relief for the low-axis vertical bracket and FiberPort lower flange",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "FIBER INPUT L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        333.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "FIBER INPUT L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        357.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "FIBER INPUT edge relief",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        594.627,
+        326.5,
+        -8.0
+      ],
+      "max_xyz_mm": [
+        600.1,
+        363.5,
+        0.1
+      ],
+      "purpose": "Open-edge relief for the low-axis vertical bracket and FiberPort lower flange",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "WM OUT L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        373.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "WM OUT L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        397.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "WM OUT edge relief",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        594.627,
+        366.5,
+        -8.0
+      ],
+      "max_xyz_mm": [
+        600.1,
+        403.5,
+        0.1
+      ],
+      "purpose": "Open-edge relief for the low-axis vertical bracket and FiberPort lower flange",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    },
+    {
+      "reference": "EIT PM OUT L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        413.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "EIT PM OUT L foot",
+      "feature": "vertical hole concept",
+      "xy_mm": [
+        579.0,
+        437.0
+      ],
+      "radius_mm": 1.65,
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "purpose": "M4 blind tapping-pilot concept below L-bracket foot; thread and engagement pending",
+      "status": "Nominal CAD feature; not released drilling dimensions"
+    },
+    {
+      "reference": "EIT PM OUT edge relief",
+      "feature": "rectangular clearance pocket",
+      "min_xyz_mm": [
+        594.627,
+        406.5,
+        -8.0
+      ],
+      "max_xyz_mm": [
+        600.1,
+        443.5,
+        0.1
+      ],
+      "purpose": "Open-edge relief for the low-axis vertical bracket and FiberPort lower flange",
+      "status": "Provisional nominal clearance; tool radius, thread and tolerance release pending"
+    }
+  ],
+  "contact_height_checks": [
+    {
+      "reference": "WM-PICK",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "H-EIT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "PBS-EIT",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "M-IN",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "H-DP",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "PBS-DP",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "M-P-IN",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "M-EIT",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "H-EIT-OUT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "Q-EIT-OUT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "M-WM",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "H-D",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "PBS-D",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "L-D",
+      "seat_z_mm": -3.3019999999999925,
+      "native_mount_height_mm": 16.001999999999995,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "CAT-D",
+      "seat_z_mm": -3.3019999999999925,
+      "native_mount_height_mm": 16.001999999999995,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "Q-D",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "RET-D",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "M-D-OUT",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "H-D-OUT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "Q-D-OUT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "H-P",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "PBS-P",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "L-P",
+      "seat_z_mm": -3.3019999999999925,
+      "native_mount_height_mm": 16.001999999999995,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "CAT-P",
+      "seat_z_mm": -3.3019999999999925,
+      "native_mount_height_mm": 16.001999999999995,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "Q-P",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "RET-P",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "M-P-OUT",
+      "seat_z_mm": 0.0,
+      "native_mount_height_mm": 12.700000000000003,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_top"
+    },
+    {
+      "reference": "H-P-OUT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "Q-P-OUT",
+      "seat_z_mm": -1.2753000000000014,
+      "native_mount_height_mm": 13.975300000000004,
+      "axis_height_sum_mm": 12.700000000000003,
+      "style": "direct_recess"
+    },
+    {
+      "reference": "AOM-D",
+      "seat_z_mm": -5.9,
+      "carrier_thickness_mm": 3,
+      "inferred_AOM_axis_height_mm": 15.6,
+      "axis_height_sum_mm": 12.7,
+      "style": "thin_carrier_in_recess",
+      "datum_status": "AOM optical/mechanical datum remains unverified"
+    },
+    {
+      "reference": "AOM-P",
+      "seat_z_mm": -5.9,
+      "carrier_thickness_mm": 3,
+      "inferred_AOM_axis_height_mm": 15.6,
+      "axis_height_sum_mm": 12.7,
+      "style": "thin_carrier_in_recess",
+      "datum_status": "AOM optical/mechanical datum remains unverified"
+    }
+  ],
+  "selectors": [
+    {
+      "reference": "ELL15",
+      "rotation_about_optical_axis_deg": 90,
+      "lateral_center_shift_mm": 1.2387801479496028,
+      "center_x_unchanged": true,
+      "proposed_transverse_adjustment_mm": [
+        -3,
+        3
+      ],
+      "status": "Travel is a proposed concept for alignment, not a calibrated specification"
+    },
+    {
+      "reference": "SEL-P",
+      "lateral_center_shift_mm": 0.9696482201439521,
+      "status": "unselected holder envelope"
+    }
+  ],
+  "ellipse_PCB_upper_holes_world_mm": [
+    [
+      510.59993464417425,
+      221.2378801479496,
+      37.6999
+    ],
+    [
+      510.59993464417425,
+      271.23788014794957,
+      37.6999
+    ]
+  ],
+  "ELL15_bottom_z_mm": -20.302850603917243,
+  "nominal_ELL15_to_table_clearance_mm": 7.397149396082757,
+  "unchanged_optical_instances_except_z": [
+    "WM-PICK / POLARIS-K05S1",
+    "WM-PICK / optic pending",
+    "H-EIT / RSP05",
+    "H-EIT / 397 nm optic pending",
+    "PBS-EIT / BSH05",
+    "PBS-EIT / 397 nm cube pending",
+    "M-IN / POLARIS-K05S1",
+    "M-IN / optic pending",
+    "H-DP / RSP05",
+    "H-DP / 397 nm optic pending",
+    "PBS-DP / BSH05",
+    "PBS-DP / 397 nm cube pending",
+    "M-P-IN / POLARIS-K05S1",
+    "M-P-IN / optic pending",
+    "H-D / RSP05",
+    "H-D / 397 nm optic pending",
+    "PBS-D / BSH05",
+    "PBS-D / 397 nm cube pending",
+    "L-D / LMR05",
+    "L-D / EO 11-675",
+    "AOM-D / Brimrose envelope",
+    "AOM-D / SMA reserve",
+    "CAT-D / LMR05",
+    "CAT-D / LA4600-A",
+    "Q-D / RSP05",
+    "Q-D / 397 nm optic pending",
+    "RET-D / POLARIS-K05S1",
+    "RET-D / optic pending",
+    "M-D-OUT / POLARIS-K05S1",
+    "M-D-OUT / optic pending",
+    "H-D-OUT / RSP05",
+    "H-D-OUT / 397 nm optic pending",
+    "Q-D-OUT / RSP05",
+    "Q-D-OUT / 397 nm optic pending",
+    "H-P / RSP05",
+    "H-P / 397 nm optic pending",
+    "PBS-P / BSH05",
+    "PBS-P / 397 nm cube pending",
+    "L-P / LMR05",
+    "L-P / EO 11-675",
+    "AOM-P / Brimrose envelope",
+    "AOM-P / SMA reserve",
+    "CAT-P / LMR05",
+    "CAT-P / LA4327-A",
+    "Q-P / RSP05",
+    "Q-P / 397 nm optic pending",
+    "RET-P / POLARIS-K05S1",
+    "RET-P / optic pending",
+    "M-P-OUT / POLARIS-K05S1",
+    "M-P-OUT / optic pending",
+    "H-P-OUT / RSP05",
+    "H-P-OUT / 397 nm optic pending",
+    "Q-P-OUT / RSP05",
+    "Q-P-OUT / 397 nm optic pending"
+  ],
+  "unchanged_optical_instance_count": 54,
+  "original_optiverse_unchanged": true,
+  "gaussian_results_changed": true,
+  "port_mounts": [
+    {
+      "reference": "P FIBER",
+      "optical_reference_xyz_mm": [
+        600.0,
+        40.0,
+        12.7
+      ],
+      "fiber_connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "free_space_side": "toward board interior (-X)",
+      "flange_face_x_mm": 601.127,
+      "bracket_upright_mm": [
+        6,
+        36,
+        42
+      ],
+      "bracket_foot_thickness_mm": 4,
+      "lower_z_mm": -8,
+      "factory_mount_hole_axes_xyz_mm": [
+        [
+          601.127,
+          31.668799999999997,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          31.668799999999997,
+          27.130062
+        ],
+        [
+          601.127,
+          48.3312,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          48.3312,
+          27.130062
+        ]
+      ],
+      "base_fixing_xy_mm": [
+        [
+          579.0,
+          28.0
+        ],
+        [
+          579.0,
+          52.0
+        ]
+      ],
+      "mount_hole_evidence": "PAF2A-5A factory STEP cylinders: X=+/-8.3312, Y=+/-14.430062, bore radius 1.1811 mm",
+      "status": "nominal geometric mounting concept, not manufacturing release"
+    },
+    {
+      "reference": "D FIBER",
+      "optical_reference_xyz_mm": [
+        600.0,
+        185.0,
+        12.7
+      ],
+      "fiber_connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "free_space_side": "toward board interior (-X)",
+      "flange_face_x_mm": 601.127,
+      "bracket_upright_mm": [
+        6,
+        36,
+        42
+      ],
+      "bracket_foot_thickness_mm": 4,
+      "lower_z_mm": -8,
+      "factory_mount_hole_axes_xyz_mm": [
+        [
+          601.127,
+          176.6688,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          176.6688,
+          27.130062
+        ],
+        [
+          601.127,
+          193.3312,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          193.3312,
+          27.130062
+        ]
+      ],
+      "base_fixing_xy_mm": [
+        [
+          579.0,
+          173.0
+        ],
+        [
+          579.0,
+          197.0
+        ]
+      ],
+      "mount_hole_evidence": "PAF2A-5A factory STEP cylinders: X=+/-8.3312, Y=+/-14.430062, bore radius 1.1811 mm",
+      "status": "nominal geometric mounting concept, not manufacturing release"
+    },
+    {
+      "reference": "FIBER INPUT",
+      "optical_reference_xyz_mm": [
+        600.0,
+        345.0,
+        12.7
+      ],
+      "fiber_connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "free_space_side": "toward board interior (-X)",
+      "flange_face_x_mm": 601.127,
+      "bracket_upright_mm": [
+        6,
+        36,
+        42
+      ],
+      "bracket_foot_thickness_mm": 4,
+      "lower_z_mm": -8,
+      "factory_mount_hole_axes_xyz_mm": [
+        [
+          601.127,
+          336.6688,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          336.6688,
+          27.130062
+        ],
+        [
+          601.127,
+          353.3312,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          353.3312,
+          27.130062
+        ]
+      ],
+      "base_fixing_xy_mm": [
+        [
+          579.0,
+          333.0
+        ],
+        [
+          579.0,
+          357.0
+        ]
+      ],
+      "mount_hole_evidence": "PAF2A-5A factory STEP cylinders: X=+/-8.3312, Y=+/-14.430062, bore radius 1.1811 mm",
+      "status": "nominal geometric mounting concept, not manufacturing release"
+    },
+    {
+      "reference": "WM OUT",
+      "optical_reference_xyz_mm": [
+        600.0,
+        385.0,
+        12.7
+      ],
+      "fiber_connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "free_space_side": "toward board interior (-X)",
+      "flange_face_x_mm": 601.127,
+      "bracket_upright_mm": [
+        6,
+        36,
+        42
+      ],
+      "bracket_foot_thickness_mm": 4,
+      "lower_z_mm": -8,
+      "factory_mount_hole_axes_xyz_mm": [
+        [
+          601.127,
+          376.6688,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          376.6688,
+          27.130062
+        ],
+        [
+          601.127,
+          393.3312,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          393.3312,
+          27.130062
+        ]
+      ],
+      "base_fixing_xy_mm": [
+        [
+          579.0,
+          373.0
+        ],
+        [
+          579.0,
+          397.0
+        ]
+      ],
+      "mount_hole_evidence": "PAF2A-5A factory STEP cylinders: X=+/-8.3312, Y=+/-14.430062, bore radius 1.1811 mm",
+      "status": "nominal geometric mounting concept, not manufacturing release"
+    },
+    {
+      "reference": "EIT PM OUT",
+      "optical_reference_xyz_mm": [
+        600.0,
+        425.0,
+        12.7
+      ],
+      "fiber_connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "free_space_side": "toward board interior (-X)",
+      "flange_face_x_mm": 601.127,
+      "bracket_upright_mm": [
+        6,
+        36,
+        42
+      ],
+      "bracket_foot_thickness_mm": 4,
+      "lower_z_mm": -8,
+      "factory_mount_hole_axes_xyz_mm": [
+        [
+          601.127,
+          416.6688,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          416.6688,
+          27.130062
+        ],
+        [
+          601.127,
+          433.3312,
+          -1.7300620000000002
+        ],
+        [
+          601.127,
+          433.3312,
+          27.130062
+        ]
+      ],
+      "base_fixing_xy_mm": [
+        [
+          579.0,
+          413.0
+        ],
+        [
+          579.0,
+          437.0
+        ]
+      ],
+      "mount_hole_evidence": "PAF2A-5A factory STEP cylinders: X=+/-8.3312, Y=+/-14.430062, bore radius 1.1811 mm",
+      "status": "nominal geometric mounting concept, not manufacturing release"
+    }
+  ],
+  "port_rows_y_mm": {
+    "P FIBER": 40.0,
+    "D FIBER": 185.0,
+    "FIBER INPUT": 345.0,
+    "WM OUT": 385.0,
+    "EIT PM OUT": 425.0
+  },
+  "input_path_change_mm": 300.0,
+  "D_P_output_path_change_mm": 295.0,
+  "moved_groups": [
+    "D FIBER",
+    "EIT PM OUT",
+    "FIBER INPUT",
+    "H-EIT-OUT",
+    "M-EIT",
+    "M-WM",
+    "P FIBER",
+    "Q-EIT-OUT",
+    "WM OUT"
+  ],
+  "plate_solid_valid": true,
+  "plate_volume_mm3": 3325683.581286249,
+  "plate_intersection_checks": [
+    {
+      "name": "WM-PICK / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-EIT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-IN / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-DP / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-P-IN / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-EIT / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-EIT-OUT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-EIT-OUT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "EIT PM OUT / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-WM / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WM OUT / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-D / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "L-D / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-D / Brimrose envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "CAT-D / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-D / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "ELL15 / factory motorized iris",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-D / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-D-OUT / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-D-OUT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-D-OUT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "D FIBER / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-P / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "L-P / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-P / Brimrose envelope",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "CAT-P / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-P / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-P / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-P-OUT / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-P-OUT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-P-OUT / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "P FIBER / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "FIBER INPUT / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-D / oversized clamp washer 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-D / oversized clamp washer 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-D / 3 mm thin carrier",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-P / oversized clamp washer 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-P / oversized clamp washer 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "AOM-P / 3 mm thin carrier",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "P FIBER / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "D FIBER / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "FIBER INPUT / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "WM OUT / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "EIT PM OUT / edge L bracket",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "plate_collision_candidates": [],
+  "manufacturing_ready": false,
+  "limitations": [
+    "EDGE PORTS V3: all five PAF2A-5A references are at x=600 mm and z=12.7 mm; fiber connectors face outside the same board edge (+X).",
+    "Five custom L brackets replace CP08FP plates. Factory flange-hole axes are used; bracket tapping pilots, foot bores and edge reliefs are nominal concepts only.",
+    "29 ordinary mounts still seat directly on the plate or recessed floors; no generic optical posts or tall height blocks are added.",
+    "D/P focusing lenses, AOMs, cat-eye lenses, QWPs, selectors and retro mirrors retain V2 positions. EIT output mirror is reoriented, its output waveplates relocated, and the WM mirror moves from y=425 to y=385.",
+    "Input-to-focus path increases by 300 mm in both D/P channels; focus-to-output path increases by 295 mm. Gaussian results must use edge-port propagation, not the V2 table.",
+    "EIT/WM nominal reference paths are rerouted. Extra reflections are not added. Polarization axes and output coupling must be aligned after assembly.",
+    "PAF mechanical exit aperture remains a proxy for its unknown principal plane. MFD=3.3 um, f=4.6 mm and M2=1 remain explicit optical assumptions.",
+    "AOM internal crystal and interaction datum, 397 nm waveplates/PBS and the Pumping selector remain unverified or unselected.",
+    "L-bracket threads, cutter radii, tolerances, screw lengths, cable boots/bend radius, thermal stability and full adjustment access are not released for machining.",
+    "Whole-board feet remain 15 mm for ELL15 underside clearance; all optical axes remain 12.7 mm above the board top.",
+    "The previous V2 files and original Optiverse source remain available. This derivative has its own changed interface geometry.",
+    "Gaussian overlay radii are enlarged tenfold. Mode-overlap figures exclude alignment, clipping, coating and diffraction losses."
+  ]
+}

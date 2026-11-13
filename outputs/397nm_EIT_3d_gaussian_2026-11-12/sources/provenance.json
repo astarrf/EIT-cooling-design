@@ -1,0 +1,167 @@
+[
+  {
+    "file": "sources\\POLARIS-K05S1\\drawing.png",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\POLARIS-K05S1\\drawing.png",
+    "sha256": "d700994b42ab9d124d1dad28bb6783eed62d29c563223259c52c6f03d9a36827"
+  },
+  {
+    "file": "sources\\POLARIS-K05S1\\drawing_text.txt",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\POLARIS-K05S1\\drawing_text.txt",
+    "sha256": "0da935bb1b9fb1067ad3b54f61459cb461b0cf3bfd6f88115bf4a84117e7e450"
+  },
+  {
+    "file": "sources\\POLARIS-K05S1\\product.json",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\POLARIS-K05S1\\product.json",
+    "sha256": "9026510cbd7e9f734e39576213acda9c495543c673e444a17d682cdbcf231c54"
+  },
+  {
+    "file": "sources\\POLARIS-K05S1\\ttn023689-e0w.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\POLARIS-K05S1\\ttn023689-e0w.pdf",
+    "sha256": "4717e20e4da8996007084de37e4d712d8f7af82cd25e261961e4d805c61b1faf"
+  },
+  {
+    "file": "sources\\POLARIS-K05S1\\ttn023689-e0w.step",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\POLARIS-K05S1\\ttn023689-e0w.step",
+    "sha256": "7dfee147d6694229a36425e8ffbb732a5f3fd3f28a758ea9d0512e83db9884ca"
+  },
+  {
+    "file": "sources\\POLARIS-K05S1\\ttn023689-s01.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\POLARIS-K05S1\\ttn023689-s01.pdf",
+    "sha256": "099a81a258cea9c974743c5062674eb4ae1a8c80acfee9ec4bde4886bc0e3dc6"
+  },
+  {
+    "file": "sources\\RSP05\\6576-e0w.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\RSP05\\6576-e0w.pdf",
+    "sha256": "5dcdeb9de4a96a9bb5505269c054d9dd35def12f166603546dece211e4f9423b"
+  },
+  {
+    "file": "sources\\RSP05\\6576-e0w.step",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\RSP05\\6576-e0w.step",
+    "sha256": "fd58d08fa6f5e4482285265f60002766860f4be0d0a3f84ffd6dfedd7a15ad72"
+  },
+  {
+    "file": "sources\\RSP05\\drawing.png",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\RSP05\\drawing.png",
+    "sha256": "4d3cbdc317b13d05c3e39f842968341725a79e067a2e36d4926aa69123574db9"
+  },
+  {
+    "file": "sources\\RSP05\\drawing_text.txt",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\RSP05\\drawing_text.txt",
+    "sha256": "a29dcde3d13ac3db9da866b9ca1272e30edc861e47264709ae10a137aee269ed"
+  },
+  {
+    "file": "sources\\RSP05\\product.json",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\RSP05\\product.json",
+    "sha256": "79f1e6ae6f94fc2da78e98a03d14f1d2ddfd2798ea0d37fe084713a8438581a3"
+  },
+  {
+    "file": "sources\\BSH05\\drawing.png",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\BSH05\\drawing.png",
+    "sha256": "eefadce611a2ebd8d55f3ecea51b8c0d8771ed41ccde9aed985fdb50fd4b1634"
+  },
+  {
+    "file": "sources\\BSH05\\drawing_text.txt",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\BSH05\\drawing_text.txt",
+    "sha256": "52f38610bc06933c8c0c05ecb985f310d2f6a2087977cec2ed2697cf044f2bb9"
+  },
+  {
+    "file": "sources\\BSH05\\product.json",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\BSH05\\product.json",
+    "sha256": "70b0233ff911d89cc47a485f0089e860d87e91bcfcb13746b0d90cb283029566"
+  },
+  {
+    "file": "sources\\BSH05\\ttn157497-e0w.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\BSH05\\ttn157497-e0w.pdf",
+    "sha256": "d977819009186984a210446353ba232c8e7a4786a156bdf17563fc32ac578cc5"
+  },
+  {
+    "file": "sources\\BSH05\\ttn157497-e0w.step",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\BSH05\\ttn157497-e0w.step",
+    "sha256": "ade0651eed14b8969c95d56a83df7ffa2f4dfa12d0da7eb961e6bba341cfd969"
+  },
+  {
+    "file": "sources\\LMR05\\2606-e0w.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LMR05\\2606-e0w.pdf",
+    "sha256": "47bc3ed98d07b61715531b25ab7f79e9deee3e517054dc6a81d67ab8fa6da0cf"
+  },
+  {
+    "file": "sources\\LMR05\\2606-e0w.step",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LMR05\\2606-e0w.step",
+    "sha256": "5eefa00f14861a335a418fad389a67683d7826ff401432849e38792afa4686d2"
+  },
+  {
+    "file": "sources\\LMR05\\drawing.png",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LMR05\\drawing.png",
+    "sha256": "2987d6970cbaa372655b36541e3dcac1eefbf9539af133a6eb2f52e8f5debc66"
+  },
+  {
+    "file": "sources\\LMR05\\drawing_text.txt",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LMR05\\drawing_text.txt",
+    "sha256": "4ca6ea9aa2325274ed1336fce4a7d826cce4365a938bf332fe8bc7676bae4aca"
+  },
+  {
+    "file": "sources\\LMR05\\product.json",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LMR05\\product.json",
+    "sha256": "a1b7ce5fb9259e684b21b5fdb361b963d135f0b76a6236fe8bf783f4894b0124"
+  },
+  {
+    "file": "sources\\PAF2A-5A\\drawing.png",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\PAF2A-5A\\drawing.png",
+    "sha256": "74713d44e84cdcf980507873d92d68cc873a6c2ae6aefca02f7a09f3130e7ab0"
+  },
+  {
+    "file": "sources\\PAF2A-5A\\drawing_text.txt",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\PAF2A-5A\\drawing_text.txt",
+    "sha256": "8f3a0936c19f4f8a454d535e9369e021e3be57fb044e5c8eda962caf9a682147"
+  },
+  {
+    "file": "sources\\PAF2A-5A\\product.json",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\PAF2A-5A\\product.json",
+    "sha256": "80021e677e423dbed6f07e60552fba7b6a9df49897a9f274b31c6e233240c071"
+  },
+  {
+    "file": "sources\\PAF2A-5A\\TTN132194-D02.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\PAF2A-5A\\TTN132194-D02.pdf",
+    "sha256": "2f3ffa583f22e45793008a6c864ad17be068341020205f589a7958313e3320a1"
+  },
+  {
+    "file": "sources\\PAF2A-5A\\ttn210977-e0w.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\PAF2A-5A\\ttn210977-e0w.pdf",
+    "sha256": "c42836491f73a2d34c874d8a3181cc73f3a6bef358b808a20136b2737a7f6192"
+  },
+  {
+    "file": "sources\\PAF2A-5A\\ttn210977-e0w.step",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\PAF2A-5A\\ttn210977-e0w.step",
+    "sha256": "7ef63b229de9acd48837861a85103fd282227d1226c1edc23a96acfdb4cb5ec5"
+  },
+  {
+    "file": "sources\\LA4327-A\\ctn017529-e0w.pdf",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LA4327-A\\ctn017529-e0w.pdf",
+    "sha256": "c8ae3f6b1803fb702b4c067d677bfadaf90baca1421f0a28b512e6ac5ee8632d"
+  },
+  {
+    "file": "sources\\LA4327-A\\ctn017529-e0w.step",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LA4327-A\\ctn017529-e0w.step",
+    "sha256": "6d0c44fc426702be40232415bfc05d9624da06a20234ecf251dc9b4809586c82"
+  },
+  {
+    "file": "sources\\LA4327-A\\ctn017529-s02.zar",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LA4327-A\\ctn017529-s02.zar",
+    "sha256": "b664f91e3ceb36f1ec40b55587ba6e134784f2502f878ce3ebffba2e121ba44d"
+  },
+  {
+    "file": "sources\\LA4327-A\\ctn017529-s03.zmx",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LA4327-A\\ctn017529-s03.zmx",
+    "sha256": "24c8da470bec47fc3ad5663517184903b4a1b9d47369038e7604951a01d67c3c"
+  },
+  {
+    "file": "sources\\LA4327-A\\product.json",
+    "source": "D:\\vscodeWorkSet\\PythonWorkSet\\EIT Design\\outputs\\397nm_DP_3d_gaussian_2026-11-11\\sources\\LA4327-A\\product.json",
+    "sha256": "cdd1de00232ab29efedebd16dd23a4b2ab7235d805ef6de5345d9cf8503a5a8d"
+  },
+  {
+    "file": "sources/TEM85-110-200_397.pdf",
+    "source": "C:\\Users\\YIN\\Downloads\\TEM85-110-200_397.pdf",
+    "sha256": "aa043ac37d12c3a24347d58279679d5f546d707d5127ff8e5bf05f59b93b8713"
+  }
+]

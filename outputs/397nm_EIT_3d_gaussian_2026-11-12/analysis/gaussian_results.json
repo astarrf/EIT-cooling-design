@@ -1,0 +1,1768 @@
+{
+  "model": "397 nm thick-lens paraxial Gaussian and affine-ray design",
+  "design": {
+    "version": "EIT independent board v1",
+    "board_dimensions_mm": [
+      450.0,
+      450.0,
+      12.7
+    ],
+    "optical_height_mm": 12.7,
+    "whole_board_feet_height_mm": 15.0,
+    "input_from": "D/P V3 EIT PM OUT via a separate PM fiber",
+    "input_reference_mm": [
+      450.0,
+      415.0,
+      12.7
+    ],
+    "input_fiber_MFD_um": 3.3,
+    "input_collimator_EFL_mm": 4.6,
+    "input_fiber_spacing_model_mm": 4.605293052165283,
+    "input_spacing_change_um": 5.29305216528364,
+    "max_waist_diameter_relative_error": 0.04092387987457291,
+    "channels": {
+      "E1": {
+        "channel": "E1",
+        "y_mm": 335.0,
+        "output_y_mm": 275.0,
+        "RF_MHz": 180.0,
+        "focus_x_mm": 185.52086348863648,
+        "AOM_x_mm": 260.0,
+        "QWP_x_mm": 300.0,
+        "cat_x_mm": 333.64329143771477,
+        "selector_x_mm": 364.83829143771476,
+        "mirror_x_mm": 408.1939897777635,
+        "selector_radius_mm": 0.6,
+        "selector_center_offset_mm": 1.3204025701208768,
+        "source_path": {
+          "geometric_to_lens_center_mm": 585.5208634886365,
+          "equivalent_to_lens_front_mm": 574.0912732422814,
+          "PBS_count": 2,
+          "HWP_count": 2
+        }
+      },
+      "E2": {
+        "channel": "E2",
+        "y_mm": 220.0,
+        "output_y_mm": 160.0,
+        "RF_MHz": 180.0,
+        "focus_x_mm": 185.0424536906369,
+        "AOM_x_mm": 260.0,
+        "QWP_x_mm": 300.0,
+        "cat_x_mm": 333.64329143771477,
+        "selector_x_mm": 364.83829143771476,
+        "mirror_x_mm": 408.1939897777635,
+        "selector_radius_mm": 0.6,
+        "selector_center_offset_mm": 1.3204025701208768,
+        "source_path": {
+          "geometric_to_lens_center_mm": 700.0424536906369,
+          "equivalent_to_lens_front_mm": 683.4955683211043,
+          "PBS_count": 3,
+          "HWP_count": 3
+        }
+      },
+      "E3": {
+        "channel": "E3",
+        "y_mm": 105.0,
+        "output_y_mm": 45.0,
+        "RF_MHz": 180.0,
+        "focus_x_mm": 184.6803614946416,
+        "AOM_x_mm": 260.0,
+        "QWP_x_mm": 300.0,
+        "cat_x_mm": 333.64329143771477,
+        "selector_x_mm": 364.83829143771476,
+        "mirror_x_mm": 408.1939897777635,
+        "selector_radius_mm": 0.6,
+        "selector_center_offset_mm": 1.3204025701208768,
+        "source_path": {
+          "geometric_to_lens_center_mm": 814.6803614946416,
+          "equivalent_to_lens_front_mm": 793.0161810019316,
+          "PBS_count": 4,
+          "HWP_count": 4
+        }
+      }
+    },
+    "lens_prescription": {
+      "part": "LA4327-A",
+      "R_mm": 34.51,
+      "t_mm": 2.39,
+      "n": 1.4704474332726676,
+      "diameter_mm": 12.7,
+      "clear_aperture_mm": 11.43,
+      "source": "sources/LA4327-A/ctn017529-s03.zmx",
+      "CAD_source": "sources/LA4327-A/ctn017529-e0w.step",
+      "efl_397_mm": 73.3556983400487
+    },
+    "RF_status": "180 MHz geometric baseline in each arm; final transition and Zeeman calibration pending",
+    "polarization_status": "E1/E2/E3 independent PM outputs; ion-side sigma/pi preparation is downstream and not established by the cat-eye QWPs",
+    "power_split": "Three sequential adjustable HWP+PBS taps; ratios and power budget not specified",
+    "manufacturing_ready": false
+  },
+  "nominal": {
+    "E1": {
+      "channel": "E1",
+      "RF_MHz": 180.0,
+      "output_offset_MHz": 120.0,
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "forward_waist_diameter_um": 52.046135083406625,
+      "active_aperture_0p1mm_strip_transmission": 0.9998783338969859,
+      "selector_first_order_separation_mm": 1.3204025701208775,
+      "selector_beam_diameter_mm": 0.7131000086018743,
+      "selector_aperture_diameter_mm": 1.2,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "coaxial_output_overlap_nominal_fiber_spacing": 0.9984013811318957,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287,
+      "best_output_fiber_spacing_mm": 4.601277680340985,
+      "output_beam_diameter_mm": 0.6855292733319798,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "roundtrip_core_ABCD": [
+        [
+          -1.000000000000002,
+          -1.0224616618671103e-13
+        ],
+        [
+          -1.1144046266724727e-17,
+          -1.0
+        ]
+      ],
+      "ABCD_determinant": 1.000000000000002,
+      "marks": {
+        "focus_front": {
+          "s_mm": 574.0912732422814,
+          "q_mm": [
+            341.9220630099651,
+            926.2635677495019
+          ],
+          "diameter_um": 729.3860695703145,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "focus_back": {
+          "s_mm": 576.4812732422814,
+          "q_mm": [
+            -73.28413651136351,
+            5.358908524233993
+          ],
+          "diameter_um": 713.6416176416302,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_forward": {
+          "s_mm": 649.7654097536449,
+          "q_mm": [
+            1.4210854715202004e-14,
+            5.358908524233993
+          ],
+          "diameter_um": 52.046135083406625,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_after_kick": {
+          "s_mm": 649.7654097536449,
+          "q_mm": [
+            1.4210854715202004e-14,
+            5.358908524233993
+          ],
+          "diameter_um": 52.046135083406625,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "wave_forward_front": {
+          "s_mm": 688.7654097536449,
+          "q_mm": [
+            39.000000000000014,
+            5.358908524233993
+          ],
+          "diameter_um": 382.33007815064093,
+          "ray_height_mm": 0.7020000000000001,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "cat_forward_front": {
+          "s_mm": 722.2137011913596,
+          "q_mm": [
+            71.73034271976607,
+            5.358908524233993
+          ],
+          "diameter_um": 698.5921044083897,
+          "ray_height_mm": 1.2911461689557893,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "selector_forward_front": {
+          "s_mm": 754.6037011913596,
+          "q_mm": [
+            -43.35569834006091,
+            1004.1332959168951
+          ],
+          "diameter_um": 713.1000086018743,
+          "ray_height_mm": 1.3204025701208775,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_forward": {
+          "s_mm": 754.6037011913596,
+          "q_mm": [
+            -43.35569834006091,
+            1004.1332959168951
+          ],
+          "diameter_um": 713.1000086018743,
+          "ray_height_mm": 1.3204025701208775,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "mirror": {
+          "s_mm": 797.9593995314083,
+          "q_mm": [
+            -1.2192913345643319e-11,
+            1004.1332959168951
+          ],
+          "diameter_um": 712.4362298178122,
+          "ray_height_mm": 1.3204025701208768,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_return_front": {
+          "s_mm": 841.315097871457,
+          "q_mm": [
+            43.355698340036525,
+            1004.1332959168951
+          ],
+          "diameter_um": 713.1000086018735,
+          "ray_height_mm": 1.3204025701208761,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_return": {
+          "s_mm": 841.315097871457,
+          "q_mm": [
+            43.355698340036525,
+            1004.1332959168951
+          ],
+          "diameter_um": 713.1000086018735,
+          "ray_height_mm": 1.3204025701208761,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "cat_return_front": {
+          "s_mm": 871.315097871457,
+          "q_mm": [
+            73.35569834003653,
+            1004.1332959168951
+          ],
+          "diameter_um": 714.3347826713591,
+          "ray_height_mm": 1.3204025701208757,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "wave_return_front": {
+          "s_mm": 905.1533893091719,
+          "q_mm": [
+            -40.28205128205117,
+            5.3589085242339936
+          ],
+          "diameter_um": 394.6691912993066,
+          "ray_height_mm": 0.7250769230769212,
+          "ray_angle_mrad": -18.0
+        },
+        "AOM_return_before_kick": {
+          "s_mm": 946.1533893091719,
+          "q_mm": [
+            1.1368683772161603e-13,
+            5.3589085242339936
+          ],
+          "diameter_um": 52.046135083406625,
+          "ray_height_mm": -1.887379141862766e-15,
+          "ray_angle_mrad": -18.0
+        },
+        "AOM_return": {
+          "s_mm": 946.1533893091719,
+          "q_mm": [
+            1.1368683772161603e-13,
+            5.3589085242339936
+          ],
+          "diameter_um": 52.046135083406625,
+          "ray_height_mm": -1.887379141862766e-15,
+          "ray_angle_mrad": 3.469446951953614e-15
+        },
+        "focus_return": {
+          "s_mm": 1021.8275258205354,
+          "q_mm": [
+            -341.92206300998174,
+            926.2635677494901
+          ],
+          "diameter_um": 729.3860695703152,
+          "ray_height_mm": -1.627484632714233e-15,
+          "ray_angle_mrad": 2.565565292561693e-14
+        },
+        "output_collimator": {
+          "s_mm": 1420.3181454680457,
+          "q_mm": [
+            56.56855663752856,
+            926.2635677494901
+          ],
+          "diameter_um": 685.5292733319798,
+          "ray_height_mm": 8.59605239907632e-15,
+          "ray_angle_mrad": 2.565565292561693e-14
+        }
+      }
+    },
+    "E2": {
+      "channel": "E2",
+      "RF_MHz": 180.0,
+      "output_offset_MHz": 120.0,
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "forward_waist_diameter_um": 50.17324226687527,
+      "active_aperture_0p1mm_strip_transmission": 0.9999328568157405,
+      "selector_first_order_separation_mm": 1.3204025701208775,
+      "selector_beam_diameter_mm": 0.7396251245374997,
+      "selector_aperture_diameter_mm": 1.2,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "coaxial_output_overlap_nominal_fiber_spacing": 0.9982224549307454,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932,
+      "best_output_fiber_spacing_mm": 4.598577223479083,
+      "output_beam_diameter_mm": 0.6853869236409542,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "roundtrip_core_ABCD": [
+        [
+          -0.9999999999999993,
+          -8.916152876662035e-14
+        ],
+        [
+          3.782933099701106e-17,
+          -1.0
+        ]
+      ],
+      "ABCD_determinant": 0.9999999999999976,
+      "marks": {
+        "focus_front": {
+          "s_mm": 683.4955683211043,
+          "q_mm": [
+            451.32635808878797,
+            926.2635677495019
+          ],
+          "diameter_um": 761.1595191492397,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "focus_back": {
+          "s_mm": 685.8855683211043,
+          "q_mm": [
+            -73.7625463093631,
+            4.980164726396719
+          ],
+          "diameter_um": 744.8210824488729,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_forward": {
+          "s_mm": 759.6481146304674,
+          "q_mm": [
+            0.0,
+            4.980164726396719
+          ],
+          "diameter_um": 50.17324226687527,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_after_kick": {
+          "s_mm": 759.6481146304674,
+          "q_mm": [
+            0.0,
+            4.980164726396719
+          ],
+          "diameter_um": 50.17324226687527,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "wave_forward_front": {
+          "s_mm": 798.6481146304674,
+          "q_mm": [
+            39.0,
+            4.980164726396719
+          ],
+          "diameter_um": 396.1005057118472,
+          "ray_height_mm": 0.7020000000000001,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "cat_forward_front": {
+          "s_mm": 832.0964060681822,
+          "q_mm": [
+            71.73034271976606,
+            4.980164726396719
+          ],
+          "diameter_um": 724.3952315576073,
+          "ray_height_mm": 1.2911461689557893,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "selector_forward_front": {
+          "s_mm": 864.4864060681822,
+          "q_mm": [
+            -43.355698340059305,
+            1080.4980908431844
+          ],
+          "diameter_um": 739.6251245374997,
+          "ray_height_mm": 1.3204025701208775,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_forward": {
+          "s_mm": 864.4864060681822,
+          "q_mm": [
+            -43.355698340059305,
+            1080.4980908431844
+          ],
+          "diameter_um": 739.6251245374997,
+          "ray_height_mm": 1.3204025701208775,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "mirror": {
+          "s_mm": 907.8421044082309,
+          "q_mm": [
+            -1.0587086762825493e-11,
+            1080.4980908431844
+          ],
+          "diameter_um": 739.0304190066457,
+          "ray_height_mm": 1.3204025701208768,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_return_front": {
+          "s_mm": 951.1978027482796,
+          "q_mm": [
+            43.35569834003813,
+            1080.4980908431844
+          ],
+          "diameter_um": 739.6251245374992,
+          "ray_height_mm": 1.3204025701208761,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_return": {
+          "s_mm": 951.1978027482796,
+          "q_mm": [
+            43.35569834003813,
+            1080.4980908431844
+          ],
+          "diameter_um": 739.6251245374992,
+          "ray_height_mm": 1.3204025701208761,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "cat_return_front": {
+          "s_mm": 981.1978027482796,
+          "q_mm": [
+            73.35569834003812,
+            1080.4980908431844
+          ],
+          "diameter_um": 740.7316075723434,
+          "ray_height_mm": 1.3204025701208757,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "wave_return_front": {
+          "s_mm": 1015.0360941859944,
+          "q_mm": [
+            -40.28205128205117,
+            4.980164726396718
+          ],
+          "diameter_um": 408.9159142132134,
+          "ray_height_mm": 0.7250769230769212,
+          "ray_angle_mrad": -18.0
+        },
+        "AOM_return_before_kick": {
+          "s_mm": 1056.0360941859944,
+          "q_mm": [
+            1.1368683772161603e-13,
+            4.980164726396718
+          ],
+          "diameter_um": 50.17324226687527,
+          "ray_height_mm": -1.887379141862766e-15,
+          "ray_angle_mrad": -18.0
+        },
+        "AOM_return": {
+          "s_mm": 1056.0360941859944,
+          "q_mm": [
+            1.1368683772161603e-13,
+            4.980164726396718
+          ],
+          "diameter_um": 50.17324226687527,
+          "ray_height_mm": -1.887379141862766e-15,
+          "ray_angle_mrad": 3.469446951953614e-15
+        },
+        "focus_return": {
+          "s_mm": 1132.1886404953577,
+          "q_mm": [
+            -451.32635808880156,
+            926.2635677494887
+          ],
+          "diameter_um": 761.1595191492409,
+          "ray_height_mm": -1.6258248152987787e-15,
+          "ray_angle_mrad": 2.5633025952484457e-14
+        },
+        "output_collimator": {
+          "s_mm": 1530.2008503448685,
+          "q_mm": [
+            -53.31414823929083,
+            926.2635677494887
+          ],
+          "diameter_um": 685.3869236409543,
+          "ray_height_mm": 8.57643248917942e-15,
+          "ray_angle_mrad": 2.5633025952484457e-14
+        }
+      }
+    },
+    "E3": {
+      "channel": "E3",
+      "RF_MHz": 180.0,
+      "output_offset_MHz": 120.0,
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "forward_waist_diameter_um": 47.95380600627139,
+      "active_aperture_0p1mm_strip_transmission": 0.999969630850031,
+      "selector_first_order_separation_mm": 1.3204025701208775,
+      "selector_beam_diameter_mm": 0.7737540722597114,
+      "selector_aperture_diameter_mm": 1.2,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "coaxial_output_overlap_nominal_fiber_spacing": 0.9914770336262698,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362,
+      "best_output_fiber_spacing_mm": 4.595993114376556,
+      "output_beam_diameter_mm": 0.6947936700517086,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "roundtrip_core_ABCD": [
+        [
+          -0.9999999999999981,
+          -8.652565446801995e-14
+        ],
+        [
+          4.050012603996947e-17,
+          -0.9999999999999999
+        ]
+      ],
+      "ABCD_determinant": 1.0000000000000009,
+      "marks": {
+        "focus_front": {
+          "s_mm": 793.0161810019316,
+          "q_mm": [
+            560.8469707696153,
+            926.2635677495019
+          ],
+          "diameter_um": 799.9115199176518,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "focus_back": {
+          "s_mm": 795.4061810019316,
+          "q_mm": [
+            -74.12463850535839,
+            4.549310073916924
+          ],
+          "diameter_um": 782.8103026290479,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_forward": {
+          "s_mm": 869.5308195072901,
+          "q_mm": [
+            1.4210854715202004e-14,
+            4.549310073916924
+          ],
+          "diameter_um": 47.95380600627139,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_after_kick": {
+          "s_mm": 869.5308195072901,
+          "q_mm": [
+            1.4210854715202004e-14,
+            4.549310073916924
+          ],
+          "diameter_um": 47.95380600627139,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "wave_forward_front": {
+          "s_mm": 908.5308195072901,
+          "q_mm": [
+            39.000000000000014,
+            4.549310073916924
+          ],
+          "diameter_um": 413.88238920015556,
+          "ray_height_mm": 0.7020000000000001,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "cat_forward_front": {
+          "s_mm": 941.9791109450048,
+          "q_mm": [
+            71.73034271976607,
+            4.549310073916924
+          ],
+          "diameter_um": 757.6212550702852,
+          "ray_height_mm": 1.2911461689557893,
+          "ray_angle_mrad": 18.000000000000004
+        },
+        "selector_forward_front": {
+          "s_mm": 974.3691109450048,
+          "q_mm": [
+            -43.35569834006566,
+            1182.8295700941683
+          ],
+          "diameter_um": 773.7540722597114,
+          "ray_height_mm": 1.3204025701208775,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_forward": {
+          "s_mm": 974.3691109450048,
+          "q_mm": [
+            -43.35569834006566,
+            1182.8295700941683
+          ],
+          "diameter_um": 773.7540722597114,
+          "ray_height_mm": 1.3204025701208775,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "mirror": {
+          "s_mm": 1017.7248092850534,
+          "q_mm": [
+            -1.693933882052079e-11,
+            1182.8295700941683
+          ],
+          "diameter_um": 773.2348137405718,
+          "ray_height_mm": 1.3204025701208768,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_return_front": {
+          "s_mm": 1061.0805076251022,
+          "q_mm": [
+            43.35569834003178,
+            1182.8295700941683
+          ],
+          "diameter_um": 773.7540722597106,
+          "ray_height_mm": 1.3204025701208761,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "selector_return": {
+          "s_mm": 1061.0805076251022,
+          "q_mm": [
+            43.35569834003178,
+            1182.8295700941683
+          ],
+          "diameter_um": 773.7540722597106,
+          "ray_height_mm": 1.3204025701208761,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "cat_return_front": {
+          "s_mm": 1091.0805076251022,
+          "q_mm": [
+            73.35569834003178,
+            1182.8295700941683
+          ],
+          "diameter_um": 774.7203654809282,
+          "ray_height_mm": 1.3204025701208757,
+          "ray_angle_mrad": -1.4219885391451888e-14
+        },
+        "wave_return_front": {
+          "s_mm": 1124.918799062817,
+          "q_mm": [
+            -40.28205128205116,
+            4.549310073916924
+          ],
+          "diameter_um": 427.30821321112313,
+          "ray_height_mm": 0.7250769230769212,
+          "ray_angle_mrad": -18.0
+        },
+        "AOM_return_before_kick": {
+          "s_mm": 1165.918799062817,
+          "q_mm": [
+            1.2789769243681803e-13,
+            4.549310073916924
+          ],
+          "diameter_um": 47.95380600627139,
+          "ray_height_mm": -1.887379141862766e-15,
+          "ray_angle_mrad": -18.0
+        },
+        "AOM_return": {
+          "s_mm": 1165.918799062817,
+          "q_mm": [
+            1.2789769243681803e-13,
+            4.549310073916924
+          ],
+          "diameter_um": 47.95380600627139,
+          "ray_height_mm": -1.887379141862766e-15,
+          "ray_angle_mrad": 3.469446951953614e-15
+        },
+        "focus_return": {
+          "s_mm": 1242.4334375681756,
+          "q_mm": [
+            -560.8469707696313,
+            926.2635677494784
+          ],
+          "diameter_um": 799.9115199176533,
+          "ray_height_mm": -1.6245685556330565e-15,
+          "ray_angle_mrad": 2.561590036177849e-14
+        },
+        "output_collimator": {
+          "s_mm": 1640.0835552216909,
+          "q_mm": [
+            -163.1968531161159,
+            926.2635677494784
+          ],
+          "diameter_um": 694.7936700517085,
+          "ray_height_mm": 8.561597237028886e-15,
+          "ray_angle_mrad": 2.561590036177849e-14
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "M2=1 and MFD=3.3 um for the new input PM fiber and modeled output fibers; wavelength-specific actual cable MFD is not verified.",
+    "FiberPort EFL=4.6 mm black box at 397 nm. Principal planes, internal prescription and mechanical knob calibration unknown.",
+    "LA4327-A prescription is from manufacturer Zemax: silica, actual curvature and thickness. Focus convex face points upstream; cat lens plane face points to AOM.",
+    "PBS:12.7 mm,n=1.530; waveplates:2 mm,n=1.56; exact 397 nm parts not selected.",
+    "AOM model is a zero-thickness angular/frequency plane; internal crystal and true interaction datum unknown. 20 mrad separation at 200 MHz is scaled linearly for geometry only.",
+    "50 um waist target interprets the vendor beam diameter as intensity 1/e2 diameter; vendor definition is not specified.",
+    "Input axial setting and lens positions are model design choices. Exact zero waist offset and ideal retracing are imposed nominal conditions, not measured performance.",
+    "Mode overlaps are coaxial lossless ceilings. Aperture transmission excludes AOM diffraction, polarization, coating, aberration, wavefront and alignment losses.",
+    "Three labels E1/E2/E3 retain independent RF and PM outputs; ion-side polarization and final RF values are pending."
+  ],
+  "verification": {
+    "E1": {
+      "waist_at_reference_error_mm": 1.4210854715202004e-14,
+      "cat_eye_minus_identity_matrix_error": 1.0224616618671103e-13,
+      "roundtrip_diameter_error_um": 0.0
+    },
+    "E2": {
+      "waist_at_reference_error_mm": 0.0,
+      "cat_eye_minus_identity_matrix_error": 8.916152876662035e-14,
+      "roundtrip_diameter_error_um": 0.0
+    },
+    "E3": {
+      "waist_at_reference_error_mm": 1.4210854715202004e-14,
+      "cat_eye_minus_identity_matrix_error": 8.652565446801995e-14,
+      "roundtrip_diameter_error_um": 0.0
+    }
+  },
+  "sensitivities": [
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": -3,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 49.21109263711893,
+      "AOM_return_diameter_um": 49.21109263711884,
+      "forward_waist_minus_AOM_mm": 0.37205689426603783,
+      "selector_first_order_fraction": 0.9936854982517299,
+      "selector_zero_order_leakage_fraction": 4.327965146355822e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9982690246119315
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": -3,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 47.07346116339103,
+      "AOM_return_diameter_um": 47.07346116339097,
+      "forward_waist_minus_AOM_mm": 0.2284020274598504,
+      "selector_first_order_fraction": 0.990345753721836,
+      "selector_zero_order_leakage_fraction": 8.27596615529932e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9983962400198858
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": -3,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 44.79534154049205,
+      "AOM_return_diameter_um": 44.79534154049203,
+      "forward_waist_minus_AOM_mm": 0.10433628923324534,
+      "selector_first_order_fraction": 0.9850516297811707,
+      "selector_zero_order_leakage_fraction": 0.00016182077257634827,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9973954676233954
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": -1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 51.03284914898139,
+      "AOM_return_diameter_um": 51.03284914898136,
+      "forward_waist_minus_AOM_mm": 0.12450442657767269,
+      "selector_first_order_fraction": 0.995719640243091,
+      "selector_zero_order_leakage_fraction": 2.3954394370973894e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9999778102707821
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": -1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 49.089446554539236,
+      "AOM_return_diameter_um": 49.08944655453922,
+      "forward_waist_minus_AOM_mm": 0.07323474039712607,
+      "selector_first_order_fraction": 0.9935591409653352,
+      "selector_zero_order_leakage_fraction": 4.46064567747587e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9999727156730659
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": -1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 46.865461774032006,
+      "AOM_return_diameter_um": 46.86546177403199,
+      "forward_waist_minus_AOM_mm": 0.028798311640315433,
+      "selector_first_order_fraction": 0.9899185118743222,
+      "selector_zero_order_leakage_fraction": 8.843021577669213e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9999412487278853
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 0,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 0,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 0,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 53.12257179368314,
+      "AOM_return_diameter_um": 53.122571793683164,
+      "forward_waist_minus_AOM_mm": -0.12451559087129738,
+      "selector_first_order_fraction": 0.9972181313801144,
+      "selector_zero_order_leakage_fraction": 1.2461945904590852e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9974472709751074
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 51.30335299074981,
+      "AOM_return_diameter_um": 51.30335299074982,
+      "forward_waist_minus_AOM_mm": -0.06932630677607676,
+      "selector_first_order_fraction": 0.9958991150501761,
+      "selector_zero_order_leakage_fraction": 2.2445710516090658e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9976017117948884
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 49.07454759128234,
+      "AOM_return_diameter_um": 49.07454759128235,
+      "forward_waist_minus_AOM_mm": -0.021387075532146582,
+      "selector_first_order_fraction": 0.9934967420920044,
+      "selector_zero_order_leakage_fraction": 4.526682465134685e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9988960775643378
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 3,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 55.4499726210581,
+      "AOM_return_diameter_um": 55.44997262105816,
+      "forward_waist_minus_AOM_mm": -0.37176901858701683,
+      "selector_first_order_fraction": 0.9982759908120207,
+      "selector_zero_order_leakage_fraction": 6.045876204706429e-06,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9909638081692664
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 3,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 53.69070255722893,
+      "AOM_return_diameter_um": 53.69070255722897,
+      "forward_waist_minus_AOM_mm": -0.19254850482387553,
+      "selector_first_order_fraction": 0.9975218301854406,
+      "selector_zero_order_leakage_fraction": 1.0461631625906927e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9918608818256359
+    },
+    {
+      "varied": "input_fiber_spacing_change_um",
+      "value": 3,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 51.40468622330726,
+      "AOM_return_diameter_um": 51.40468622330727,
+      "forward_waist_minus_AOM_mm": -0.03685286697567847,
+      "selector_first_order_fraction": 0.9960013346377722,
+      "selector_zero_order_leakage_fraction": 2.1601754758625873e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.995028643954954
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.0,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 49.97990331885858,
+      "AOM_return_diameter_um": 49.97990331885878,
+      "forward_waist_minus_AOM_mm": -0.798312349662055,
+      "selector_first_order_fraction": 0.9933950158036478,
+      "selector_zero_order_leakage_fraction": 4.635065211510178e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.983673854187938
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.0,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 49.133202017409076,
+      "AOM_return_diameter_um": 49.13320201740929,
+      "forward_waist_minus_AOM_mm": -0.8430389510020149,
+      "selector_first_order_fraction": 0.991945748586756,
+      "selector_zero_order_leakage_fraction": 6.27363633988422e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9790741987823248
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.0,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.83995914793462,
+      "AOM_return_diameter_um": 47.839959147934856,
+      "forward_waist_minus_AOM_mm": -0.8319087227510522,
+      "selector_first_order_fraction": 0.9895315738918615,
+      "selector_zero_order_leakage_fraction": 9.36794516931858e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9790140660081985
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.3,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.3,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.3,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.6,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 54.65528419777837,
+      "AOM_return_diameter_um": 54.65528419777823,
+      "forward_waist_minus_AOM_mm": 0.8746002798235111,
+      "selector_first_order_fraction": 0.9979515016269115,
+      "selector_zero_order_leakage_fraction": 7.84453855080283e-06,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9936773118547524
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.6,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 51.88063912783866,
+      "AOM_return_diameter_um": 51.880639127838485,
+      "forward_waist_minus_AOM_mm": 0.8619193125766884,
+      "selector_first_order_fraction": 0.9961261015149071,
+      "selector_zero_order_leakage_fraction": 2.058692839915684e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9910652529782633
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.6,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 48.81229090501804,
+      "AOM_return_diameter_um": 48.81229090501786,
+      "forward_waist_minus_AOM_mm": 0.7945398148206522,
+      "selector_first_order_fraction": 0.9925588979738242,
+      "selector_zero_order_leakage_fraction": 5.559257059626461e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.985643026352765
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.508,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 227.09092001574763,
+      "AOM_return_diameter_um": 227.090920015746,
+      "forward_waist_minus_AOM_mm": 16.166956091927375,
+      "selector_first_order_fraction": 0.9747421375759704,
+      "selector_zero_order_leakage_fraction": 0.0003634677510475944,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.4091712769207817
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.508,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 210.28620358812634,
+      "AOM_return_diameter_um": 210.28620358812438,
+      "forward_waist_minus_AOM_mm": 11.050779203906984,
+      "selector_first_order_fraction": 0.8363749630861412,
+      "selector_zero_order_leakage_fraction": 0.006920425740544913,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.3440630775540246
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.508,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 191.40950547911794,
+      "AOM_return_diameter_um": 191.40950547911558,
+      "forward_waist_minus_AOM_mm": 7.95771890130662,
+      "selector_first_order_fraction": 0.6566992594859858,
+      "selector_zero_order_leakage_fraction": 0.023282274412934175,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.29574957863100626
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.6,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.6,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.6,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.692,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 168.57652566105156,
+      "AOM_return_diameter_um": 168.5765256610485,
+      "forward_waist_minus_AOM_mm": 5.71808492474706,
+      "selector_first_order_fraction": 0.49532355718673854,
+      "selector_zero_order_leakage_fraction": 0.04393561898388064,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.24941635175036597
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.692,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 145.7908719301379,
+      "AOM_return_diameter_um": 145.79087193013453,
+      "forward_waist_minus_AOM_mm": 4.307671543978984,
+      "selector_first_order_fraction": 0.3975936949444385,
+      "selector_zero_order_leakage_fraction": 0.05788530085318491,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.23132670761360702
+    },
+    {
+      "varied": "collimator_focal_length_mm",
+      "value": 4.692,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 123.25574865200934,
+      "AOM_return_diameter_um": 123.25574865200552,
+      "forward_waist_minus_AOM_mm": 3.2238197174196443,
+      "selector_first_order_fraction": 0.3232645729146043,
+      "selector_zero_order_leakage_fraction": 0.0677561278255754,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.2146214843579007
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": -1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.96751185730173,
+      "AOM_return_diameter_um": 52.96751185730191,
+      "forward_waist_minus_AOM_mm": -1.0048926788550148,
+      "selector_first_order_fraction": 0.9962136285973741,
+      "selector_zero_order_leakage_fraction": 1.9885152369172797e-05,
+      "output_chief_offset_mm": 8.555066390906329e-15,
+      "output_chief_angle_mrad": 2.560835670963831e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9775027391089747
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": -1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 51.20017205178783,
+      "AOM_return_diameter_um": 51.20017205178806,
+      "forward_waist_minus_AOM_mm": -1.0038465906221319,
+      "selector_first_order_fraction": 0.9943974749177594,
+      "selector_zero_order_leakage_fraction": 3.607033076181367e-05,
+      "output_chief_offset_mm": 8.535491734955697e-15,
+      "output_chief_angle_mrad": 2.5585729736505835e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9760771430972077
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": -1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 49.12478627749089,
+      "AOM_return_diameter_um": 49.12478627749117,
+      "forward_waist_minus_AOM_mm": -1.0027854471539115,
+      "selector_first_order_fraction": 0.9912435220753187,
+      "selector_zero_order_leakage_fraction": 7.128387366784194e-05,
+      "output_chief_offset_mm": 8.520690733986575e-15,
+      "output_chief_angle_mrad": 2.5568604145799867e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9787692658458613
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": 0,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": 0,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": 0,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": 1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.93899259538637,
+      "AOM_return_diameter_um": 52.93899259538617,
+      "forward_waist_minus_AOM_mm": 1.0048836918016235,
+      "selector_first_order_fraction": 0.9968265361961419,
+      "selector_zero_order_leakage_fraction": 1.5213475900789796e-05,
+      "output_chief_offset_mm": 8.637132999678265e-15,
+      "output_chief_angle_mrad": 2.5702949141595556e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9929299763064329
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": 1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 51.164512281241215,
+      "AOM_return_diameter_um": 51.164512281241,
+      "forward_waist_minus_AOM_mm": 1.003836726236301,
+      "selector_first_order_fraction": 0.9952360591586997,
+      "selector_zero_order_leakage_fraction": 2.8185484421754363e-05,
+      "output_chief_offset_mm": 8.617467835835099e-15,
+      "output_chief_angle_mrad": 2.568032216846308e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9921612952175606
+    },
+    {
+      "varied": "focus_lens_shift_mm",
+      "value": 1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 49.08511637772314,
+      "AOM_return_diameter_um": 49.08511637772288,
+      "forward_waist_minus_AOM_mm": 1.0027761272297084,
+      "selector_first_order_fraction": 0.9924385870777761,
+      "selector_zero_order_leakage_fraction": 5.697031399593594e-05,
+      "output_chief_offset_mm": 8.602598332503155e-15,
+      "output_chief_angle_mrad": 2.566319657775711e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.988671778974538
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": -1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 55.572044931917496,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.996798814469264,
+      "selector_zero_order_leakage_fraction": 1.5185737699509356e-05,
+      "output_chief_offset_mm": -0.16003736345849548,
+      "output_chief_angle_mrad": -0.49070891369194675,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.992928952288052
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": -1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 54.086673389260824,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.995205164614773,
+      "selector_zero_order_leakage_fraction": 2.8095858834632478e-05,
+      "output_chief_offset_mm": -0.15978843822775446,
+      "output_chief_angle_mrad": -0.49066528210606164,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9921574486266759
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": -1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 52.401186959966765,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9924040687758263,
+      "selector_zero_order_leakage_fraction": 5.674516257889762e-05,
+      "output_chief_offset_mm": -0.15960006289553513,
+      "output_chief_angle_mrad": -0.490632258834352,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9886631233318821
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": 0,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": 0,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": 0,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": 1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 55.57204493191836,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9961545915925902,
+      "selector_zero_order_leakage_fraction": 2.0045551444854212e-05,
+      "output_chief_offset_mm": 0.15914799304517596,
+      "output_chief_angle_mrad": 0.4909923296569214,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9774567298913005
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": 1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 54.08667338926169,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9943146959017707,
+      "selector_zero_order_leakage_fraction": 3.6394062798702345e-05,
+      "output_chief_offset_mm": 0.15892726278239047,
+      "output_chief_angle_mrad": 0.4910359612428064,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9760072241935961
+    },
+    {
+      "varied": "cat_lens_shift_mm",
+      "value": 1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 52.40118695996785,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9911256331489497,
+      "selector_zero_order_leakage_fraction": 7.194337482186888e-05,
+      "output_chief_offset_mm": 0.15876017175559431,
+      "output_chief_angle_mrad": 0.491068984514516,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9786828277080365
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": -2,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.04613508340663,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9991609289569826
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": -2,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9991899412668152
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": -2,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.999800514396304
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": 0,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": 0,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": 0,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": 2,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.04613508340663,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992990912557854
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": 2,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9993123604804682
+    },
+    {
+      "varied": "mirror_shift_mm",
+      "value": 2,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.953806006271385,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998515109587123
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 0,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 0,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 0,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 1,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.27218466474683,
+      "AOM_return_diameter_um": 54.046555761369774,
+      "forward_waist_minus_AOM_mm": 0.4999999999999858,
+      "selector_first_order_fraction": 0.9968273566303946,
+      "selector_zero_order_leakage_fraction": 1.5147674804855268e-05,
+      "output_chief_offset_mm": -0.07978151276543125,
+      "output_chief_angle_mrad": -0.24537971019725272,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9930705455647996
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 1,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.42547675959147,
+      "AOM_return_diameter_um": 52.3996606985617,
+      "forward_waist_minus_AOM_mm": 0.5,
+      "selector_first_order_fraction": 0.9952429589947364,
+      "selector_zero_order_leakage_fraction": 2.8027491028506827e-05,
+      "output_chief_offset_mm": -0.07966412070784258,
+      "output_chief_angle_mrad": -0.24537971019725272,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9922968581401715
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 1,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 48.24256558801563,
+      "AOM_return_diameter_um": 50.49322852352576,
+      "forward_waist_minus_AOM_mm": 0.4999999999999858,
+      "selector_first_order_fraction": 0.9924555209227781,
+      "selector_zero_order_leakage_fraction": 5.66132257126339e-05,
+      "output_chief_offset_mm": -0.07957527062972458,
+      "output_chief_angle_mrad": -0.24537971019725277,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9888169630931195
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 2,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.944542940145894,
+      "AOM_return_diameter_um": 59.64662796258354,
+      "forward_waist_minus_AOM_mm": 0.9999999999999858,
+      "selector_first_order_fraction": 0.9970898284841246,
+      "selector_zero_order_leakage_fraction": 1.3127670514838966e-05,
+      "output_chief_offset_mm": -0.15956302553087157,
+      "output_chief_angle_mrad": -0.490759420394531,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.966730083676667
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 2,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 51.17472136726022,
+      "AOM_return_diameter_um": 58.57333050617785,
+      "forward_waist_minus_AOM_mm": 1.0,
+      "selector_first_order_fraction": 0.9956123041374864,
+      "selector_zero_order_leakage_fraction": 2.4525052155855775e-05,
+      "output_chief_offset_mm": -0.15932824141569424,
+      "output_chief_angle_mrad": -0.490759420394531,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9638894727025658
+    },
+    {
+      "varied": "crystal_equivalent_air_reduction_mm",
+      "value": 2,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 49.09865585323726,
+      "AOM_return_diameter_um": 57.441813824554046,
+      "forward_waist_minus_AOM_mm": 0.9999999999999858,
+      "selector_first_order_fraction": 0.992996607848773,
+      "selector_zero_order_leakage_fraction": 5.008603659009867e-05,
+      "output_chief_offset_mm": -0.15915054125945816,
+      "output_chief_angle_mrad": -0.4907594203945309,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9557218819215849
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 178,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9964631979744675,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.103967552345115e-15,
+      "output_chief_angle_mrad": 2.4142174014301018e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 178,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9947428613884972,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.085071705588455e-15,
+      "output_chief_angle_mrad": 2.411954704116854e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 178,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9917429795484946,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.070784472340514e-15,
+      "output_chief_angle_mrad": 2.410242145046257e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 180,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9965299537871769,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 8.59605239907632e-15,
+      "output_chief_angle_mrad": 2.565565292561693e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 180,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9948287768596127,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 8.57643248917942e-15,
+      "output_chief_angle_mrad": 2.5633025952484457e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 180,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9918558860637865,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 8.561597237028886e-15,
+      "output_chief_angle_mrad": 2.561590036177849e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 184,
+      "channel": "E1",
+      "AOM_forward_diameter_um": 52.046135083406625,
+      "AOM_return_diameter_um": 52.046135083406625,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9962604485701618,
+      "selector_zero_order_leakage_fraction": 1.74201749919175e-05,
+      "output_chief_offset_mm": 9.349612087892854e-15,
+      "output_chief_angle_mrad": 2.87560993150024e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992312552545287
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 184,
+      "channel": "E2",
+      "AOM_forward_diameter_um": 50.17324226687527,
+      "AOM_return_diameter_um": 50.17324226687527,
+      "forward_waist_minus_AOM_mm": -0.0,
+      "selector_first_order_fraction": 0.9944824701350893,
+      "selector_zero_order_leakage_fraction": 3.193050972736508e-05,
+      "output_chief_offset_mm": 9.33585488822831e-15,
+      "output_chief_angle_mrad": 2.87560993150024e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9992521341653932
+    },
+    {
+      "varied": "RF_MHz",
+      "value": 184,
+      "channel": "E3",
+      "AOM_forward_diameter_um": 47.95380600627139,
+      "AOM_return_diameter_um": 47.95380600627139,
+      "forward_waist_minus_AOM_mm": -1.4210854715202004e-14,
+      "selector_first_order_fraction": 0.9914015271385048,
+      "selector_zero_order_leakage_fraction": 6.380864484204644e-05,
+      "output_chief_offset_mm": 9.32544252907908e-15,
+      "output_chief_angle_mrad": 2.87560993150024e-14,
+      "coaxial_output_overlap_after_independent_axial_refocus": 0.9998268395042362
+    }
+  ],
+  "independent_checks": {
+    "small_ray_Snell_vs_ABCD_max_error": 1.2705494208814505e-16,
+    "circular_aperture_quadrature_vs_ncx2_errors": {
+      "E1": 1.787459069646502e-14,
+      "E2": 2.1316282072803006e-14,
+      "E3": 2.5646151868841116e-14
+    },
+    "scope": "Nominal geometric optics, not diffraction efficiency or real optomechanical calibration"
+  }
+}

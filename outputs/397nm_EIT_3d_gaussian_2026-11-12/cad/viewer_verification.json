@@ -1,0 +1,11 @@
+{
+  "status": "blocked_local_file_protocol",
+  "rotation_verified": false,
+  "page_loaded_in_browser": false,
+  "attempted_page": "index.html",
+  "reason": "The browser URL policy allows only http and https and rejected file://. No alternate browser surface or indirect workaround was attempted.",
+  "static_isometric_reviewed": true,
+  "static_plan_reviewed": true,
+  "static_gaussian_plot_reviewed": true,
+  "scope": "This browser restriction does not change the independent STEP reimport, nominal CAD checks, local link checks or Gaussian recalculation results."
+}

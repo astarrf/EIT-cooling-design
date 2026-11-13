@@ -1,0 +1,65 @@
+{
+  "scope": "design delta; not a released purchase order",
+  "items": [
+    {
+      "part": "PAF2A-5A + CP08FP",
+      "v5": 6,
+      "v6": 7,
+      "note": "新增1只公共入射端；其余6只仍为输出。"
+    },
+    {
+      "part": "LA4102-A (200 mm class)",
+      "v5": 2,
+      "v6": 0,
+      "note": "D/P聚焦镜换成150 mm级。"
+    },
+    {
+      "part": "LA4874-A (150 mm class)",
+      "v5": 0,
+      "v6": 2,
+      "note": "D/P各1只聚焦镜。"
+    },
+    {
+      "part": "LA4380-A (100 mm class)",
+      "v5": 8,
+      "v6": 1,
+      "note": "只保留Doppler猫眼。"
+    },
+    {
+      "part": "LA4725-A (75 mm class)",
+      "v5": 0,
+      "v6": 7,
+      "note": "3只EIT聚焦镜 + 4只P/EIT猫眼。"
+    },
+    {
+      "part": "LMR1",
+      "v5": 10,
+      "v6": 10,
+      "note": "透镜总数仍为10。"
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "v5": 24,
+      "v6": 25,
+      "note": "波长计额外增加1面预折镜。"
+    },
+    {
+      "part": "PH082E + CF125C",
+      "v5": 35,
+      "v6": 36,
+      "note": "主要镜架/镜座/FiberPort支承；MA-E3改窄底座。"
+    },
+    {
+      "part": "PH1 + BA1S (major mirror supports)",
+      "v5": 5,
+      "v6": 6,
+      "note": "5个retro + MA-E3；波片的8个候选窄底座另计。"
+    },
+    {
+      "part": "TR1 (major supports)",
+      "v5": 40,
+      "v6": 42,
+      "note": "主要支承点；未含PBS、AOM、波片等未定安装组合。"
+    }
+  ]
+}

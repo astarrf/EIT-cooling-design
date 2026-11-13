@@ -1,0 +1,978 @@
+{
+  "passed": true,
+  "exported_STEP_components": 89,
+  "STEP_reimport_max_bbox_difference_mm": 0.0020775841897489045,
+  "STEP_board_valid": true,
+  "same_group_connection_checks": [
+    {
+      "a": "ELL15 / factory motorized iris",
+      "b": "ELL15 / transverse-slotted bridge",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "ELL15 / factory motorized iris",
+      "b": "ELL15 / insulating spacer 1",
+      "intersection_mm3": 4.667006414779632e-13,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "ELL15 / transverse-slotted bridge",
+      "b": "ELL15 / insulating spacer 1",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "ELL15 / factory motorized iris",
+      "b": "ELL15 / insulating spacer 2",
+      "intersection_mm3": 4.667006414779632e-13,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "ELL15 / transverse-slotted bridge",
+      "b": "ELL15 / insulating spacer 2",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "AOM-D / Brimrose envelope",
+      "b": "AOM-D / 3 mm thin carrier",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "AOM-D / 3 mm thin carrier",
+      "b": "AOM-D / oversized clamp washer 1",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "AOM-D / 3 mm thin carrier",
+      "b": "AOM-D / oversized clamp washer 2",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "AOM-P / Brimrose envelope",
+      "b": "AOM-P / 3 mm thin carrier",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "AOM-P / 3 mm thin carrier",
+      "b": "AOM-P / oversized clamp washer 1",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "AOM-P / 3 mm thin carrier",
+      "b": "AOM-P / oversized clamp washer 2",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "P FIBER / PAF2A-5A",
+      "b": "P FIBER / edge L bracket",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "D FIBER / PAF2A-5A",
+      "b": "D FIBER / edge L bracket",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "FIBER INPUT / PAF2A-5A",
+      "b": "FIBER INPUT / edge L bracket",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "WM OUT / PAF2A-5A",
+      "b": "WM OUT / edge L bracket",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    },
+    {
+      "a": "EIT PM OUT / PAF2A-5A",
+      "b": "EIT PM OUT / edge L bracket",
+      "intersection_mm3": 0.0,
+      "purpose": "non-penetration"
+    }
+  ],
+  "ELL15_fastener_route_checks": [
+    {
+      "target": "ELL15 / transverse-slotted bridge",
+      "yz_mm": [
+        221.2378801479496,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / factory motorized iris",
+      "yz_mm": [
+        221.2378801479496,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / insulating spacer 1",
+      "yz_mm": [
+        221.2378801479496,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / insulating spacer 2",
+      "yz_mm": [
+        221.2378801479496,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / transverse-slotted bridge",
+      "yz_mm": [
+        271.23788014794957,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / factory motorized iris",
+      "yz_mm": [
+        271.23788014794957,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / insulating spacer 1",
+      "yz_mm": [
+        271.23788014794957,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "target": "ELL15 / insulating spacer 2",
+      "yz_mm": [
+        271.23788014794957,
+        37.6999
+      ],
+      "intersection_mm3": 0.0
+    }
+  ],
+  "proposed_setup_space_checks": [
+    {
+      "reference": "L-D",
+      "name": "L-D / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-D",
+      "name": "L-D / EO 11-675",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-D",
+      "name": "L-D / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-D",
+      "name": "L-D / EO 11-675",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-P",
+      "name": "L-P / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-P",
+      "name": "L-P / EO 11-675",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-P",
+      "name": "L-P / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "L-P",
+      "name": "L-P / EO 11-675",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-D",
+      "name": "CAT-D / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-D",
+      "name": "CAT-D / LA4600-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-D",
+      "name": "CAT-D / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-D",
+      "name": "CAT-D / LA4600-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-P",
+      "name": "CAT-P / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-P",
+      "name": "CAT-P / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-P",
+      "name": "CAT-P / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "CAT-P",
+      "name": "CAT-P / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / factory motorized iris",
+      "dx_mm": 0,
+      "dy_mm": -3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / transverse-slotted bridge",
+      "dx_mm": 0,
+      "dy_mm": -3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / insulating spacer 1",
+      "dx_mm": 0,
+      "dy_mm": -3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / insulating spacer 2",
+      "dx_mm": 0,
+      "dy_mm": -3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / factory motorized iris",
+      "dx_mm": 0,
+      "dy_mm": 3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / transverse-slotted bridge",
+      "dx_mm": 0,
+      "dy_mm": 3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / insulating spacer 1",
+      "dx_mm": 0,
+      "dy_mm": 3,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "reference": "ELL15",
+      "name": "ELL15 / insulating spacer 2",
+      "dx_mm": 0,
+      "dy_mm": 3,
+      "plate_intersection_mm3": 0.0
+    }
+  ],
+  "optical_placement_invariants": [
+    {
+      "name": "WM-PICK / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "WM-PICK / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-EIT / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-EIT / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-EIT / BSH05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-EIT / 397 nm cube pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-IN / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-IN / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-DP / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-DP / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-DP / BSH05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-DP / 397 nm cube pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-P-IN / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-P-IN / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-D / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-D / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-D / BSH05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-D / 397 nm cube pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "L-D / LMR05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "L-D / EO 11-675",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "AOM-D / Brimrose envelope",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "AOM-D / SMA reserve",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "CAT-D / LMR05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "CAT-D / LA4600-A",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-D / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-D / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "RET-D / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "RET-D / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-D-OUT / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-D-OUT / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-D-OUT / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-D-OUT / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-D-OUT / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-D-OUT / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-P / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-P / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-P / BSH05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "PBS-P / 397 nm cube pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "L-P / LMR05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "L-P / EO 11-675",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "AOM-P / Brimrose envelope",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "AOM-P / SMA reserve",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "CAT-P / LMR05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "CAT-P / LA4327-A",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-P / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-P / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "RET-P / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "RET-P / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-P-OUT / POLARIS-K05S1",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "M-P-OUT / optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-P-OUT / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "H-P-OUT / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-P-OUT / RSP05",
+      "max_transform_error": 7.105427357601002e-15
+    },
+    {
+      "name": "Q-P-OUT / 397 nm optic pending",
+      "max_transform_error": 7.105427357601002e-15
+    }
+  ],
+  "original_optiverse_unchanged": true,
+  "gaussian_numerical_differences": {
+    "D": {
+      "AOM_forward_diameter_um": 0.0,
+      "AOM_return_diameter_um": 0.0,
+      "waist_minus_AOM_mm": 0.0,
+      "output_chief_angle_mrad": 0.0
+    },
+    "P": {
+      "AOM_forward_diameter_um": 0.0,
+      "AOM_return_diameter_um": 0.0,
+      "waist_minus_AOM_mm": 0.0,
+      "output_chief_angle_mrad": 0.0
+    }
+  },
+  "new_port_interface_checks": [
+    {
+      "reference": "P FIBER",
+      "aperture_xyz_mm": [
+        600.0,
+        40.0,
+        12.700000000000003
+      ],
+      "connector_points_outside_board": true,
+      "factory_flange_and_bracket_no_intersection": true,
+      "four_hole_pilot_routes": [
+        {
+          "part": "P FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "D FIBER",
+      "aperture_xyz_mm": [
+        600.0,
+        185.0,
+        12.700000000000003
+      ],
+      "connector_points_outside_board": true,
+      "factory_flange_and_bracket_no_intersection": true,
+      "four_hole_pilot_routes": [
+        {
+          "part": "D FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "FIBER INPUT",
+      "aperture_xyz_mm": [
+        600.0,
+        345.0,
+        12.700000000000003
+      ],
+      "connector_points_outside_board": true,
+      "factory_flange_and_bracket_no_intersection": true,
+      "four_hole_pilot_routes": [
+        {
+          "part": "FIBER INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "WM OUT",
+      "aperture_xyz_mm": [
+        600.0,
+        385.0,
+        12.700000000000003
+      ],
+      "connector_points_outside_board": true,
+      "factory_flange_and_bracket_no_intersection": true,
+      "four_hole_pilot_routes": [
+        {
+          "part": "WM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "EIT PM OUT",
+      "aperture_xyz_mm": [
+        600.0,
+        425.0,
+        12.700000000000003
+      ],
+      "connector_points_outside_board": true,
+      "factory_flange_and_bracket_no_intersection": true,
+      "four_hole_pilot_routes": [
+        {
+          "part": "EIT PM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "resolved_cross_group_candidates": [],
+  "new_beam_passage_checks": [
+    {
+      "segment": "Input extension",
+      "start_mm": [
+        600.0,
+        345.0,
+        12.7
+      ],
+      "end_mm": [
+        265.0,
+        345.0,
+        12.7
+      ],
+      "reference_length_mm": 335.0,
+      "test_radius_mm": 1.0,
+      "checked_intersections": [
+        {
+          "part": "WM-PICK / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "FIBER INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "EIT output",
+      "start_mm": [
+        190.0,
+        425.0,
+        12.7
+      ],
+      "end_mm": [
+        600.0,
+        425.0,
+        12.7
+      ],
+      "reference_length_mm": 410.0,
+      "test_radius_mm": 1.0,
+      "checked_intersections": [
+        {
+          "part": "M-EIT / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-EIT-OUT / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-EIT-OUT / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "EIT PM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "WM pickoff leg",
+      "start_mm": [
+        265.0,
+        345.0,
+        12.7
+      ],
+      "end_mm": [
+        265.0,
+        385.0,
+        12.7
+      ],
+      "reference_length_mm": 40.0,
+      "test_radius_mm": 1.0,
+      "checked_intersections": [
+        {
+          "part": "WM-PICK / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "M-WM / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "WM output",
+      "start_mm": [
+        265.0,
+        385.0,
+        12.7
+      ],
+      "end_mm": [
+        600.0,
+        385.0,
+        12.7
+      ],
+      "reference_length_mm": 335.0,
+      "test_radius_mm": 1.0,
+      "checked_intersections": [
+        {
+          "part": "M-WM / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "WM OUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "D output",
+      "start_mm": [
+        155.0,
+        185.0,
+        12.7
+      ],
+      "end_mm": [
+        600.0,
+        185.0,
+        12.7
+      ],
+      "reference_length_mm": 445.0,
+      "test_radius_mm": 1.0,
+      "checked_intersections": [
+        {
+          "part": "M-D-OUT / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-D-OUT / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-D-OUT / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "D FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "segment": "P output",
+      "start_mm": [
+        155.0,
+        40.0,
+        12.7
+      ],
+      "end_mm": [
+        600.0,
+        40.0,
+        12.7
+      ],
+      "reference_length_mm": 445.0,
+      "test_radius_mm": 1.0,
+      "checked_intersections": [
+        {
+          "part": "M-P-OUT / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-P-OUT / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-P-OUT / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "P FIBER / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "source_gaussian_json_sha256": "693e2d3cf293b767084fd10f9dd27aed2ac7436b5d8cbf08e674fdb7b9d8b994",
+  "plate_instance_collision_check_count": 44,
+  "plate_instance_collisions": [],
+  "cross_group_AABB_candidates": [],
+  "elapsed_seconds": 210.24193787574768,
+  "scope": "Nominal solid geometry, new optical interfaces and conservative beam passage. Geometric interfaces do not certify threads or full optical adjustment. Limited setup endpoints. Final fasteners, thread fits, cable bend, moving optic ranges, stiffness and thermal effects are not certified."
+}

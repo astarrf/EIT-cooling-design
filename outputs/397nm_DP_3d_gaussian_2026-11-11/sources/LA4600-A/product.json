@@ -1,0 +1,129 @@
+{
+  "id": "a6a5b7e4-d856-48fc-90d1-886a1c582bba",
+  "code": "LA4600-A",
+  "name": "LA4600-A",
+  "assets": [
+    {
+      "id": "2a530e99-3526-4558-953b-ac311a1635f9",
+      "name": "CTN017531-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.pdf?v=0116121710",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.pdf?v=0116121710"
+    },
+    {
+      "id": "abce5ab6-e1e3-4539-8ec7-56a2832d7a12",
+      "name": "CTN017531-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.dxf?v=0116121710",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.dxf?v=0116121710"
+    },
+    {
+      "id": "441b832a-6760-438a-9285-0af02527f26c",
+      "name": "CTN017531-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.sldprt?v=0116121711",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.sldprt?v=0116121711"
+    },
+    {
+      "id": "2e91f329-4736-4775-96dc-fff8671745c5",
+      "name": "CTN017531-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.html?v=0116121711",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.html?v=0116121711"
+    },
+    {
+      "id": "dc5dc2f7-6eff-46f6-bf8a-b883a12f711a",
+      "name": "CTN017531-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.step?v=0116121712",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-e0w.step?v=0116121712"
+    },
+    {
+      "id": "34e400fc-039a-403b-8b86-f259948ec608",
+      "name": "CTN017531-S02.zar",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-s02.zar?v=0116121712",
+      "mimeType": null,
+      "group": "Zemax (ZAR)",
+      "description": "Zemax (ZAR)",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-s02.zar?v=0116121712"
+    },
+    {
+      "id": "291c1ad6-720a-4b1a-b97c-575ccc5d4063",
+      "name": "CTN017531-S03.zmx",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/l/la/la4/la4600-a/ctn017531-s03.zmx?v=0116121713",
+      "mimeType": null,
+      "group": "Zemax (ZMX)",
+      "description": "Zemax (ZMX)",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/l/la/la4/la4600-a/ctn017531-s03.zmx?v=0116121713"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/la4600-a"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"UV Fused Silica Plano-Convex Lenses, AR Coated: 350 - 700\\u0026nbsp;nm\",\"/uv-fused-silica-plano-convex-lenses-ar-coated-350---700-nm\"],[\"UV Fused Silica Plano-Convex Spherical Lenses\",\"/uv-fused-silica-plano-convex-spherical-lenses\"],[\"Plano-Convex Spherical Lenses\",\"/plano-convex-spherical-lenses\"],[\"Spherical Singlet Lenses\",\"/spherical-singlet-lenses\"],[\"Optical Lenses\",\"/optical-lenses\"],[\"Optical Elements\",\"/optical-elements\"],[\"Optics\",\"/optics\"],[\"All Products\",\"/main-visual-navigation\"],[\"LA4600-A\",\"/item/la4600-a\"]]"
+    },
+    {
+      "reviewType": "Title",
+      "content": "f = 100 mm, &#216;1/2\" UVFS Plano-Convex Lens, ARC: 350 - 700 nm"
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/uv-fused-silica-plano-convex-lenses-ar-coated-350---700-nm"
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "UV Fused Silica Plano-Convex Lenses, AR Coated: 350 - 700&nbsp;nm"
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    }
+  ]
+}

@@ -1,0 +1,4342 @@
+{
+  "assembly": "397 nm Doppler + Pumping; optical input from external laser via fiber",
+  "units": "mm; GLB uses meters",
+  "coordinate_convention": "Baseline layout x/y unless recorded otherwise; board top z=0, optics z=12.7 mm",
+  "source_layout_sha256": "c37de5da2c733e134ae3c55230d8e04c8d9e6496cf3784e1913d85a344fc783d",
+  "baseline_optical_positions_preserved": false,
+  "part_definitions": {
+    "MIRROR_DISC_12p7": {
+      "source": "Provisional 12.7 x 3 mm mirror substrate; 397 nm coating and actual thickness TBD",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -1.5000001,
+        6.3500001,
+        6.3500001,
+        1.5000001
+      ]
+    },
+    "WAVEPLATE_DISC_12p7": {
+      "source": "Unselected 397 nm waveplate; 2 mm substrate is a simulation assumption, not vendor CAD",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -1.0000001,
+        6.3500001,
+        6.3500001,
+        1.0000001
+      ]
+    },
+    "PBS_397_PENDING": {
+      "source": "Generic 12.7 mm cube. PBS101 is excluded because its 420-680 nm band does not include 397 nm; exact 397 nm PBS TBD.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -6.3500001,
+        6.3500001,
+        6.3500001,
+        6.3500001
+      ]
+    },
+    "EO_11_675_reconstructed": {
+      "source": "Edmund 11-675 official R=68.85 mm, CT=1.50 mm, diameter 12.7 mm. Analytic reconstruction; no manufacturer STEP.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.35000010000176,
+        -6.35000010000176,
+        -0.7500001,
+        6.35000010000176,
+        6.35000010000176,
+        0.7500001
+      ]
+    },
+    "POLARIS-K05S1": {
+      "source": "sources\\POLARIS-K05S1\\ttn023689-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -15.075977006551044,
+        -15.104674337550708,
+        -9.817764452408374,
+        13.628871779096743,
+        13.557621687520095,
+        9.752439530987036
+      ]
+    },
+    "RSP05": {
+      "source": "sources\\RSP05\\6576-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -11.970980499850896,
+        -13.97584790505336,
+        -5.715562355920419,
+        11.97098049985089,
+        11.80627680678746,
+        5.71556235592098
+      ]
+    },
+    "BSH05": {
+      "source": "sources\\BSH05\\ttn157497-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -12.55518966178089,
+        14.704269891252508,
+        -19.69798127645637,
+        5.225542432354916,
+        22.960001985388395,
+        -0.9012491823205573
+      ]
+    },
+    "PAF2A-5A": {
+      "source": "sources\\PAF2A-5A\\ttn210977-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -14.288268813542112,
+        -19.050768813542106,
+        -12.176768813542157,
+        14.288268813542105,
+        19.050768813542106,
+        6.934682115654085
+      ]
+    },
+    "LMR05": {
+      "source": "sources\\LMR05\\2606-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -8.890000099999995,
+        -16.0020001,
+        -7.6200000999999995,
+        8.890000099999995,
+        8.890000099999995,
+        1.0000000049301276e-07
+      ]
+    },
+    "TEM110_housing_reconstructed": {
+      "source": "Envelope from user supplied Brimrose drawing. Window height 15.6 and transverse datum 28.4 are inferred. Crystal and true internal cavity unknown.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -12.25500015,
+        -28.40000015,
+        -15.60000015,
+        12.255000150000003,
+        16.800000150000006,
+        6.800000149999999
+      ]
+    },
+    "AOM-D_SMA_envelope": {
+      "source": "Approximate connector clearance only; not manufacturer geometry",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -3.2000001,
+        -3.2000001,
+        -4.0000001,
+        3.2000001,
+        3.2000001,
+        4.0000001
+      ]
+    },
+    "LA4600-A": {
+      "source": "sources\\LA4600-A\\ctn017531-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -5.32873693770031,
+        1.2789192182495681,
+        10.697773854862257,
+        7.371263262299689,
+        13.978919418249566,
+        12.937774105077677
+      ]
+    },
+    "ELL15": {
+      "source": "sources\\ELL15\\dtn000949-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -33.99675008511825,
+        -8.394191083917278,
+        -33.00275085627125,
+        48.509864093848314,
+        10.702750603917233,
+        33.00275060391724
+      ]
+    },
+    "AOM-P_SMA_envelope": {
+      "source": "Approximate connector clearance only; not manufacturer geometry",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -3.2000001,
+        -3.2000001,
+        -4.0000001,
+        3.2000001,
+        3.2000001,
+        4.0000001
+      ]
+    },
+    "LA4327-A": {
+      "source": "sources\\LA4327-A\\ctn017529-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -5.584903803240619,
+        5.430342068747533,
+        7.5093678862110975,
+        7.115096396759381,
+        18.130342268747533,
+        9.899368086211096
+      ]
+    },
+    "P_SELECTOR_LOW_CONCEPT": {
+      "source": "Unselected pumping order selector. Grounded holder envelope with 1 mm illustrative aperture. No commercial mechanism or guaranteed transmission is claimed. Final aperture and actuator remain TBD.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        489.5354417837761,
+        92.96964812014396,
+        -1e-07,
+        497.53544198377614,
+        108.96964832014395,
+        20.7000001
+      ]
+    },
+    "AOM-D_CLAMP_WASHER_0": {
+      "source": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        338.18797502417425,
+        233.9999999,
+        -2.9000001,
+        350.1879752241743,
+        246.0000001,
+        -1.8999999000000003
+      ]
+    },
+    "AOM-D_CLAMP_WASHER_1": {
+      "source": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        382.18797502417425,
+        233.9999999,
+        -2.9000001,
+        394.1879752241743,
+        246.0000001,
+        -1.8999999000000003
+      ]
+    },
+    "AOM-D_LOW_CARRIER": {
+      "source": "3 mm thin carrier in a recessed seat; slots and surrounding clearance permit coarse in-plane alignment. Housing attachment, fine tilt, thermal contact and final clamp loads require Brimrose datum confirmation.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        334.18797497417427,
+        212.99999985,
+        -5.90000015,
+        398.1879752741743,
+        267.00000015,
+        -2.8999998500000004
+      ]
+    },
+    "AOM-P_CLAMP_WASHER_0": {
+      "source": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        340.5354417837761,
+        88.9999999,
+        -2.9000001,
+        352.53544198377614,
+        101.0000001,
+        -1.8999999000000003
+      ]
+    },
+    "AOM-P_CLAMP_WASHER_1": {
+      "source": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        384.5354417837761,
+        88.9999999,
+        -2.9000001,
+        396.53544198377614,
+        101.0000001,
+        -1.8999999000000003
+      ]
+    },
+    "AOM-P_LOW_CARRIER": {
+      "source": "3 mm thin carrier in a recessed seat; slots and surrounding clearance permit coarse in-plane alignment. Housing attachment, fine tilt, thermal contact and final clamp loads require Brimrose datum confirmation.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        336.5354417337761,
+        67.99999985,
+        -5.90000015,
+        400.5354420337761,
+        122.00000015,
+        -2.8999998500000004
+      ]
+    },
+    "ELL15_LOW_BRIDGE": {
+      "source": "Low bridge supported directly on the plate. Two upper factory PCB holes are used with insulating spacers; lower PCB extends through the plate. Slots provide proposed +/-3 mm transverse setup. Hand adjustment only; not a motorized stage.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        486.59993449417425,
+        211.2378799979496,
+        -1.5e-07,
+        502.59993479417426,
+        281.2378802979496,
+        42.69990015
+      ]
+    },
+    "ELL15_INSULATING_SPACER_0": {
+      "source": "Provisional 8 mm insulating spacer at a factory 4.2 mm PCB hole; final material, screw and washer stack not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        502.59993454417423,
+        217.7378800479496,
+        34.1998999,
+        510.5999347441743,
+        224.7378802479496,
+        41.1999001
+      ]
+    },
+    "ELL15_INSULATING_SPACER_1": {
+      "source": "Provisional 8 mm insulating spacer at a factory 4.2 mm PCB hole; final material, screw and washer stack not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        502.59993454417423,
+        267.73788004794955,
+        34.1998999,
+        510.5999347441743,
+        274.7378802479496,
+        41.1999001
+      ]
+    },
+    "EDGE_L_P_FIBER": {
+      "source": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        569.99999985,
+        21.99999985,
+        -8.00000015,
+        601.12700015,
+        58.00000015,
+        34.00000015
+      ]
+    },
+    "EDGE_L_D_FIBER": {
+      "source": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        569.99999985,
+        166.99999985,
+        -8.00000015,
+        601.12700015,
+        203.00000015,
+        34.00000015
+      ]
+    },
+    "EDGE_L_FIBER_INPUT": {
+      "source": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        569.99999985,
+        326.99999985,
+        -8.00000015,
+        601.12700015,
+        363.00000015,
+        34.00000015
+      ]
+    },
+    "EDGE_L_WM_OUT": {
+      "source": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        569.99999985,
+        366.99999985,
+        -8.00000015,
+        601.12700015,
+        403.00000015,
+        34.00000015
+      ]
+    },
+    "EDGE_L_EIT_PM_OUT": {
+      "source": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        569.99999985,
+        406.99999985,
+        -8.00000015,
+        601.12700015,
+        443.00000015,
+        34.00000015
+      ]
+    },
+    "LOW_AXIS_RECESSED_BASEPLATE": {
+      "source": "600 x 450 x 12.7 mm aluminum plate concept. Machined holder pockets, holes and iris window are nominal clearance features only; cutter radii, flatness, threads and tolerances are not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -1.5e-07,
+        -1.5e-07,
+        -12.70000015,
+        600.00000015,
+        450.00000015,
+        1.5e-07
+      ]
+    },
+    "LOW_AXIS_BOARD_FOOT_0": {
+      "source": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        14.9999999,
+        14.9999999,
+        -27.7000001,
+        35.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    "LOW_AXIS_BOARD_FOOT_1": {
+      "source": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        564.9999999,
+        14.9999999,
+        -27.7000001,
+        585.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    "LOW_AXIS_BOARD_FOOT_2": {
+      "source": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        14.9999999,
+        414.9999999,
+        -27.7000001,
+        35.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    },
+    "LOW_AXIS_BOARD_FOOT_3": {
+      "source": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        564.9999999,
+        414.9999999,
+        -27.7000001,
+        585.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    },
+    "LOW_AXIS_BOARD_FOOT_4": {
+      "source": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        289.9999999,
+        214.9999999,
+        -27.7000001,
+        310.0000001,
+        235.0000001,
+        -12.6999999
+      ]
+    }
+  },
+  "instances": [
+    {
+      "part": "POLARIS-K05S1",
+      "name": "WM-PICK / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          257.9462563042736
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          338.3054665491164
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "WM-PICK",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        243.4353603854579,
+        323.4353603854578,
+        -2.6586743375507043,
+        273.6109192966395,
+        355.7767079560355,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "WM-PICK / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          263.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          343.93933982822017
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "WM-PICK",
+      "notes": "WM-PICK uses this disc as a geometric sampler envelope only.",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        258.38855149590574,
+        338.38855149590574,
+        6.349999900000003,
+        269.4901281605346,
+        349.4901281605346,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-EIT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          228.968
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-EIT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        223.252437644079,
+        333.0290195001491,
+        -1.275847905053357,
+        234.68356235592043,
+        356.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-EIT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          230.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-EIT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        228.9999999,
+        338.64999989999995,
+        6.349999900000003,
+        231.0000001,
+        351.35000010000005,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-EIT / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          203.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          348.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.704599999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-EIT",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        183.60061872354365,
+        336.10961033821906,
+        -0.0003301087474857368,
+        202.39735081767944,
+        353.890342432355,
+        8.255401985388401
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-EIT / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          190.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-EIT",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        183.6499999,
+        338.64999989999995,
+        6.349999900000003,
+        196.3500001,
+        351.35000010000005,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-IN / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          83.30546654911636
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          352.0537436957264
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-IN",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        68.43536038545776,
+        336.3890807033605,
+        -2.6586743375507043,
+        100.77670795603552,
+        366.56463961454205,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-IN / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          88.93933982822018
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          346.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-IN",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        83.38855149590579,
+        340.5098718394654,
+        6.349999900000003,
+        94.49012816053457,
+        351.61144850409426,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-DP / RSP05",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          298.968
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-DP",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        78.0290195001491,
+        293.25243764407907,
+        -1.275847905053357,
+        101.9709804998509,
+        304.68356235592046,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-DP / 397 nm optic pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          300.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-DP",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        83.64999990000001,
+        298.9999999,
+        6.349999900000003,
+        96.35000009999999,
+        301.0000001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-DP / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          103.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          248.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.704599999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-DP",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        83.60061872354362,
+        236.1096103382191,
+        -0.0003301087474857368,
+        102.39735081767942,
+        253.89034243235494,
+        8.255401985388401
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-DP / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-DP",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        83.64999990000001,
+        238.6499999,
+        6.349999900000003,
+        96.3500001,
+        251.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-P-IN / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          82.94625630427359
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          93.30546654911636
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-P-IN",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        68.4353603854579,
+        78.43536038545776,
+        -2.6586743375507043,
+        98.61091929663954,
+        110.77670795603552,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-P-IN / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          88.93933982822018
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          98.93933982822018
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-P-IN",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        83.38855149590579,
+        93.38855149590579,
+        6.349999900000003,
+        94.49012816053457,
+        104.49012816053457,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-EIT / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          183.30546654911637
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          432.0537436957264
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-EIT",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        168.43536038545778,
+        416.3890807033605,
+        -2.6586743375507043,
+        200.77670795603552,
+        446.56463961454205,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-EIT / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          188.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          426.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-EIT",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        183.38855149590577,
+        420.5098718394654,
+        6.349999900000003,
+        194.49012816053457,
+        431.61144850409426,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-EIT-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          236.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-EIT-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        230.31643764407957,
+        413.0290195001491,
+        -1.275847905053357,
+        241.747562355921,
+        436.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-EIT-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          235.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-EIT-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        233.9999999,
+        418.64999989999995,
+        6.349999900000003,
+        236.0000001,
+        431.35000010000005,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-EIT-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          281.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-EIT-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        275.31643764407954,
+        413.0290195001491,
+        -1.275847905053357,
+        286.74756235592093,
+        436.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-EIT-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          280.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-EIT-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        278.9999999,
+        418.64999989999995,
+        6.349999900000003,
+        281.0000001,
+        431.35000010000005,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "EIT PM OUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          612.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "EIT PM OUT",
+      "notes": "Fiber connector faces +X, outside the x=600 board edge. Mounting flange bolts directly to a custom L bracket. Mechanical exit aperture is an optical reference proxy; H1/H2 remain unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        599.8722311864578,
+        410.7117311864579,
+        -6.350768813542103,
+        618.983682115654,
+        439.2882688135421,
+        31.75076881354211
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-WM / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          258.3054665491164
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          392.0537436957264
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-WM",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        243.43536038545778,
+        376.3890807033605,
+        -2.6586743375507043,
+        275.7767079560355,
+        406.56463961454205,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-WM / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          263.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476,
+          386.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-WM",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        258.38855149590574,
+        380.5098718394654,
+        6.349999900000003,
+        269.4901281605346,
+        391.61144850409426,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "WM OUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          612.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          385.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "WM OUT",
+      "notes": "Fiber connector faces +X, outside the x=600 board edge. Mounting flange bolts directly to a custom L bracket. Mechanical exit aperture is an optical reference proxy; H1/H2 remain unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        599.8722311864578,
+        370.7117311864579,
+        -6.350768813542103,
+        618.983682115654,
+        399.2882688135421,
+        31.75076881354211
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-D / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          121.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-D",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        115.31643764407957,
+        233.0290195001491,
+        -1.275847905053357,
+        126.74756235592098,
+        256.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-D / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          120.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-D",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        118.9999999,
+        238.6499999,
+        6.349999900000003,
+        121.0000001,
+        251.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-D / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          168.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          248.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.704599999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-D",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        148.60061872354365,
+        236.1096103382191,
+        -0.0003301087474857368,
+        167.39735081767944,
+        253.89034243235494,
+        8.255401985388401
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-D / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          155.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-D",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        148.6499999,
+        238.6499999,
+        6.349999900000003,
+        161.3500001,
+        251.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "L-D / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          213.81
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "L-D",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        206.1899999,
+        236.10999990000002,
+        -3.302000099999996,
+        213.8100001,
+        253.89000009999998,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "EO_11_675_reconstructed",
+      "name": "L-D / EO 11-675",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          210.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "L-D",
+      "notes": "",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        209.24999990000003,
+        238.64999989999825,
+        6.3499998999982425,
+        210.7500001,
+        251.35000010000175,
+        19.050000100001764
+      ]
+    },
+    {
+      "part": "TEM110_housing_reconstructed",
+      "name": "AOM-D / Brimrose envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          366.1879751241743
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-D",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        353.9329749741743,
+        216.59999985,
+        -2.900000149999997,
+        378.4429752741743,
+        261.80000015,
+        19.50000015
+      ]
+    },
+    {
+      "part": "AOM-D_SMA_envelope",
+      "name": "AOM-D / SMA reserve",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          366.1879751241743
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          212.6
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-D",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        362.98797502417426,
+        208.5999999,
+        5.499999900000002,
+        369.3879752241743,
+        216.6000001,
+        11.900000100000002
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "CAT-D / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          469.9979751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "CAT-D",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        462.37797502417425,
+        236.10999990000002,
+        -3.302000099999996,
+        469.9979752241743,
+        253.89000009999998,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4600-A",
+      "name": "CAT-D / LA4600-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          454.3702011442043
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          243.9787368377003
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          5.071080681750438
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "CAT-D",
+      "notes": "Factory glass STEP; native +Z convex face points toward retro mirror. Center-thickness midpoint is the baseline reference.",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        465.06797499906656,
+        238.6499999,
+        6.3499999000000065,
+        467.31012485906075,
+        251.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-D / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          427.21997512417425
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-D",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        421.5044127682538,
+        233.0290195001491,
+        -1.275847905053357,
+        432.9355374800952,
+        256.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-D / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          426.1879751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-D",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        425.18797502417425,
+        238.6499999,
+        6.349999900000003,
+        427.1879752241743,
+        251.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "ELL15",
+      "name": "ELL15 / factory motorized iris",
+      "transform_mm": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          512.9913751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          246.2378801479496
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          12.699899999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#80534f",
+      "group": "ELL15",
+      "notes": "Factory ELL15 rolled 90 degrees about its optical axis. Aperture center shifted to the calculated +1 chief ray; x-plane and optical z are retained. Upper PCB through holes used for a provisional bridge; electrical clearances need detailed review.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        504.59718404025693,
+        212.24113006283136,
+        -20.302850603917243,
+        523.6941257280915,
+        294.7477442417979,
+        45.70265085627124
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-D / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          575.9094751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          244.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-D",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        566.0917106717659,
+        229.67002299344895,
+        -2.6586743375507043,
+        585.6619146551614,
+        258.37487177909674,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-D / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          567.6879751241743
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          245.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-D",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        566.1879750241743,
+        238.6499999,
+        6.349999900000003,
+        569.1879752241742,
+        251.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-D-OUT / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          147.9462563042736
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          178.30546654911637
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-D-OUT",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        133.43536038545787,
+        163.43536038545778,
+        -2.6586743375507043,
+        163.61091929663954,
+        195.77670795603552,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-D-OUT / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          153.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          183.93933982822017
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-D-OUT",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        148.38855149590577,
+        178.38855149590577,
+        6.349999900000003,
+        159.49012816053457,
+        189.49012816053457,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-D-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          206.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-D-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        200.31643764407957,
+        173.0290195001491,
+        -1.275847905053357,
+        211.747562355921,
+        196.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-D-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          205.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-D-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        203.9999999,
+        178.6499999,
+        6.349999900000003,
+        206.0000001,
+        191.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-D-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          246.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-D-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        240.31643764407957,
+        173.0290195001491,
+        -1.275847905053357,
+        251.747562355921,
+        196.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-D-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-D-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        243.9999999,
+        178.6499999,
+        6.349999900000003,
+        246.0000001,
+        191.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "D FIBER / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          612.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          185.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "D FIBER",
+      "notes": "Fiber connector faces +X, outside the x=600 board edge. Mounting flange bolts directly to a custom L bracket. Mechanical exit aperture is an optical reference proxy; H1/H2 remain unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        599.8722311864578,
+        170.7117311864579,
+        -6.350768813542103,
+        618.983682115654,
+        199.2882688135421,
+        31.75076881354211
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-P / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          121.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-P",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        115.31643764407957,
+        88.0290195001491,
+        -1.275847905053357,
+        126.74756235592098,
+        111.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-P / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          120.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-P",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        118.9999999,
+        93.64999990000001,
+        6.349999900000003,
+        121.0000001,
+        106.35000009999999,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "PBS-P / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          168.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          103.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.704599999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PBS-P",
+      "notes": "Cube center inferred from factory 12.7 mm seat; exact cube and seating datum pending.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        148.60061872354365,
+        91.10961033821911,
+        -0.0003301087474857368,
+        167.39735081767944,
+        108.89034243235491,
+        8.255401985388401
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "PBS-P / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          155.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "PBS-P",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        148.6499999,
+        93.64999990000001,
+        6.349999900000003,
+        161.3500001,
+        106.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "L-P / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          213.81
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "L-P",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        206.1899999,
+        91.1099999,
+        -3.302000099999996,
+        213.8100001,
+        108.8900001,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "EO_11_675_reconstructed",
+      "name": "L-P / EO 11-675",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          210.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "L-P",
+      "notes": "",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        209.24999990000003,
+        93.64999989999825,
+        6.3499998999982425,
+        210.7500001,
+        106.35000010000175,
+        19.050000100001764
+      ]
+    },
+    {
+      "part": "TEM110_housing_reconstructed",
+      "name": "AOM-P / Brimrose envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          368.5354418837761
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        356.2804417337761,
+        71.59999984999999,
+        -2.900000149999997,
+        380.7904420337761,
+        116.80000015000002,
+        19.50000015
+      ]
+    },
+    {
+      "part": "AOM-P_SMA_envelope",
+      "name": "AOM-P / SMA reserve",
+      "transform_mm": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          368.5354418837761
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          67.6
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          8.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-P",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        365.3354417837761,
+        63.59999989999999,
+        5.499999900000002,
+        371.7354419837761,
+        71.60000009999999,
+        11.900000100000002
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "CAT-P / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          447.3454418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "CAT-P",
+      "notes": "Lens center-thickness midpoint at baseline coordinate; retaining-ring seat offset not yet finalized.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        439.7254417837761,
+        91.1099999,
+        -3.302000099999996,
+        447.34544198377614,
+        108.8900001,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "CAT-P / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          434.83107389756503
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          99.23490370324062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524721
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "CAT-P",
+      "notes": "Factory glass STEP; native +Z convex face points toward retro mirror. Center-thickness midpoint is the baseline reference.",
+      "opacity": 0.6,
+      "world_bbox_mm": [
+        442.3404417837761,
+        93.64999990000001,
+        6.349999900000005,
+        444.73044198377613,
+        106.35000009999999,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-P / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          469.5674418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-P",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        463.85187952785566,
+        88.0290195001491,
+        -1.275847905053357,
+        475.28300423969705,
+        111.9709804998509,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-P / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          468.5354418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-P",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        467.5354417837761,
+        93.64999990000001,
+        6.349999900000003,
+        469.53544198377614,
+        106.35000009999999,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-P / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          528.2569418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          99.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-P",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        518.4391774313677,
+        84.67002299344895,
+        -2.6586743375507043,
+        538.0093814147632,
+        113.37487177909674,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-P / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          520.0354418837761
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          100.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-P",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        518.5354417837762,
+        93.64999990000001,
+        6.349999900000003,
+        521.5354419837761,
+        106.35000009999999,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-P-OUT / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          147.9462563042736
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          33.30546654911636
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446000000000005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-P-OUT",
+      "notes": "Optical reference on inferred front face at native Z=-9.7215; mirror seating offset remains to be measured.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        133.43536038545787,
+        18.435360385457763,
+        -2.6586743375507043,
+        163.61091929663954,
+        50.77670795603551,
+        26.003621687520102
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-P-OUT / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          153.93933982822017
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476,
+          38.93933982822018
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-P-OUT",
+      "notes": "",
+      "opacity": 0.75,
+      "world_bbox_mm": [
+        148.38855149590577,
+        33.38855149590578,
+        6.349999900000003,
+        159.49012816053457,
+        44.490128160534574,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-P-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          206.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-P-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        200.31643764407957,
+        28.029019500149104,
+        -1.275847905053357,
+        211.747562355921,
+        51.97098049985089,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-P-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          205.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-P-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        203.9999999,
+        33.6499999,
+        6.349999900000003,
+        206.0000001,
+        46.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-P-OUT / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          246.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-P-OUT",
+      "notes": "2 mm modeled optic centered 1 mm above native seat at Z=-2.032; substrate thickness TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        240.31643764407957,
+        28.029019500149104,
+        -1.275847905053357,
+        251.747562355921,
+        51.97098049985089,
+        24.50627680678746
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-P-OUT / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          245.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-P-OUT",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        243.9999999,
+        33.6499999,
+        6.349999900000003,
+        246.0000001,
+        46.3500001,
+        19.050000100000005
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "P FIBER / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          612.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          40.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "P FIBER",
+      "notes": "Fiber connector faces +X, outside the x=600 board edge. Mounting flange bolts directly to a custom L bracket. Mechanical exit aperture is an optical reference proxy; H1/H2 remain unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        599.8722311864578,
+        25.711731186457886,
+        -6.350768813542103,
+        618.983682115654,
+        54.28826881354211,
+        31.75076881354211
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "FIBER INPUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          612.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          345.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.700000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "FIBER INPUT",
+      "notes": "Fiber connector faces +X, outside the x=600 board edge. Mounting flange bolts directly to a custom L bracket. Mechanical exit aperture is an optical reference proxy; H1/H2 remain unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        599.8722311864578,
+        330.7117311864579,
+        -6.350768813542103,
+        618.983682115654,
+        359.2882688135421,
+        31.75076881354211
+      ]
+    },
+    {
+      "part": "P_SELECTOR_LOW_CONCEPT",
+      "name": "SEL-P / direct aperture-holder concept",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "SEL-P",
+      "notes": "Unselected pumping order selector. Grounded holder envelope with 1 mm illustrative aperture. No commercial mechanism or guaranteed transmission is claimed. Final aperture and actuator remain TBD.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        489.5354417837761,
+        92.96964812014396,
+        -1e-07,
+        497.53544198377614,
+        108.96964832014395,
+        20.7000001
+      ]
+    },
+    {
+      "part": "AOM-D_CLAMP_WASHER_0",
+      "name": "AOM-D / oversized clamp washer 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9a9da2",
+      "group": "AOM-D",
+      "notes": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        338.18797502417425,
+        233.9999999,
+        -2.9000001,
+        350.1879752241743,
+        246.0000001,
+        -1.8999999000000003
+      ]
+    },
+    {
+      "part": "AOM-D_CLAMP_WASHER_1",
+      "name": "AOM-D / oversized clamp washer 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9a9da2",
+      "group": "AOM-D",
+      "notes": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        382.18797502417425,
+        233.9999999,
+        -2.9000001,
+        394.1879752241743,
+        246.0000001,
+        -1.8999999000000003
+      ]
+    },
+    {
+      "part": "AOM-D_LOW_CARRIER",
+      "name": "AOM-D / 3 mm thin carrier",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-D",
+      "notes": "3 mm thin carrier in a recessed seat; slots and surrounding clearance permit coarse in-plane alignment. Housing attachment, fine tilt, thermal contact and final clamp loads require Brimrose datum confirmation.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        334.18797497417427,
+        212.99999985,
+        -5.90000015,
+        398.1879752741743,
+        267.00000015,
+        -2.8999998500000004
+      ]
+    },
+    {
+      "part": "AOM-P_CLAMP_WASHER_0",
+      "name": "AOM-P / oversized clamp washer 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9a9da2",
+      "group": "AOM-P",
+      "notes": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        340.5354417837761,
+        88.9999999,
+        -2.9000001,
+        352.53544198377614,
+        101.0000001,
+        -1.8999999000000003
+      ]
+    },
+    {
+      "part": "AOM-P_CLAMP_WASHER_1",
+      "name": "AOM-P / oversized clamp washer 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9a9da2",
+      "group": "AOM-P",
+      "notes": "Provisional 12 mm OD spreader washer over a widened adjustment slot. Actual fastener, torque, thread engagement and thermal contact are not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        384.5354417837761,
+        88.9999999,
+        -2.9000001,
+        396.53544198377614,
+        101.0000001,
+        -1.8999999000000003
+      ]
+    },
+    {
+      "part": "AOM-P_LOW_CARRIER",
+      "name": "AOM-P / 3 mm thin carrier",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-P",
+      "notes": "3 mm thin carrier in a recessed seat; slots and surrounding clearance permit coarse in-plane alignment. Housing attachment, fine tilt, thermal contact and final clamp loads require Brimrose datum confirmation.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        336.5354417337761,
+        67.99999985,
+        -5.90000015,
+        400.5354420337761,
+        122.00000015,
+        -2.8999998500000004
+      ]
+    },
+    {
+      "part": "ELL15_LOW_BRIDGE",
+      "name": "ELL15 / transverse-slotted bridge",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "ELL15",
+      "notes": "Low bridge supported directly on the plate. Two upper factory PCB holes are used with insulating spacers; lower PCB extends through the plate. Slots provide proposed +/-3 mm transverse setup. Hand adjustment only; not a motorized stage.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        486.59993449417425,
+        211.2378799979496,
+        -1.5e-07,
+        502.59993479417426,
+        281.2378802979496,
+        42.69990015
+      ]
+    },
+    {
+      "part": "ELL15_INSULATING_SPACER_0",
+      "name": "ELL15 / insulating spacer 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "ELL15",
+      "notes": "Provisional 8 mm insulating spacer at a factory 4.2 mm PCB hole; final material, screw and washer stack not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        502.59993454417423,
+        217.7378800479496,
+        34.1998999,
+        510.5999347441743,
+        224.7378802479496,
+        41.1999001
+      ]
+    },
+    {
+      "part": "ELL15_INSULATING_SPACER_1",
+      "name": "ELL15 / insulating spacer 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "ELL15",
+      "notes": "Provisional 8 mm insulating spacer at a factory 4.2 mm PCB hole; final material, screw and washer stack not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        502.59993454417423,
+        267.73788004794955,
+        34.1998999,
+        510.5999347441743,
+        274.7378802479496,
+        41.1999001
+      ]
+    },
+    {
+      "part": "EDGE_L_P_FIBER",
+      "name": "P FIBER / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "P FIBER",
+      "notes": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        569.99999985,
+        21.99999985,
+        -8.00000015,
+        601.12700015,
+        58.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "EDGE_L_D_FIBER",
+      "name": "D FIBER / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "D FIBER",
+      "notes": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        569.99999985,
+        166.99999985,
+        -8.00000015,
+        601.12700015,
+        203.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "EDGE_L_FIBER_INPUT",
+      "name": "FIBER INPUT / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "FIBER INPUT",
+      "notes": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        569.99999985,
+        326.99999985,
+        -8.00000015,
+        601.12700015,
+        363.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "EDGE_L_WM_OUT",
+      "name": "WM OUT / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "WM OUT",
+      "notes": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        569.99999985,
+        366.99999985,
+        -8.00000015,
+        601.12700015,
+        403.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "EDGE_L_EIT_PM_OUT",
+      "name": "EIT PM OUT / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "EIT PM OUT",
+      "notes": "Custom L bracket: 6 mm upright, 4 mm foot, 36 mm width. Four factory flange-hole axes reproduced; 1.8 mm pilot bores imply a proposed #2-56 interface, not finished threads. 27 mm central relief. Machining radii, clamping, torque and thermal stability not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        569.99999985,
+        406.99999985,
+        -8.00000015,
+        601.12700015,
+        443.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "LOW_AXIS_RECESSED_BASEPLATE",
+      "name": "Baseplate / direct mounting and pockets",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c7d0d4",
+      "group": "board",
+      "notes": "600 x 450 x 12.7 mm aluminum plate concept. Machined holder pockets, holes and iris window are nominal clearance features only; cutter radii, flatness, threads and tolerances are not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        -1.5e-07,
+        -1.5e-07,
+        -12.70000015,
+        600.00000015,
+        450.00000015,
+        1.5e-07
+      ]
+    },
+    {
+      "part": "LOW_AXIS_BOARD_FOOT_0",
+      "name": "Board foot 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        14.9999999,
+        14.9999999,
+        -27.7000001,
+        35.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "LOW_AXIS_BOARD_FOOT_1",
+      "name": "Board foot 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        564.9999999,
+        14.9999999,
+        -27.7000001,
+        585.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "LOW_AXIS_BOARD_FOOT_2",
+      "name": "Board foot 3",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        14.9999999,
+        414.9999999,
+        -27.7000001,
+        35.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "LOW_AXIS_BOARD_FOOT_3",
+      "name": "Board foot 4",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        564.9999999,
+        414.9999999,
+        -27.7000001,
+        585.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "LOW_AXIS_BOARD_FOOT_4",
+      "name": "Board foot 5",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope, not an optical post. Final table mounting and anti-slip fixing not specified.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        289.9999999,
+        214.9999999,
+        -27.7000001,
+        310.0000001,
+        235.0000001,
+        -12.6999999
+      ]
+    }
+  ],
+  "mesh_stats": {
+    "MIRROR_DISC_12p7": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "WAVEPLATE_DISC_12p7": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "PBS_397_PENDING": {
+      "vertices": 24,
+      "triangles": 12
+    },
+    "EO_11_675_reconstructed": {
+      "vertices": 137,
+      "triangles": 131
+    },
+    "POLARIS-K05S1": {
+      "vertices": 73199,
+      "triangles": 78428
+    },
+    "RSP05": {
+      "vertices": 32290,
+      "triangles": 28718
+    },
+    "BSH05": {
+      "vertices": 13265,
+      "triangles": 12536
+    },
+    "PAF2A-5A": {
+      "vertices": 72582,
+      "triangles": 89043
+    },
+    "LMR05": {
+      "vertices": 4676,
+      "triangles": 4222
+    },
+    "TEM110_housing_reconstructed": {
+      "vertices": 48,
+      "triangles": 32
+    },
+    "AOM-D_SMA_envelope": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LA4600-A": {
+      "vertices": 1094,
+      "triangles": 1184
+    },
+    "ELL15": {
+      "vertices": 120900,
+      "triangles": 128622
+    },
+    "AOM-P_SMA_envelope": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LA4327-A": {
+      "vertices": 948,
+      "triangles": 1022
+    },
+    "P_SELECTOR_LOW_CONCEPT": {
+      "vertices": 154,
+      "triangles": 144
+    },
+    "AOM-D_CLAMP_WASHER_0": {
+      "vertices": 260,
+      "triangles": 256
+    },
+    "AOM-D_CLAMP_WASHER_1": {
+      "vertices": 260,
+      "triangles": 256
+    },
+    "AOM-D_LOW_CARRIER": {
+      "vertices": 312,
+      "triangles": 292
+    },
+    "AOM-P_CLAMP_WASHER_0": {
+      "vertices": 260,
+      "triangles": 256
+    },
+    "AOM-P_CLAMP_WASHER_1": {
+      "vertices": 260,
+      "triangles": 256
+    },
+    "AOM-P_LOW_CARRIER": {
+      "vertices": 312,
+      "triangles": 292
+    },
+    "ELL15_LOW_BRIDGE": {
+      "vertices": 740,
+      "triangles": 644
+    },
+    "ELL15_INSULATING_SPACER_0": {
+      "vertices": 260,
+      "triangles": 256
+    },
+    "ELL15_INSULATING_SPACER_1": {
+      "vertices": 260,
+      "triangles": 256
+    },
+    "EDGE_L_P_FIBER": {
+      "vertices": 1010,
+      "triangles": 980
+    },
+    "EDGE_L_D_FIBER": {
+      "vertices": 1010,
+      "triangles": 980
+    },
+    "EDGE_L_FIBER_INPUT": {
+      "vertices": 1010,
+      "triangles": 980
+    },
+    "EDGE_L_WM_OUT": {
+      "vertices": 1010,
+      "triangles": 980
+    },
+    "EDGE_L_EIT_PM_OUT": {
+      "vertices": 1010,
+      "triangles": 980
+    },
+    "LOW_AXIS_RECESSED_BASEPLATE": {
+      "vertices": 6722,
+      "triangles": 6516
+    },
+    "LOW_AXIS_BOARD_FOOT_0": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LOW_AXIS_BOARD_FOOT_1": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LOW_AXIS_BOARD_FOOT_2": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LOW_AXIS_BOARD_FOOT_3": {
+      "vertices": 130,
+      "triangles": 124
+    },
+    "LOW_AXIS_BOARD_FOOT_4": {
+      "vertices": 130,
+      "triangles": 124
+    }
+  },
+  "limitations": [
+    "EDGE PORTS V3: all five PAF2A-5A references are at x=600 mm and z=12.7 mm; fiber connectors face outside the same board edge (+X).",
+    "Five custom L brackets replace CP08FP plates. Factory flange-hole axes are used; bracket tapping pilots, foot bores and edge reliefs are nominal concepts only.",
+    "29 ordinary mounts still seat directly on the plate or recessed floors; no generic optical posts or tall height blocks are added.",
+    "D/P focusing lenses, AOMs, cat-eye lenses, QWPs, selectors and retro mirrors retain V2 positions. EIT output mirror is reoriented, its output waveplates relocated, and the WM mirror moves from y=425 to y=385.",
+    "Input-to-focus path increases by 300 mm in both D/P channels; focus-to-output path increases by 295 mm. Gaussian results must use edge-port propagation, not the V2 table.",
+    "EIT/WM nominal reference paths are rerouted. Extra reflections are not added. Polarization axes and output coupling must be aligned after assembly.",
+    "PAF mechanical exit aperture remains a proxy for its unknown principal plane. MFD=3.3 um, f=4.6 mm and M2=1 remain explicit optical assumptions.",
+    "AOM internal crystal and interaction datum, 397 nm waveplates/PBS and the Pumping selector remain unverified or unselected.",
+    "L-bracket threads, cutter radii, tolerances, screw lengths, cable boots/bend radius, thermal stability and full adjustment access are not released for machining.",
+    "Whole-board feet remain 15 mm for ELL15 underside clearance; all optical axes remain 12.7 mm above the board top.",
+    "The previous V2 files and original Optiverse source remain available. This derivative has its own changed interface geometry.",
+    "Gaussian overlay radii are enlarged tenfold. Mode-overlap figures exclude alignment, clipping, coating and diffraction losses."
+  ],
+  "step_bytes": 100343562
+}

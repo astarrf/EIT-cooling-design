@@ -1,0 +1,1614 @@
+{
+  "body_overlaps": [],
+  "beam_body_intersections": [],
+  "bodies_off_board": [],
+  "pedestal_or_base_allowance_overlaps": [],
+  "base_allowances_off_board": [],
+  "service_allowance_conflicts": [],
+  "repository_bare_mount_issues": [],
+  "native_symbol_clashes": [],
+  "fork_search": {
+    "solved": true,
+    "search_nodes": 42,
+    "support_count": 36,
+    "zero_candidate_ids": []
+  },
+  "supports": {
+    "focus_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        625.0,
+        421.99202148926975
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 255
+    },
+    "cat_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        625.0,
+        172.779255973406
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "retro_D": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        625.0,
+        62.00000000000003
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        580.8076118445749,
+        469.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 75
+    },
+    "focus_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        800.0,
+        424.94529343059867
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "cat_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        800.0,
+        197.22406996675753
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "retro_P": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        800.0,
+        110.88962798670303
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        730.8076118445749,
+        469.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "focus_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        100.0,
+        252.20823972744842
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 160
+    },
+    "cat_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        100.0,
+        103.33444198005449
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 170
+    },
+    "retro_E1": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        100.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        30.80761184457488,
+        299.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 15
+    },
+    "focus_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        275.0,
+        251.58384558329607
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 265
+    },
+    "cat_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        275.0,
+        103.33444198005449
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 170
+    },
+    "retro_E2": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        275.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        205.8076118445749,
+        299.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "focus_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        425.0,
+        250.85609555387083
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "cat_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        425.0,
+        103.33444198005449
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 22.1,
+      "post_top_mm": 27.699999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "retro_E3": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        425.0,
+        17.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994
+    },
+    "out_m_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        385.80761184457486,
+        299.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 85
+    },
+    "ma_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        580.8076118445749,
+        400.80761184457486
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 165
+    },
+    "mb_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        699.1923881554251,
+        419.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 130
+    },
+    "fc_D": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        690.0,
+        165.1
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "ma_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        730.8076118445749,
+        400.80761184457486
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 310
+    },
+    "mb_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        874.1923881554251,
+        419.19238815542514
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 60
+    },
+    "fc_P": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        865.0,
+        165.1
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "ma_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        30.807611844574886,
+        210.8076118445749
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 95
+    },
+    "mb_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        174.1923881554251,
+        229.1923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 140
+    },
+    "fc_E1": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        165.0,
+        90.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 250
+    },
+    "ma_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        205.8076118445749,
+        210.8076118445749
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 50
+    },
+    "mb_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        349.19238815542514,
+        229.1923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 270
+    },
+    "fc_E2": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        340.0,
+        90.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 250
+    },
+    "ma_E3": {
+      "model": "PH1 + TR1 + BA1S",
+      "post_xy_mm": [
+        385.80761184457486,
+        220.8076118445749
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "base_direction_screen_deg": 90.0
+    },
+    "mb_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        504.19238815542514,
+        239.1923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 70
+    },
+    "fc_E3": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        495.0,
+        90.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "wm_fold": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        361.1154880249148,
+        584.4902817115493
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 265
+    },
+    "ma_WM": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        409.19238815542514,
+        584.1923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "mb_WM": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        409.19238815542514,
+        440.80761184457486
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 0
+    },
+    "fc_WM": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        225.0,
+        450.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "fc_in": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        555.0,
+        225.0
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 20.3,
+      "post_top_mm": 29.499999999999996,
+      "fork_direction_screen_deg": 0
+    },
+    "dp_feed": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        545.8076118445749,
+        544.1923881554251
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 40
+    },
+    "wm_prefold": {
+      "model": "PH082E + TR1 + CF125C",
+      "post_xy_mm": [
+        340.5097182884507,
+        263.1154880249148
+      ],
+      "position_status": "optical-to-post offset estimate, not mounting-hole CAD",
+      "axis_height_above_post_mm": 12.7,
+      "post_top_mm": 37.099999999999994,
+      "fork_direction_screen_deg": 90
+    }
+  },
+  "date": "2026-11-10",
+  "version": 6,
+  "board_mm": [
+    914.4,
+    609.6
+  ],
+  "source_snapshot_sha256": "f9a387de550ce4ea23c2ca76ca96a6d8cbf4f442acc37959a99984cc1de37361",
+  "source_and_bom_unchanged": true,
+  "protected_hashes": {
+    "layouts\\397nm_schemeB_mechanical_v5\\397nm_schemeB_Thorlabs_v5.json": "f9a387de550ce4ea23c2ca76ca96a6d8cbf4f442acc37959a99984cc1de37361",
+    "outputs\\01a1aac9-cce6-7050-be04-70d37f5289dc\\397nm_Scheme_B_v5_BOM_EN.xlsx": "a2ed635fe0a7a5e006474c2d10c6e84198074c0beb6bb5b5a4abfc0f92f00060"
+  },
+  "configuration": {
+    "input_x": 555.0,
+    "input_y": 225.0,
+    "wm_pick_y": 272.0,
+    "group_h_y": 305.0,
+    "group_y": 350.0,
+    "dp_bus_y": 535.0,
+    "dp_retro_y": 75.0,
+    "eit_retro_y": 30.0,
+    "dp_pbs_y": 460.0,
+    "dp_h_y": 497.0,
+    "dp_walk_y": 410.0,
+    "d_walk_left_x": 590.0,
+    "d_fiber_x": 690.0,
+    "eit_pbs_y": 290.0,
+    "eit_h_y": 320.0,
+    "eit_walk_y": 220.0,
+    "eit_fiber_y": 90.0,
+    "e3_walk_left_x": 395.0,
+    "e3_fiber_x": 495.0,
+    "e3_walk_y": 230.0,
+    "wm_prefold_x": 350.0,
+    "wm_rearfold_x": 370.0,
+    "wm_q_x": 325.0,
+    "ma_e3_base_angle_deg": 90.0
+  },
+  "components": 95,
+  "free_space_beam_segments": 93,
+  "outgoing_fiber_couplers": 6,
+  "common_input_collimators": 1,
+  "fiber_links": [
+    {
+      "from": "laser/FiberDock",
+      "to": "fc_in",
+      "id": "A",
+      "type": "flexible PM cable",
+      "drawn_as_free_space_beam": false
+    }
+  ],
+  "source_mode": {
+    "collimator": "PAF2A-5A",
+    "nominal_efl_mm": 4.6,
+    "mfd_um": 3.3,
+    "q_at_collimator_mm": [
+      -129.15878198428294,
+      966.1148920233659
+    ],
+    "model_fiber_lens_offset_um": 2.7776199999999993,
+    "source_waist_diameter_mm": 0.6988189944877224,
+    "waist_after_collimator_mm": 129.15878198428294,
+    "actual_diameter_at_collimator_mm": 0.7050362312672854,
+    "max_aom_target_deviation_percent": 4.806537500229391
+  },
+  "branch_modes": {
+    "E1": {
+      "nominal_focus_mm": 75,
+      "focus_efl_397_mm": 73.33444198005449,
+      "nominal_cat_mm": 75,
+      "cat_efl_397_mm": 73.33444198005449,
+      "source_to_aom_mm": 753.3311160398911,
+      "source_to_focus_mm": 677.7917602725516,
+      "diameter_at_focus_lens_mm": 0.803636552242359,
+      "wavefront_radius_at_focus_mm": 2249.9123791391858,
+      "focus_to_aom_mm": 75.53935576733942,
+      "aom_waist_diameter_um": 47.59674669304086,
+      "aom_rayleigh_mm": 4.481814865388627,
+      "aom_real_q_residual_mm": 0.0,
+      "cat_roundtrip_q_error_mm": 8.881784197001252e-16,
+      "core_length_mm": 222.20823972744842,
+      "target_deviation_percent": -4.8065066139182715
+    },
+    "E2": {
+      "nominal_focus_mm": 75,
+      "focus_efl_397_mm": 73.33444198005449,
+      "nominal_cat_mm": 75,
+      "cat_efl_397_mm": 73.33444198005449,
+      "source_to_aom_mm": 578.3311160398911,
+      "source_to_focus_mm": 503.416154416704,
+      "diameter_at_focus_lens_mm": 0.7494214853315145,
+      "wavefront_radius_at_focus_mm": 2868.2041944361968,
+      "focus_to_aom_mm": 74.91496162318707,
+      "aom_waist_diameter_um": 50.645050511651796,
+      "aom_rayleigh_mm": 5.074267893345367,
+      "aom_real_q_residual_mm": 0.0,
+      "cat_roundtrip_q_error_mm": 1.4238583238573986e-14,
+      "core_length_mm": 221.58384558329607,
+      "target_deviation_percent": 1.2901010233036025
+    },
+    "E3": {
+      "nominal_focus_mm": 75,
+      "focus_efl_397_mm": 73.33444198005449,
+      "nominal_cat_mm": 75,
+      "cat_efl_397_mm": 73.33444198005449,
+      "source_to_aom_mm": 428.33111603989107,
+      "source_to_focus_mm": 354.1439044461292,
+      "diameter_at_focus_lens_mm": 0.71751775953841,
+      "wavefront_radius_at_focus_mm": 4373.606037374143,
+      "focus_to_aom_mm": 74.18721159376183,
+      "aom_waist_diameter_um": 52.40326875011469,
+      "aom_rayleigh_mm": 5.432705086783947,
+      "aom_real_q_residual_mm": 0.0,
+      "cat_roundtrip_q_error_mm": 8.881784197001252e-16,
+      "core_length_mm": 220.85609555387083,
+      "target_deviation_percent": 4.806537500229391
+    },
+    "D": {
+      "nominal_focus_mm": 150,
+      "focus_efl_397_mm": 146.66888396010899,
+      "nominal_cat_mm": 100,
+      "cat_efl_397_mm": 97.779255973406,
+      "source_to_aom_mm": 644.441488053188,
+      "source_to_focus_mm": 493.00797851073025,
+      "diameter_at_focus_lens_mm": 0.7467349749033994,
+      "wavefront_radius_at_focus_mm": 2929.137215573852,
+      "focus_to_aom_mm": 151.4335095424577,
+      "aom_waist_diameter_um": 103.50679545989884,
+      "aom_rayleigh_mm": 21.195179598134796,
+      "aom_real_q_residual_mm": 0.0,
+      "cat_roundtrip_q_error_mm": 1.464821375527116e-14,
+      "core_length_mm": 346.9920214892697,
+      "target_deviation_percent": 3.506795459898848
+    },
+    "P": {
+      "nominal_focus_mm": 150,
+      "focus_efl_397_mm": 146.66888396010899,
+      "nominal_cat_mm": 75,
+      "cat_efl_397_mm": 73.33444198005449,
+      "source_to_aom_mm": 819.4414880531881,
+      "source_to_focus_mm": 665.0547065694014,
+      "diameter_at_focus_lens_mm": 0.7991272178431276,
+      "wavefront_radius_at_focus_mm": 2277.610951270431,
+      "focus_to_aom_mm": 154.38678148378668,
+      "aom_waist_diameter_um": 98.40398877029236,
+      "aom_rayleigh_mm": 19.156880058389714,
+      "aom_real_q_residual_mm": 0.0,
+      "cat_roundtrip_q_error_mm": 3.552713678800501e-15,
+      "core_length_mm": 301.0556654438957,
+      "target_deviation_percent": -1.596011229707639
+    }
+  },
+  "fiber_walks": {
+    "E1": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 130.0
+    },
+    "E2": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 130.0
+    },
+    "E3": {
+      "MA_MB_mm": 100.0,
+      "MB_FC_mm": 140.0
+    },
+    "D": {
+      "MA_MB_mm": 100.0,
+      "MB_FC_mm": 244.9
+    },
+    "P": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 244.9
+    },
+    "WM": {
+      "MA_MB_mm": 125.0,
+      "MB_FC_mm": 175.0
+    }
+  },
+  "native_round_trip": true,
+  "position_changes": [
+    {
+      "id": "wm_pick",
+      "from_mm": [
+        350.0,
+        540.0
+      ],
+      "to_mm": [
+        555.0,
+        272.0
+      ]
+    },
+    {
+      "id": "tap_h_D",
+      "from_mm": [
+        590.0,
+        540.0
+      ],
+      "to_mm": [
+        590.0,
+        535.0
+      ]
+    },
+    {
+      "id": "tap_p_D",
+      "from_mm": [
+        625.0,
+        540.0
+      ],
+      "to_mm": [
+        625.0,
+        535.0
+      ]
+    },
+    {
+      "id": "focus_D",
+      "from_mm": [
+        625.0,
+        419.2246437737041
+      ],
+      "to_mm": [
+        625.0,
+        421.99202148926975
+      ]
+    },
+    {
+      "id": "aom_D",
+      "from_mm": [
+        625.0,
+        225.558511946812
+      ],
+      "to_mm": [
+        625.0,
+        270.558511946812
+      ]
+    },
+    {
+      "id": "cat_D",
+      "from_mm": [
+        625.0,
+        127.779255973406
+      ],
+      "to_mm": [
+        625.0,
+        172.779255973406
+      ]
+    },
+    {
+      "id": "q_D",
+      "from_mm": [
+        625.0,
+        93.779255973406
+      ],
+      "to_mm": [
+        625.0,
+        138.779255973406
+      ]
+    },
+    {
+      "id": "sel_D",
+      "from_mm": [
+        625.0,
+        60.779255973405995
+      ],
+      "to_mm": [
+        625.0,
+        105.77925597340601
+      ]
+    },
+    {
+      "id": "retro_D",
+      "from_mm": [
+        625.0,
+        30.0
+      ],
+      "to_mm": [
+        625.0,
+        75.00000000000003
+      ]
+    },
+    {
+      "id": "out_m_D",
+      "from_mm": [
+        565.0,
+        460.0
+      ],
+      "to_mm": [
+        590.0,
+        460.0
+      ]
+    },
+    {
+      "id": "tap_h_P",
+      "from_mm": [
+        765.0,
+        540.0
+      ],
+      "to_mm": [
+        765.0,
+        535.0
+      ]
+    },
+    {
+      "id": "tap_p_P",
+      "from_mm": [
+        800.0,
+        540.0
+      ],
+      "to_mm": [
+        800.0,
+        535.0
+      ]
+    },
+    {
+      "id": "focus_P",
+      "from_mm": [
+        800.0,
+        419.2246437737041
+      ],
+      "to_mm": [
+        800.0,
+        424.94529343059867
+      ]
+    },
+    {
+      "id": "aom_P",
+      "from_mm": [
+        800.0,
+        225.558511946812
+      ],
+      "to_mm": [
+        800.0,
+        270.558511946812
+      ]
+    },
+    {
+      "id": "cat_P",
+      "from_mm": [
+        800.0,
+        127.779255973406
+      ],
+      "to_mm": [
+        800.0,
+        197.22406996675753
+      ]
+    },
+    {
+      "id": "q_P",
+      "from_mm": [
+        800.0,
+        93.779255973406
+      ],
+      "to_mm": [
+        800.0,
+        232.22406996675753
+      ]
+    },
+    {
+      "id": "sel_P",
+      "from_mm": [
+        800.0,
+        60.779255973405995
+      ],
+      "to_mm": [
+        800.0,
+        161.22406996675753
+      ]
+    },
+    {
+      "id": "retro_P",
+      "from_mm": [
+        800.0,
+        30.0
+      ],
+      "to_mm": [
+        800.0,
+        123.88962798670303
+      ]
+    },
+    {
+      "id": "tap_h_E1",
+      "from_mm": [
+        140.0,
+        420.0
+      ],
+      "to_mm": [
+        140.0,
+        350.0
+      ]
+    },
+    {
+      "id": "tap_p_E1",
+      "from_mm": [
+        100.0,
+        420.0
+      ],
+      "to_mm": [
+        100.0,
+        350.0
+      ]
+    },
+    {
+      "id": "h_E1",
+      "from_mm": [
+        100.0,
+        390.0
+      ],
+      "to_mm": [
+        100.0,
+        320.0
+      ]
+    },
+    {
+      "id": "pbs_E1",
+      "from_mm": [
+        100.0,
+        360.0
+      ],
+      "to_mm": [
+        100.0,
+        290.0
+      ]
+    },
+    {
+      "id": "focus_E1",
+      "from_mm": [
+        100.0,
+        323.099491087735
+      ],
+      "to_mm": [
+        100.0,
+        252.20823972744842
+      ]
+    },
+    {
+      "id": "aom_E1",
+      "from_mm": [
+        100.0,
+        225.558511946812
+      ],
+      "to_mm": [
+        100.0,
+        176.66888396010899
+      ]
+    },
+    {
+      "id": "cat_E1",
+      "from_mm": [
+        100.0,
+        127.779255973406
+      ],
+      "to_mm": [
+        100.0,
+        103.33444198005449
+      ]
+    },
+    {
+      "id": "q_E1",
+      "from_mm": [
+        100.0,
+        93.779255973406
+      ],
+      "to_mm": [
+        100.0,
+        138.3344419800545
+      ]
+    },
+    {
+      "id": "sel_E1",
+      "from_mm": [
+        100.0,
+        60.779255973405995
+      ],
+      "to_mm": [
+        100.0,
+        67.33444198005449
+      ]
+    },
+    {
+      "id": "out_m_E1",
+      "from_mm": [
+        40.0,
+        360.0
+      ],
+      "to_mm": [
+        40.0,
+        290.0
+      ]
+    },
+    {
+      "id": "tap_h_E2",
+      "from_mm": [
+        315.0,
+        420.0
+      ],
+      "to_mm": [
+        315.0,
+        350.0
+      ]
+    },
+    {
+      "id": "tap_p_E2",
+      "from_mm": [
+        275.0,
+        420.0
+      ],
+      "to_mm": [
+        275.0,
+        350.0
+      ]
+    },
+    {
+      "id": "h_E2",
+      "from_mm": [
+        275.0,
+        390.0
+      ],
+      "to_mm": [
+        275.0,
+        320.0
+      ]
+    },
+    {
+      "id": "pbs_E2",
+      "from_mm": [
+        275.0,
+        360.0
+      ],
+      "to_mm": [
+        275.0,
+        290.0
+      ]
+    },
+    {
+      "id": "focus_E2",
+      "from_mm": [
+        275.0,
+        323.099491087735
+      ],
+      "to_mm": [
+        275.0,
+        251.58384558329607
+      ]
+    },
+    {
+      "id": "aom_E2",
+      "from_mm": [
+        275.0,
+        225.558511946812
+      ],
+      "to_mm": [
+        275.0,
+        176.66888396010899
+      ]
+    },
+    {
+      "id": "cat_E2",
+      "from_mm": [
+        275.0,
+        127.779255973406
+      ],
+      "to_mm": [
+        275.0,
+        103.33444198005449
+      ]
+    },
+    {
+      "id": "q_E2",
+      "from_mm": [
+        275.0,
+        93.779255973406
+      ],
+      "to_mm": [
+        275.0,
+        138.3344419800545
+      ]
+    },
+    {
+      "id": "sel_E2",
+      "from_mm": [
+        275.0,
+        60.779255973405995
+      ],
+      "to_mm": [
+        275.0,
+        67.33444198005449
+      ]
+    },
+    {
+      "id": "out_m_E2",
+      "from_mm": [
+        215.0,
+        360.0
+      ],
+      "to_mm": [
+        215.0,
+        290.0
+      ]
+    },
+    {
+      "id": "tap_h_E3",
+      "from_mm": [
+        490.0,
+        420.0
+      ],
+      "to_mm": [
+        465.0,
+        350.0
+      ]
+    },
+    {
+      "id": "tap_p_E3",
+      "from_mm": [
+        450.0,
+        420.0
+      ],
+      "to_mm": [
+        425.0,
+        350.0
+      ]
+    },
+    {
+      "id": "h_E3",
+      "from_mm": [
+        450.0,
+        390.0
+      ],
+      "to_mm": [
+        425.0,
+        320.0
+      ]
+    },
+    {
+      "id": "pbs_E3",
+      "from_mm": [
+        450.0,
+        360.0
+      ],
+      "to_mm": [
+        425.0,
+        290.0
+      ]
+    },
+    {
+      "id": "focus_E3",
+      "from_mm": [
+        450.0,
+        323.099491087735
+      ],
+      "to_mm": [
+        425.0,
+        250.85609555387083
+      ]
+    },
+    {
+      "id": "aom_E3",
+      "from_mm": [
+        450.0,
+        225.558511946812
+      ],
+      "to_mm": [
+        425.0,
+        176.66888396010899
+      ]
+    },
+    {
+      "id": "cat_E3",
+      "from_mm": [
+        450.0,
+        127.779255973406
+      ],
+      "to_mm": [
+        425.0,
+        103.33444198005449
+      ]
+    },
+    {
+      "id": "q_E3",
+      "from_mm": [
+        450.0,
+        93.779255973406
+      ],
+      "to_mm": [
+        425.0,
+        138.3344419800545
+      ]
+    },
+    {
+      "id": "sel_E3",
+      "from_mm": [
+        450.0,
+        60.779255973405995
+      ],
+      "to_mm": [
+        425.0,
+        67.33444198005449
+      ]
+    },
+    {
+      "id": "retro_E3",
+      "from_mm": [
+        450.0,
+        30.0
+      ],
+      "to_mm": [
+        425.0,
+        30.0
+      ]
+    },
+    {
+      "id": "out_m_E3",
+      "from_mm": [
+        390.0,
+        360.0
+      ],
+      "to_mm": [
+        395.0,
+        290.0
+      ]
+    },
+    {
+      "id": "group_h",
+      "from_mm": [
+        465.0,
+        540.0
+      ],
+      "to_mm": [
+        555.0,
+        305.0
+      ]
+    },
+    {
+      "id": "group_p",
+      "from_mm": [
+        530.0,
+        540.0
+      ],
+      "to_mm": [
+        555.0,
+        350.0
+      ]
+    },
+    {
+      "id": "dump_A",
+      "from_mm": [
+        885.0,
+        540.0
+      ],
+      "to_mm": [
+        885.0,
+        535.0
+      ]
+    },
+    {
+      "id": "dump_B",
+      "from_mm": [
+        50.0,
+        420.0
+      ],
+      "to_mm": [
+        50.0,
+        350.0
+      ]
+    },
+    {
+      "id": "ma_D",
+      "from_mm": [
+        565.0,
+        362.9
+      ],
+      "to_mm": [
+        590.0,
+        410.0
+      ]
+    },
+    {
+      "id": "mb_D",
+      "from_mm": [
+        690.0,
+        362.9
+      ],
+      "to_mm": [
+        690.0,
+        410.0
+      ]
+    },
+    {
+      "id": "qf_D",
+      "from_mm": [
+        690.0,
+        307.9
+      ],
+      "to_mm": [
+        690.0,
+        355.0
+      ]
+    },
+    {
+      "id": "hf_D",
+      "from_mm": [
+        690.0,
+        267.9
+      ],
+      "to_mm": [
+        690.0,
+        315.0
+      ]
+    },
+    {
+      "id": "fc_D",
+      "from_mm": [
+        690.0,
+        165.09999999999997
+      ],
+      "to_mm": [
+        690.0,
+        165.1
+      ]
+    },
+    {
+      "id": "ma_P",
+      "from_mm": [
+        740.0,
+        362.9
+      ],
+      "to_mm": [
+        740.0,
+        410.0
+      ]
+    },
+    {
+      "id": "mb_P",
+      "from_mm": [
+        865.0,
+        362.9
+      ],
+      "to_mm": [
+        865.0,
+        410.0
+      ]
+    },
+    {
+      "id": "qf_P",
+      "from_mm": [
+        865.0,
+        307.9
+      ],
+      "to_mm": [
+        865.0,
+        355.0
+      ]
+    },
+    {
+      "id": "hf_P",
+      "from_mm": [
+        865.0,
+        267.9
+      ],
+      "to_mm": [
+        865.0,
+        315.0
+      ]
+    },
+    {
+      "id": "fc_P",
+      "from_mm": [
+        865.0,
+        165.09999999999997
+      ],
+      "to_mm": [
+        865.0,
+        165.1
+      ]
+    },
+    {
+      "id": "ma_E1",
+      "from_mm": [
+        40.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        40.0,
+        220.0
+      ]
+    },
+    {
+      "id": "mb_E1",
+      "from_mm": [
+        165.09999999999997,
+        292.09999999999997
+      ],
+      "to_mm": [
+        165.0,
+        220.0
+      ]
+    },
+    {
+      "id": "qf_E1",
+      "from_mm": [
+        165.09999999999997,
+        237.09999999999997
+      ],
+      "to_mm": [
+        165.0,
+        165.0
+      ]
+    },
+    {
+      "id": "hf_E1",
+      "from_mm": [
+        165.09999999999997,
+        200.0
+      ],
+      "to_mm": [
+        165.0,
+        125.0
+      ]
+    },
+    {
+      "id": "fc_E1",
+      "from_mm": [
+        165.09999999999997,
+        165.09999999999997
+      ],
+      "to_mm": [
+        165.0,
+        90.0
+      ]
+    },
+    {
+      "id": "ma_E2",
+      "from_mm": [
+        215.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        215.0,
+        220.0
+      ]
+    },
+    {
+      "id": "mb_E2",
+      "from_mm": [
+        340.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        340.0,
+        220.0
+      ]
+    },
+    {
+      "id": "qf_E2",
+      "from_mm": [
+        340.0,
+        237.09999999999997
+      ],
+      "to_mm": [
+        340.0,
+        165.0
+      ]
+    },
+    {
+      "id": "hf_E2",
+      "from_mm": [
+        340.0,
+        200.0
+      ],
+      "to_mm": [
+        340.0,
+        125.0
+      ]
+    },
+    {
+      "id": "fc_E2",
+      "from_mm": [
+        340.0,
+        165.09999999999997
+      ],
+      "to_mm": [
+        340.0,
+        90.0
+      ]
+    },
+    {
+      "id": "ma_E3",
+      "from_mm": [
+        390.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        395.0,
+        230.0
+      ]
+    },
+    {
+      "id": "mb_E3",
+      "from_mm": [
+        515.0,
+        292.09999999999997
+      ],
+      "to_mm": [
+        495.0,
+        230.0
+      ]
+    },
+    {
+      "id": "qf_E3",
+      "from_mm": [
+        515.0,
+        237.09999999999997
+      ],
+      "to_mm": [
+        495.0,
+        175.0
+      ]
+    },
+    {
+      "id": "hf_E3",
+      "from_mm": [
+        515.0,
+        200.0
+      ],
+      "to_mm": [
+        495.0,
+        135.0
+      ]
+    },
+    {
+      "id": "fc_E3",
+      "from_mm": [
+        515.0,
+        165.09999999999997
+      ],
+      "to_mm": [
+        495.0,
+        90.0
+      ]
+    },
+    {
+      "id": "wm_fold",
+      "from_mm": [
+        350.0,
+        575.0
+      ],
+      "to_mm": [
+        370.0,
+        575.0
+      ]
+    },
+    {
+      "id": "mb_WM",
+      "from_mm": [
+        380.0,
+        450.0
+      ],
+      "to_mm": [
+        400.0,
+        450.0
+      ]
+    },
+    {
+      "id": "qf_WM",
+      "from_mm": [
+        345.0,
+        450.0
+      ],
+      "to_mm": [
+        325.0,
+        450.0
+      ]
+    },
+    {
+      "id": "fc_in",
+      "from_mm": null,
+      "to_mm": [
+        555.0,
+        225.0
+      ]
+    },
+    {
+      "id": "dp_feed",
+      "from_mm": null,
+      "to_mm": [
+        555.0,
+        535.0
+      ]
+    },
+    {
+      "id": "wm_prefold",
+      "from_mm": null,
+      "to_mm": [
+        350.0,
+        272.0
+      ]
+    }
+  ],
+  "core_length_comparison": {
+    "E1": {
+      "v5_mm": 293.099491087735,
+      "v6_mm": 222.20823972744842,
+      "saved_mm": 70.89125136028656,
+      "saved_percent": 24.186753479918643
+    },
+    "E2": {
+      "v5_mm": 293.099491087735,
+      "v6_mm": 221.58384558329607,
+      "saved_mm": 71.51564550443891,
+      "saved_percent": 24.399784946413217
+    },
+    "E3": {
+      "v5_mm": 293.099491087735,
+      "v6_mm": 220.85609555387083,
+      "saved_mm": 72.24339553386415,
+      "saved_percent": 24.64807948514628
+    },
+    "D": {
+      "v5_mm": 389.2246437737041,
+      "v6_mm": 346.9920214892697,
+      "saved_mm": 42.2326222844344,
+      "saved_percent": 10.850449209734137
+    },
+    "P": {
+      "v5_mm": 389.2246437737041,
+      "v6_mm": 301.0556654438957,
+      "saved_mm": 88.1689783298084,
+      "saved_percent": 22.652465546624022
+    }
+  },
+  "geometry_checks_passed": true,
+  "status": "draft, actual CAD and bench mode measurements remain required",
+  "limits": [
+    "All-air thin-lens Gaussian model, M2=1, nominal input-collimator EFL and user-reported MFD assumed at 397 nm.",
+    "AOM crystal propagation, principal-plane offsets, exact RF plugs, heat sink and mechanical CAD are not finalized.",
+    "Input FiberPort needs right-side and vertical access; output EIT cable bends intentionally continue beyond the front edge.",
+    "ELL15 package, selector apertures, zero/first-order separation and rescue coupling into the same fiber remain conditional.",
+    "Pedestal and fork allowances do not certify the full 1-inch-grid mounting-hole map or 3D assembly.",
+    "PMC-AFC/AFC compatibility with the FC/APC receptacle remains to be confirmed.",
+    "Six output cables have independent MFD requirements; input MFD 3.3 um is not assigned to them."
+  ]
+}

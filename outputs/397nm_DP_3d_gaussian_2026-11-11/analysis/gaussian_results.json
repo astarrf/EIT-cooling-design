@@ -1,0 +1,979 @@
+{
+  "model": "Surface-based paraxial Gaussian + affine chief rays, fixed component coordinates",
+  "wavelength_nm": 397,
+  "M_squared": 1,
+  "coordinate_height_mm": 49.8,
+  "diameter_convention": "intensity 1/e^2",
+  "lens_prescriptions": {
+    "focus": {
+      "part": "Edmund 11-675",
+      "R_mm": 68.85,
+      "t_mm": 1.5,
+      "n": 1.4704474332726676,
+      "diameter_mm": 12.7,
+      "clear_mm": 11.43,
+      "convex_first": true,
+      "provenance": "Reconstruction from official product specification; no vendor STEP acquired",
+      "efl_397_mm": 146.3500385601957
+    },
+    "D": {
+      "part": "Thorlabs LA4600-A",
+      "R_mm": 46.01,
+      "t_mm": 2.24,
+      "n": 1.4704474332726676,
+      "diameter_mm": 12.7,
+      "clear_mm": 11.43,
+      "convex_first": false,
+      "provenance": "Factory Zemax ctn017531-s03.zmx, lens reversed: plane toward AOM",
+      "efl_397_mm": 97.8005123334002
+    },
+    "P": {
+      "part": "Thorlabs LA4327-A",
+      "R_mm": 34.51,
+      "t_mm": 2.39,
+      "n": 1.4704474332726676,
+      "diameter_mm": 12.7,
+      "clear_mm": 11.43,
+      "convex_first": false,
+      "provenance": "Factory Zemax prescription, lens reversed: plane toward AOM",
+      "efl_397_mm": 73.3556983400487
+    }
+  },
+  "nominal": {
+    "D": {
+      "channel": "D",
+      "source_f_mm": 4.6,
+      "fiber_MFD_um": 3.3,
+      "fiber_to_collimator_H1_mm": 4.6,
+      "source_q_mm": [
+        -4.6,
+        982.1739449346766
+      ],
+      "AOM_forward_diameter_um": 104.04437596578842,
+      "waist_diameter_um": 101.41858592062069,
+      "waist_minus_AOM_mm": -4.660298087945193,
+      "waist_x_mm": 361.5276770362291,
+      "AOM_return_diameter_um": 109.73218685180997,
+      "forward_aperture_0p3mm_strip_fraction": 0.9999999919194855,
+      "coaxial_mode_overlap_at_fiber_lens": 0.8710652622036019,
+      "coaxial_overlap_fiber_fixed_f_distance": 0.8710652622035995,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9966790230893683,
+      "best_output_fiber_distance_from_H2_mm": 4.5826368666605655,
+      "output_fiber_waist_diameter_um": 3.4959819941189774,
+      "output_chief_offset_mm": 0.036946189496898145,
+      "output_chief_angle_mrad": 0.32271574136305886,
+      "first_order_separation_at_selector_mm": 1.2387801479496028,
+      "mirror_spot_offset_mm": 1.2266908776368222,
+      "RF_MHz": 115,
+      "frequency_offset_from_resonance_MHz": -10,
+      "marks": {
+        "focus_front": {
+          "s_mm": 413.8981146304676,
+          "q_real_mm": 409.2981146304676,
+          "q_imag_mm": 982.1739449346766,
+          "diameter_um": 763.336240310193,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "focus_back": {
+          "s_mm": 415.3981146304676,
+          "q_real_mm": -150.77767703622908,
+          "q_imag_mm": 20.348597263449527,
+          "diameter_um": 758.2973895380813,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_forward": {
+          "s_mm": 570.8360897546419,
+          "q_real_mm": 4.660298087945193,
+          "q_imag_mm": 20.348597263449527,
+          "diameter_um": 104.04437596578842,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "wave_forward_front": {
+          "s_mm": 629.8360897546419,
+          "q_real_mm": 63.66029808794519,
+          "q_imag_mm": 20.348597263449527,
+          "diameter_um": 333.10136811256996,
+          "ray_height_mm": 0.7401818181818182,
+          "ray_angle_mrad": 12.545454545454545
+        },
+        "cat_forward_front": {
+          "s_mm": 669.7160897546419,
+          "q_real_mm": 102.82234936999647,
+          "q_imag_mm": 20.348597263449527,
+          "diameter_um": 522.411553529011,
+          "ray_height_mm": 1.2314875524475524,
+          "ray_angle_mrad": 12.545454545454545
+        },
+        "selector_forward_front": {
+          "s_mm": 720.8360897546419,
+          "q_real_mm": -185.93872479283627,
+          "q_imag_mm": 425.9817441298067,
+          "diameter_um": 506.30885901329935,
+          "ray_height_mm": 1.2387801479496028,
+          "ray_angle_mrad": -0.24178540625561046
+        },
+        "selector_forward": {
+          "s_mm": 720.8360897546419,
+          "q_real_mm": -185.93872479283627,
+          "q_imag_mm": 425.9817441298067,
+          "diameter_um": 506.30885901329935,
+          "ray_height_mm": 1.2387801479496028,
+          "ray_angle_mrad": -0.24178540625561046
+        },
+        "mirror": {
+          "s_mm": 770.8360897546419,
+          "q_real_mm": -135.93872479283627,
+          "q_imag_mm": 425.9817441298067,
+          "diameter_um": 487.08463211155777,
+          "ray_height_mm": 1.2266908776368222,
+          "ray_angle_mrad": -0.24178540625561046
+        },
+        "selector_return_front": {
+          "s_mm": 820.8360897546419,
+          "q_real_mm": -85.93872479283627,
+          "q_imag_mm": 425.9817441298067,
+          "diameter_um": 473.37858980565187,
+          "ray_height_mm": 1.2146016073240415,
+          "ray_angle_mrad": -0.24178540625561046
+        },
+        "selector_return": {
+          "s_mm": 820.8360897546419,
+          "q_real_mm": -85.93872479283627,
+          "q_imag_mm": 425.9817441298067,
+          "diameter_um": 473.37858980565187,
+          "ray_height_mm": 1.2146016073240415,
+          "ray_angle_mrad": -0.24178540625561046
+        },
+        "cat_return_front": {
+          "s_mm": 869.7160897546419,
+          "q_real_mm": -37.05872479283627,
+          "q_imag_mm": 425.9817441298067,
+          "diameter_um": 465.78238080230676,
+          "ray_height_mm": 1.2027831366662673,
+          "ray_angle_mrad": -0.24178540625561046
+        },
+        "wave_return_front": {
+          "s_mm": 909.8360897546419,
+          "q_real_mm": -51.93617499468856,
+          "q_imag_mm": 20.408423482174626,
+          "diameter_um": 277.7127533304426,
+          "ray_height_mm": 0.7086605670761368,
+          "ray_angle_mrad": -12.540117060858819
+        },
+        "AOM_return_before_kick": {
+          "s_mm": 970.8360897546419,
+          "q_real_mm": 8.345876287362728,
+          "q_imag_mm": 20.408423482174626,
+          "diameter_um": 109.73218685180997,
+          "ray_height_mm": -0.04728341266948077,
+          "ray_angle_mrad": -12.540117060858819
+        },
+        "AOM_return": {
+          "s_mm": 970.8360897546419,
+          "q_real_mm": 8.345876287362728,
+          "q_imag_mm": 20.408423482174626,
+          "diameter_um": 109.73218685180997,
+          "ray_height_mm": -0.04728341266948077,
+          "ray_angle_mrad": 0.00533748459572575
+        },
+        "focus_return": {
+          "s_mm": 1127.7740648788163,
+          "q_real_mm": -668.4446446028633,
+          "q_imag_mm": 577.391323414472,
+          "diameter_um": 826.4524586813616,
+          "ray_height_mm": -0.04644832011606689,
+          "ray_angle_mrad": 0.32271574136305886
+        },
+        "fiber_input": {
+          "s_mm": 1386.18882103769,
+          "q_real_mm": -410.0298884439895,
+          "q_imag_mm": 577.391323414472,
+          "diameter_um": 662.602282850136,
+          "ray_height_mm": 0.036946189496898145,
+          "ray_angle_mrad": 0.32271574136305886
+        }
+      },
+      "ABCD_determinant": 1.0000000000000009
+    },
+    "P": {
+      "channel": "P",
+      "source_f_mm": 4.6,
+      "fiber_MFD_um": 3.3,
+      "fiber_to_collimator_H1_mm": 4.6,
+      "source_q_mm": [
+        -4.6,
+        982.1739449346766
+      ],
+      "AOM_forward_diameter_um": 100.04650669588588,
+      "waist_diameter_um": 96.95926107886926,
+      "waist_minus_AOM_mm": -4.730572836625669,
+      "waist_x_mm": 363.8048690471504,
+      "AOM_return_diameter_um": 107.46511129390069,
+      "forward_aperture_0p3mm_strip_fraction": 0.999999997992647,
+      "coaxial_mode_overlap_at_fiber_lens": 0.8122152757883242,
+      "coaxial_overlap_fiber_fixed_f_distance": 0.812215275788323,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992322572796595,
+      "best_output_fiber_distance_from_H2_mm": 4.57873499159245,
+      "output_fiber_waist_diameter_um": 3.392739588748419,
+      "output_chief_offset_mm": 0.0412264872242858,
+      "output_chief_angle_mrad": 0.3714225385975245,
+      "first_order_separation_at_selector_mm": 0.9696482201439521,
+      "mirror_spot_offset_mm": 0.9603922419224523,
+      "RF_MHz": 120,
+      "frequency_offset_from_resonance_MHz": 0,
+      "marks": {
+        "focus_front": {
+          "s_mm": 558.8981146304675,
+          "q_real_mm": 554.2981146304675,
+          "q_imag_mm": 982.1739449346766,
+          "diameter_um": 809.0673033196222,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "focus_back": {
+          "s_mm": 560.3981146304675,
+          "q_real_mm": -153.05486904715045,
+          "q_imag_mm": 18.598502130418897,
+          "diameter_um": 803.7878243984646,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "AOM_forward": {
+          "s_mm": 718.1835565142436,
+          "q_real_mm": 4.730572836625669,
+          "q_imag_mm": 18.598502130418897,
+          "diameter_um": 100.04650669588588,
+          "ray_height_mm": 0.0,
+          "ray_angle_mrad": 0.0
+        },
+        "cat_forward_front": {
+          "s_mm": 791.9885565142436,
+          "q_real_mm": 78.53557283662568,
+          "q_imag_mm": 18.598502130418897,
+          "diameter_um": 420.75235368409807,
+          "ray_height_mm": 0.9661745454545455,
+          "ray_angle_mrad": 13.09090909090909
+        },
+        "wave_forward_front": {
+          "s_mm": 817.1835565142435,
+          "q_real_mm": -143.91607265411383,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 412.3220417954792,
+          "ray_height_mm": 0.9790086247864124,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "selector_forward_front": {
+          "s_mm": 843.1835565142435,
+          "q_real_mm": -118.63402137206256,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 396.0557047898999,
+          "ray_height_mm": 0.9696482201439521,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "selector_forward": {
+          "s_mm": 843.1835565142435,
+          "q_real_mm": -118.63402137206256,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 396.0557047898999,
+          "ray_height_mm": 0.9696482201439521,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "mirror": {
+          "s_mm": 868.1835565142435,
+          "q_real_mm": -93.63402137206256,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 382.55413184191843,
+          "ray_height_mm": 0.9603922419224523,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "selector_return_front": {
+          "s_mm": 893.1835565142435,
+          "q_real_mm": -68.63402137206256,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 371.90244507074914,
+          "ray_height_mm": 0.9511362637009525,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "selector_return": {
+          "s_mm": 893.1835565142435,
+          "q_real_mm": -68.63402137206256,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 371.90244507074914,
+          "ray_height_mm": 0.9511362637009525,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "wave_return_front": {
+          "s_mm": 917.1835565142435,
+          "q_real_mm": -44.63402137206256,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 364.5905551696116,
+          "ray_height_mm": 0.9422505246083127,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "cat_return_front": {
+          "s_mm": 941.9885565142436,
+          "q_real_mm": -20.54697009001127,
+          "q_imag_mm": 255.16493686018055,
+          "diameter_um": 360.30001692683044,
+          "ray_height_mm": 0.9333325557248402,
+          "ray_angle_mrad": -0.3702391288599913
+        },
+        "AOM_return_before_kick": {
+          "s_mm": 1018.1835565142435,
+          "q_real_mm": 8.909734226931803,
+          "q_imag_mm": 18.57318867181743,
+          "diameter_um": 107.46511129390069,
+          "ray_height_mm": -0.05432392579369283,
+          "ray_angle_mrad": -13.09362090894026
+        },
+        "AOM_return": {
+          "s_mm": 1018.1835565142435,
+          "q_real_mm": 8.909734226931803,
+          "q_imag_mm": 18.57318867181743,
+          "diameter_um": 107.46511129390069,
+          "ray_height_mm": -0.05432392579369283,
+          "ray_angle_mrad": -0.0027118180311695717
+        },
+        "focus_return": {
+          "s_mm": 1177.4689983980197,
+          "q_real_mm": -717.334358085061,
+          "q_imag_mm": 496.3670835313318,
+          "diameter_um": 880.2916088501535,
+          "ray_height_mm": -0.054754577519303384,
+          "ray_angle_mrad": 0.3714225385975245
+        },
+        "fiber_input": {
+          "s_mm": 1435.8837545568936,
+          "q_real_mm": -458.9196019261872,
+          "q_imag_mm": 496.3670835313318,
+          "diameter_um": 682.1831343339555,
+          "ray_height_mm": 0.0412264872242858,
+          "ray_angle_mrad": 0.3714225385975245
+        }
+      },
+      "ABCD_determinant": 1.0000000000000007
+    }
+  },
+  "common_input_axial_focus_trial": {
+    "fiber_to_collimator_H1_mm": 4.593128071794938,
+    "change_from_nominal_um": -6.87192820506155,
+    "status": "Optical trial only; unknown FiberPort internal principal planes prevent a screw-position prescription",
+    "channels": {
+      "D": {
+        "channel": "D",
+        "source_f_mm": 4.6,
+        "fiber_MFD_um": 3.3,
+        "fiber_to_collimator_H1_mm": 4.593128071794938,
+        "source_q_mm": [
+          279.7541928921761,
+          891.4731704209831
+        ],
+        "AOM_forward_diameter_um": 93.97160170305678,
+        "waist_diameter_um": 93.91526743507632,
+        "waist_minus_AOM_mm": 0.6044635489089671,
+        "waist_x_mm": 366.7924386730832,
+        "AOM_return_diameter_um": 95.40815548741324,
+        "forward_aperture_0p3mm_strip_fraction": 0.9999999998284991,
+        "coaxial_mode_overlap_at_fiber_lens": 0.9817562852650733,
+        "coaxial_overlap_fiber_fixed_f_distance": 0.9180188473602227,
+        "coaxial_overlap_after_independent_axial_refocus": 0.9977920963567567,
+        "best_output_fiber_distance_from_H2_mm": 4.5878683953665735,
+        "output_fiber_waist_diameter_um": 3.1484161142249296,
+        "output_chief_offset_mm": 0.036946189496898145,
+        "output_chief_angle_mrad": 0.32271574136305886,
+        "first_order_separation_at_selector_mm": 1.2387801479496028,
+        "mirror_spot_offset_mm": 1.2266908776368222,
+        "RF_MHz": 115,
+        "frequency_offset_from_resonance_MHz": -10,
+        "marks": {
+          "focus_front": {
+            "s_mm": 413.8981146304676,
+            "q_real_mm": 693.6523075226437,
+            "q_imag_mm": 891.4731704209831,
+            "diameter_um": 850.5517409781772,
+            "ray_height_mm": 0.0,
+            "ray_angle_mrad": 0.0
+          },
+          "focus_back": {
+            "s_mm": 415.3981146304676,
+            "q_real_mm": -156.04243867308324,
+            "q_imag_mm": 17.44904946112517,
+            "diameter_um": 845.0951026449067,
+            "ray_height_mm": 0.0,
+            "ray_angle_mrad": 0.0
+          },
+          "AOM_forward": {
+            "s_mm": 570.8360897546419,
+            "q_real_mm": -0.6044635489089671,
+            "q_imag_mm": 17.44904946112517,
+            "diameter_um": 93.97160170305678,
+            "ray_height_mm": 0.0,
+            "ray_angle_mrad": 0.0
+          },
+          "wave_forward_front": {
+            "s_mm": 629.8360897546419,
+            "q_real_mm": 58.39553645109103,
+            "q_imag_mm": 17.44904946112517,
+            "diameter_um": 328.03114141962624,
+            "ray_height_mm": 0.7401818181818182,
+            "ray_angle_mrad": 12.545454545454545
+          },
+          "cat_forward_front": {
+            "s_mm": 669.7160897546419,
+            "q_real_mm": 97.55758773314231,
+            "q_imag_mm": 17.44904946112517,
+            "diameter_um": 533.4126797712347,
+            "ray_height_mm": 1.2314875524475524,
+            "ray_angle_mrad": 12.545454545454545
+          },
+          "selector_forward_front": {
+            "s_mm": 720.8360897546419,
+            "q_real_mm": -88.92966105841805,
+            "q_imag_mm": 545.2280750035585,
+            "diameter_um": 531.9131943388958,
+            "ray_height_mm": 1.2387801479496028,
+            "ray_angle_mrad": -0.24178540625561046
+          },
+          "selector_forward": {
+            "s_mm": 720.8360897546419,
+            "q_real_mm": -88.92966105841805,
+            "q_imag_mm": 545.2280750035585,
+            "diameter_um": 531.9131943388958,
+            "ray_height_mm": 1.2387801479496028,
+            "ray_angle_mrad": -0.24178540625561046
+          },
+          "mirror": {
+            "s_mm": 770.8360897546419,
+            "q_real_mm": -38.92966105841805,
+            "q_imag_mm": 545.2280750035585,
+            "diameter_um": 526.3124398035657,
+            "ray_height_mm": 1.2266908776368222,
+            "ray_angle_mrad": -0.24178540625561046
+          },
+          "selector_return_front": {
+            "s_mm": 820.8360897546419,
+            "q_real_mm": 11.070338941581952,
+            "q_imag_mm": 545.2280750035585,
+            "diameter_um": 525.0841625909413,
+            "ray_height_mm": 1.2146016073240415,
+            "ray_angle_mrad": -0.24178540625561046
+          },
+          "selector_return": {
+            "s_mm": 820.8360897546419,
+            "q_real_mm": 11.070338941581952,
+            "q_imag_mm": 545.2280750035585,
+            "diameter_um": 525.0841625909413,
+            "ray_height_mm": 1.2146016073240415,
+            "ray_angle_mrad": -0.24178540625561046
+          },
+          "cat_return_front": {
+            "s_mm": 869.7160897546419,
+            "q_real_mm": 59.95033894158195,
+            "q_imag_mm": 545.2280750035585,
+            "diameter_um": 528.1399113775693,
+            "ray_height_mm": 1.2027831366662673,
+            "ray_angle_mrad": -0.24178540625561046
+          },
+          "wave_return_front": {
+            "s_mm": 909.8360897546419,
+            "q_real_mm": -57.18515769960982,
+            "q_imag_mm": 17.458868878166633,
+            "diameter_um": 321.7195941203686,
+            "ray_height_mm": 0.7086605670761368,
+            "ray_angle_mrad": -12.540117060858819
+          },
+          "AOM_return_before_kick": {
+            "s_mm": 970.8360897546419,
+            "q_real_mm": 3.096893582441467,
+            "q_imag_mm": 17.458868878166633,
+            "diameter_um": 95.40815548741324,
+            "ray_height_mm": -0.04728341266948077,
+            "ray_angle_mrad": -12.540117060858819
+          },
+          "AOM_return": {
+            "s_mm": 970.8360897546419,
+            "q_real_mm": 3.096893582441467,
+            "q_imag_mm": 17.458868878166633,
+            "diameter_um": 95.40815548741324,
+            "ray_height_mm": -0.04728341266948077,
+            "ray_angle_mrad": 0.00533748459572575
+          },
+          "focus_return": {
+            "s_mm": 1127.7740648788163,
+            "q_real_mm": -736.5796821466157,
+            "q_imag_mm": 780.3709417369663,
+            "diameter_um": 863.6486554727254,
+            "ray_height_mm": -0.04644832011606689,
+            "ray_angle_mrad": 0.32271574136305886
+          },
+          "fiber_input": {
+            "s_mm": 1386.18882103769,
+            "q_real_mm": -478.1649259877419,
+            "q_imag_mm": 780.3709417369663,
+            "diameter_um": 736.5859280029619,
+            "ray_height_mm": 0.036946189496898145,
+            "ray_angle_mrad": 0.32271574136305886
+          }
+        },
+        "ABCD_determinant": 1.0000000000000009
+      },
+      "P": {
+        "channel": "P",
+        "source_f_mm": 4.6,
+        "fiber_MFD_um": 3.3,
+        "fiber_to_collimator_H1_mm": 4.593128071794938,
+        "source_q_mm": [
+          279.7541928921761,
+          891.4731704209831
+        ],
+        "AOM_forward_diameter_um": 87.16762449395235,
+        "waist_diameter_um": 87.03850278836354,
+        "waist_minus_AOM_mm": -0.8166615836697133,
+        "waist_x_mm": 367.7187803001064,
+        "AOM_return_diameter_um": 91.71030900180469,
+        "forward_aperture_0p3mm_strip_fraction": 0.9999999999941515,
+        "coaxial_mode_overlap_at_fiber_lens": 0.9231468900238101,
+        "coaxial_overlap_fiber_fixed_f_distance": 0.8266548525641552,
+        "coaxial_overlap_after_independent_axial_refocus": 0.9901453068354722,
+        "best_output_fiber_distance_from_H2_mm": 4.582568424318445,
+        "output_fiber_waist_diameter_um": 2.987161558547277,
+        "output_chief_offset_mm": 0.0412264872242858,
+        "output_chief_angle_mrad": 0.3714225385975245,
+        "first_order_separation_at_selector_mm": 0.9696482201439521,
+        "mirror_spot_offset_mm": 0.9603922419224523,
+        "RF_MHz": 120,
+        "frequency_offset_from_resonance_MHz": 0,
+        "marks": {
+          "focus_front": {
+            "s_mm": 558.8981146304675,
+            "q_real_mm": 838.6523075226436,
+            "q_imag_mm": 891.4731704209831,
+            "diameter_um": 921.6395079518984,
+            "ray_height_mm": 0.0,
+            "ray_angle_mrad": 0.0
+          },
+          "focus_back": {
+            "s_mm": 560.3981146304675,
+            "q_real_mm": -156.9687803001064,
+            "q_imag_mm": 14.98725850486827,
+            "diameter_um": 915.7419389798634,
+            "ray_height_mm": 0.0,
+            "ray_angle_mrad": 0.0
+          },
+          "AOM_forward": {
+            "s_mm": 718.1835565142436,
+            "q_real_mm": 0.8166615836697133,
+            "q_imag_mm": 14.98725850486827,
+            "diameter_um": 87.16762449395235,
+            "ray_height_mm": 0.0,
+            "ray_angle_mrad": 0.0
+          },
+          "cat_forward_front": {
+            "s_mm": 791.9885565142436,
+            "q_real_mm": 74.62166158366972,
+            "q_imag_mm": 14.98725850486827,
+            "diameter_um": 442.0194336028149,
+            "ray_height_mm": 0.9661745454545455,
+            "ray_angle_mrad": 13.09090909090909
+          },
+          "wave_forward_front": {
+            "s_mm": 817.1835565142435,
+            "q_real_mm": -117.33116592805436,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 441.67600426858445,
+            "ray_height_mm": 0.9790086247864124,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "selector_forward_front": {
+            "s_mm": 843.1835565142435,
+            "q_real_mm": -92.04911464600308,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 432.8369294562566,
+            "ray_height_mm": 0.9696482201439521,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "selector_forward": {
+            "s_mm": 843.1835565142435,
+            "q_real_mm": -92.04911464600308,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 432.8369294562566,
+            "ray_height_mm": 0.9696482201439521,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "mirror": {
+            "s_mm": 868.1835565142435,
+            "q_real_mm": -67.04911464600308,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 426.07482665276683,
+            "ray_height_mm": 0.9603922419224523,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "selector_return_front": {
+            "s_mm": 893.1835565142435,
+            "q_real_mm": -42.049114646003076,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 421.3751432410076,
+            "ray_height_mm": 0.9511362637009525,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "selector_return": {
+            "s_mm": 893.1835565142435,
+            "q_real_mm": -42.049114646003076,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 421.3751432410076,
+            "ray_height_mm": 0.9511362637009525,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "wave_return_front": {
+            "s_mm": 917.1835565142435,
+            "q_real_mm": -18.049114646003076,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 418.86849932535,
+            "ray_height_mm": 0.9422505246083127,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "cat_return_front": {
+            "s_mm": 941.9885565142436,
+            "q_real_mm": 6.037936636048212,
+            "q_imag_mm": 346.1590291242068,
+            "diameter_um": 418.3638982444376,
+            "ray_height_mm": 0.9333325557248402,
+            "ray_angle_mrad": -0.3702391288599913
+          },
+          "AOM_return_before_kick": {
+            "s_mm": 1018.1835565142435,
+            "q_real_mm": 4.987550118333729,
+            "q_imag_mm": 14.978575211889959,
+            "diameter_um": 91.71030900180469,
+            "ray_height_mm": -0.05432392579369283,
+            "ray_angle_mrad": -13.09362090894026
+          },
+          "AOM_return": {
+            "s_mm": 1018.1835565142435,
+            "q_real_mm": 4.987550118333729,
+            "q_imag_mm": 14.978575211889959,
+            "diameter_um": 91.71030900180469,
+            "ray_height_mm": -0.05432392579369283,
+            "ray_angle_mrad": -0.0027118180311695717
+          },
+          "focus_return": {
+            "s_mm": 1177.4689983980197,
+            "q_real_mm": -853.1009805398871,
+            "q_imag_mm": 606.8962403893128,
+            "diameter_um": 955.4743565156399,
+            "ray_height_mm": -0.054754577519303384,
+            "ray_angle_mrad": 0.3714225385975245
+          },
+          "fiber_input": {
+            "s_mm": 1435.8837545568936,
+            "q_real_mm": -594.6862243810133,
+            "q_imag_mm": 606.8962403893128,
+            "diameter_um": 775.4505248749664,
+            "ray_height_mm": 0.0412264872242858,
+            "ray_angle_mrad": 0.3714225385975245
+          }
+        },
+        "ABCD_determinant": 1.0000000000000007
+      }
+    }
+  },
+  "sensitivities": [
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 99.27156307426746,
+      "waist_minus_AOM_mm": -6.306565004977784,
+      "AOM_return_diameter_um": 107.99246435033076,
+      "coaxial_overlap_after_independent_axial_refocus": 0.993655269255681
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 98.24169230441044,
+      "waist_minus_AOM_mm": -6.9211514706462935,
+      "AOM_return_diameter_um": 109.5290698440289,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9957945845303596
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.3,
+      "channel": "D",
+      "AOM_forward_diameter_um": 104.04437596578842,
+      "waist_minus_AOM_mm": -4.660298087945193,
+      "AOM_return_diameter_um": 109.73218685180997,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9966790230893683
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.3,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.04650669588588,
+      "waist_minus_AOM_mm": -4.730572836625669,
+      "AOM_return_diameter_um": 107.46511129390069,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992322572796595
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.6,
+      "channel": "D",
+      "AOM_forward_diameter_um": 109.79288673343541,
+      "waist_minus_AOM_mm": -2.6014239511517587,
+      "AOM_return_diameter_um": 113.0022650236233,
+      "coaxial_overlap_after_independent_axial_refocus": 0.999098142762489
+    },
+    {
+      "varied": "fiber_MFD_um",
+      "value": 3.6,
+      "channel": "P",
+      "AOM_forward_diameter_um": 103.21813067018513,
+      "waist_minus_AOM_mm": -2.1461724181216653,
+      "AOM_return_diameter_um": 107.27320268363366,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9997005135626491
+    },
+    {
+      "varied": "collimator_EFL_mm",
+      "value": 4.508,
+      "channel": "D",
+      "AOM_forward_diameter_um": 105.25814778595701,
+      "waist_minus_AOM_mm": -4.233087205709666,
+      "AOM_return_diameter_um": 110.34454983579145,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9972993578009665
+    },
+    {
+      "varied": "collimator_EFL_mm",
+      "value": 4.508,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.64988671896968,
+      "waist_minus_AOM_mm": -4.181566459856981,
+      "AOM_return_diameter_um": 107.27080146603029,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9996641886521827
+    },
+    {
+      "varied": "collimator_EFL_mm",
+      "value": 4.6,
+      "channel": "D",
+      "AOM_forward_diameter_um": 104.04437596578842,
+      "waist_minus_AOM_mm": -4.660298087945193,
+      "AOM_return_diameter_um": 109.73218685180997,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9966790230893683
+    },
+    {
+      "varied": "collimator_EFL_mm",
+      "value": 4.6,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.04650669588588,
+      "waist_minus_AOM_mm": -4.730572836625669,
+      "AOM_return_diameter_um": 107.46511129390069,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992322572796595
+    },
+    {
+      "varied": "collimator_EFL_mm",
+      "value": 4.692,
+      "channel": "D",
+      "AOM_forward_diameter_um": 102.92387670429385,
+      "waist_minus_AOM_mm": -5.0509533374370505,
+      "AOM_return_diameter_um": 109.2157143232708,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9960575343910282
+    },
+    {
+      "varied": "collimator_EFL_mm",
+      "value": 4.692,
+      "channel": "P",
+      "AOM_forward_diameter_um": 99.53097133432021,
+      "waist_minus_AOM_mm": -5.239169940981242,
+      "AOM_return_diameter_um": 107.73989664000287,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9986798458175811
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 0.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 104.04437596578842,
+      "waist_minus_AOM_mm": -4.660298087945193,
+      "AOM_return_diameter_um": 109.73218685180997,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9966790230893683
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 0.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.04650669588588,
+      "waist_minus_AOM_mm": -4.730572836625669,
+      "AOM_return_diameter_um": 107.46511129390069,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992322572796595
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 2.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 103.04630819668657,
+      "waist_minus_AOM_mm": -3.6602980879451934,
+      "AOM_return_diameter_um": 104.94676745172387,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9987324797428934
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 2.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 98.89056452219137,
+      "waist_minus_AOM_mm": -3.7305728366256687,
+      "AOM_return_diameter_um": 101.70014252038565,
+      "coaxial_overlap_after_independent_axial_refocus": 0.999964867338053
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 5.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 101.98852361753217,
+      "waist_minus_AOM_mm": -2.1602980879451934,
+      "AOM_return_diameter_um": 101.53858299116636,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9999886789014455
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 5.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 97.65409790264647,
+      "waist_minus_AOM_mm": -2.2305728366256687,
+      "AOM_return_diameter_um": 97.22162309039925,
+      "coaxial_overlap_after_independent_axial_refocus": 0.999329999334225
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 10.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 101.43271729263648,
+      "waist_minus_AOM_mm": 0.3397019120548066,
+      "AOM_return_diameter_um": 106.64531030512082,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9976755734767941
+    },
+    {
+      "varied": "AOM_equivalent_air_reduction_mm",
+      "value": 10.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 96.96943441368768,
+      "waist_minus_AOM_mm": 0.26942716337433126,
+      "AOM_return_diameter_um": 102.04548961464869,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9941298159315611
+    },
+    {
+      "varied": "waveplate_thickness_mm",
+      "value": 0.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 103.95006172488071,
+      "waist_minus_AOM_mm": -4.621710638285123,
+      "AOM_return_diameter_um": 112.52548245191575,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9956217968214864
+    },
+    {
+      "varied": "waveplate_thickness_mm",
+      "value": 0.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 99.94127461691733,
+      "waist_minus_AOM_mm": -4.701865725638754,
+      "AOM_return_diameter_um": 107.29119882686591,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9991271461603407
+    },
+    {
+      "varied": "waveplate_thickness_mm",
+      "value": 2.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 104.04437596578842,
+      "waist_minus_AOM_mm": -4.660298087945193,
+      "AOM_return_diameter_um": 109.73218685180997,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9966790230893683
+    },
+    {
+      "varied": "waveplate_thickness_mm",
+      "value": 2.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.04650669588588,
+      "waist_minus_AOM_mm": -4.730572836625669,
+      "AOM_return_diameter_um": 107.46511129390069,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992322572796595
+    },
+    {
+      "varied": "waveplate_thickness_mm",
+      "value": 4.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 104.13871415476862,
+      "waist_minus_AOM_mm": -4.699019132459227,
+      "AOM_return_diameter_um": 107.32347399634679,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9975642360752527
+    },
+    {
+      "varied": "waveplate_thickness_mm",
+      "value": 4.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.1518008758658,
+      "waist_minus_AOM_mm": -4.759432752251058,
+      "AOM_return_diameter_um": 107.63930901863678,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9993337446528953
+    },
+    {
+      "varied": "PBS_side_mm",
+      "value": 10.0,
+      "channel": "D",
+      "AOM_forward_diameter_um": 103.92151460385456,
+      "waist_minus_AOM_mm": -4.6100554514509895,
+      "AOM_return_diameter_um": 109.5808571678576,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9967040917695013
+    },
+    {
+      "varied": "PBS_side_mm",
+      "value": 10.0,
+      "channel": "P",
+      "AOM_forward_diameter_um": 99.9094298700071,
+      "waist_minus_AOM_mm": -4.693205320943605,
+      "AOM_return_diameter_um": 107.3126267646696,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992465256256343
+    },
+    {
+      "varied": "PBS_side_mm",
+      "value": 12.7,
+      "channel": "D",
+      "AOM_forward_diameter_um": 104.04437596578842,
+      "waist_minus_AOM_mm": -4.660298087945193,
+      "AOM_return_diameter_um": 109.73218685180997,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9966790230893683
+    },
+    {
+      "varied": "PBS_side_mm",
+      "value": 12.7,
+      "channel": "P",
+      "AOM_forward_diameter_um": 100.04650669588588,
+      "waist_minus_AOM_mm": -4.730572836625669,
+      "AOM_return_diameter_um": 107.46511129390069,
+      "coaxial_overlap_after_independent_axial_refocus": 0.9992322572796595
+    }
+  ],
+  "verification": {
+    "source_q_closed_form_error_mm": 0.0,
+    "lens_determinants": {
+      "focus": 1.0,
+      "D": 1.0,
+      "P": 1.0
+    },
+    "overlap_invariance_error": 0.0,
+    "max_chain_determinant_error": 8.881784197001252e-16,
+    "baseline_sha256": "c37de5da2c733e134ae3c55230d8e04c8d9e6496cf3784e1913d85a344fc783d"
+  },
+  "assumptions": [
+    "Common input fiber MFD=3.3 um is user-reported; wavelength-specific cable specification unverified.",
+    "PAF2A-5A uses its 4.6 mm catalog EFL as a black box at 397 nm; internal H-LAK54 prescription and principal planes unavailable. +/-2% is a sensitivity, not a vendor tolerance.",
+    "Input collimator optical reference remains at (300,345,49.8) mm; laser and launch coupler are upstream/outside this board in this derivative.",
+    "PBS are assumed 12.7 mm, n=1.530 and waveplate substrates 2 mm, n=1.56. Exact 397 nm parts are not selected. No extinction or throughput claim.",
+    "WM sampler is zero-thickness; its oblique-plate astigmatism is omitted pending selection.",
+    "No Brimrose internal crystal prescription; nominal AOM is a zero-thickness angular/frequency plane. 0-10 mm equivalent air-path reduction is an explicit sensitivity.",
+    "AOM deflection scales the supplied 12 mrad at 110 MHz linearly to 115/120 MHz. No diffraction efficiency calculation or guaranteed RF tuning range.",
+    "Flat mirrors keep their baseline reference surfaces; their tilt is zero in the nominal trace. Mirror rotations can be aligned later without changing their centers.",
+    "Forward focus lens convex face faces input. Cat lens plane face faces AOM; lens center-thickness midpoints equal baseline positions.",
+    "Output MFD is provisionally also 3.3 um; overlap numbers are coaxial mode-overlap ceilings, excluding chief-ray misalignment, polarization, clipping and losses.",
+    "ABCD is paraxial and circular; STEP meshes are not used as a finite-element electromagnetic model. Aberration, M2, thermal lensing, coherence, acoustic field, coating phase and manufacturing errors omitted."
+  ]
+}

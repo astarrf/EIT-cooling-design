@@ -1,0 +1,2272 @@
+{
+  "version": "2.0",
+  "items": [
+    {
+      "x_mm": 305.0,
+      "y_mm": 40.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "P FIBER",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "beam_block",
+          "name": "P FIBER"
+        }
+      ],
+      "category": "Pumping",
+      "notes": "397 nm PM; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+      "item_uuid": "3909265d-aa9a-5194-9548-ede91457fd65",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 245.0,
+      "y_mm": 40.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "Q-P-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "Q-P-OUT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 90,
+          "fast_axis_deg": 0,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "79468d94-7d01-55bc-8aaa-d7ada87b160d",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 205.0,
+      "y_mm": 40.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-P-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "H-P-OUT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 45,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "6b716ce1-f04d-54b5-bc5d-5a05c3aae8fb",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 155.0,
+      "y_mm": 40.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "M-P-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "mirror",
+          "name": "M-P-OUT",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "77ca8ebc-07c3-5f9a-a78e-51cb9da5a6ce",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 518.5354418837761,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "RET-P",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "mirror",
+          "name": "RET-P",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "914fab63-c398-538e-a1fc-72ad60ca5e85",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 493.5354418837761,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "SEL-P",
+      "image_path": "D:/vscodeWorkSet/PythonWorkSet/EIT Design/layouts/397nm_DP_optiverse_v1/assets/selector.png",
+      "reference_line_mm": null,
+      "interfaces": [],
+      "category": "Pumping",
+      "notes": "Order selector planning envelope only. ELL15 50 x 50 mm provisional reserve carried from v6; rescue 0/0 to same fiber unverified. No aperture/order separation simulated.",
+      "item_uuid": "b5475e66-830e-55fa-866f-986697b6afa5",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 468.5354418837761,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "Q-P",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "Q-P",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 90,
+          "fast_axis_deg": 45,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "D QWP moved before cat lens to free space for ELL15. It stays downstream of AOM and is traversed twice.",
+      "item_uuid": "265256b4-4c39-531a-9829-31e8a2ef026f",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 443.5354418837761,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "CAT-P",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "lens",
+          "name": "CAT-P",
+          "efl_mm": 75.0,
+          "clear_aperture_mm": 11.0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "Ideal design EFL at 397 nm; actual half-inch lens and principal planes TBD.",
+      "item_uuid": "578a5611-4779-59b3-a454-e6e9dcbd34af",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 368.5354418837761,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 24.51,
+      "mm_per_pixel": 0.1,
+      "name": "AOM-P",
+      "image_path": "D:/vscodeWorkSet/PythonWorkSet/EIT Design/layouts/397nm_DP_optiverse_v1/assets/aom_body.png",
+      "reference_line_mm": null,
+      "interfaces": [],
+      "category": "Pumping",
+      "notes": "Brimrose TEM-110-25-397. 80 x 70 mm provisional reservation includes riser, front/rear clamp concept and connector access; travel and hole pattern TBD. AOM optical axis is only a reference marker; no diffraction or frequency shift simulated.",
+      "item_uuid": "09efe8ce-6639-53e7-bf6a-0f4d22a53857",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 210.0,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "L-P",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "lens",
+          "name": "L-P",
+          "efl_mm": 150.0,
+          "clear_aperture_mm": 11.0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "12.7 mm optic priority. EFL=150 mm at 397 nm is an ideal planning assumption, not a selected vendor part.",
+      "item_uuid": "b449b5bf-499c-5a56-a1d5-15b6c463736c",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 155.0,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "PBS-P",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": -4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": 4.490128060534576,
+          "element_type": "beam_splitter",
+          "name": "PBS-P",
+          "split_T": 50.0,
+          "split_R": 50.0,
+          "is_polarizing": true,
+          "pbs_transmission_axis_deg": 0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "a6aa500d-7fa4-5577-b4bd-fea4a313a9d1",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 120.0,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-P",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "H-P",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 0,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "2e9fca62-abcb-5179-84cd-aef3899c0e76",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 305.0,
+      "y_mm": 185.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "D FIBER",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "beam_block",
+          "name": "D FIBER"
+        }
+      ],
+      "category": "Doppler",
+      "notes": "397 nm fiber; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+      "item_uuid": "07ec89a5-7fa3-51c4-9b29-f97931966d1d",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 245.0,
+      "y_mm": 185.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "Q-D-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "Q-D-OUT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 90,
+          "fast_axis_deg": 0,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "",
+      "item_uuid": "41830e36-3ae4-53d2-9ea7-b07dce0dd233",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 205.0,
+      "y_mm": 185.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-D-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "H-D-OUT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 45,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "",
+      "item_uuid": "79268a32-f3a3-58ca-a443-77adc73bbfa8",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 155.0,
+      "y_mm": 185.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "M-D-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "mirror",
+          "name": "M-D-OUT",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Doppler",
+      "notes": "",
+      "item_uuid": "d4b6492b-6f74-5fb1-b492-5c50ae20e73f",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 566.1879751241743,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "RET-D",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "mirror",
+          "name": "RET-D",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Doppler",
+      "notes": "",
+      "item_uuid": "a75f1924-dc87-55d2-ab10-1f036daf3e2d",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 516.1879751241743,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "ELL15",
+      "image_path": "D:/vscodeWorkSet/PythonWorkSet/EIT Design/layouts/397nm_DP_optiverse_v1/assets/selector.png",
+      "reference_line_mm": null,
+      "interfaces": [],
+      "category": "Doppler",
+      "notes": "Order selector planning envelope only. ELL15 50 x 50 mm provisional reserve carried from v6; rescue 0/0 to same fiber unverified. No aperture/order separation simulated.",
+      "item_uuid": "e9ebd6cc-d803-56c2-aee2-5c6ecdda2327",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 426.1879751241743,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "Q-D",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "Q-D",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 90,
+          "fast_axis_deg": 45,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "D QWP moved before cat lens to free space for ELL15. It stays downstream of AOM and is traversed twice.",
+      "item_uuid": "08144093-882f-5a21-a04f-5a3e2b1bbdc0",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 466.1879751241743,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "CAT-D",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "lens",
+          "name": "CAT-D",
+          "efl_mm": 100.0,
+          "clear_aperture_mm": 11.0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "Ideal design EFL at 397 nm; actual half-inch lens and principal planes TBD.",
+      "item_uuid": "f25f0489-61c9-5344-91ba-69539614f622",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 366.1879751241743,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 24.51,
+      "mm_per_pixel": 0.1,
+      "name": "AOM-D",
+      "image_path": "D:/vscodeWorkSet/PythonWorkSet/EIT Design/layouts/397nm_DP_optiverse_v1/assets/aom_body.png",
+      "reference_line_mm": null,
+      "interfaces": [],
+      "category": "Doppler",
+      "notes": "Brimrose TEM-110-25-397. 80 x 70 mm provisional reservation includes riser, front/rear clamp concept and connector access; travel and hole pattern TBD. AOM optical axis is only a reference marker; no diffraction or frequency shift simulated.",
+      "item_uuid": "dcfcc90b-8bee-5308-a673-f4a4a10cb98e",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 210.0,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "L-D",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "lens",
+          "name": "L-D",
+          "efl_mm": 150.0,
+          "clear_aperture_mm": 11.0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "12.7 mm optic priority. EFL=150 mm at 397 nm is an ideal planning assumption, not a selected vendor part.",
+      "item_uuid": "6c71aea0-f56a-532b-9bd5-a11af8b7c5ad",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 155.0,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "PBS-D",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": -4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": 4.490128060534576,
+          "element_type": "beam_splitter",
+          "name": "PBS-D",
+          "split_T": 50.0,
+          "split_R": 50.0,
+          "is_polarizing": true,
+          "pbs_transmission_axis_deg": 0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "",
+      "item_uuid": "f092921e-de89-5bca-9724-7079e18ff5ac",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 120.0,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-D",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "H-D",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 45,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Doppler",
+      "notes": "",
+      "item_uuid": "f45498ad-0fe1-53e7-9296-9d5590d9a0c6",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 360.0,
+      "y_mm": 425.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "WM OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "beam_block",
+          "name": "WM OUT"
+        }
+      ],
+      "category": "Wavemeter",
+      "notes": "397 nm fiber; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+      "item_uuid": "be2c7192-c9c1-5937-ad7b-ec5a3921468e",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 265.0,
+      "y_mm": 425.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "M-WM",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": -4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": 4.490128060534576,
+          "element_type": "mirror",
+          "name": "M-WM",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Wavemeter",
+      "notes": "",
+      "item_uuid": "06ca13f0-74da-5c28-89f3-91aa908a594a",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 60.0,
+      "y_mm": 425.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "EIT PM OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "beam_block",
+          "name": "EIT PM OUT"
+        }
+      ],
+      "category": "EIT link",
+      "notes": "397 nm PM; planning port, terminates rays only; no coupling efficiency model. PAF2A-5A + CP08FP envelope candidate; actual matching lens TBD.",
+      "item_uuid": "b018f758-3f3c-59d2-be48-15ae8e01470f",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 110.0,
+      "y_mm": 425.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "Q-EIT-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "Q-EIT-OUT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 90,
+          "fast_axis_deg": 0,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "EIT link",
+      "notes": "",
+      "item_uuid": "f5adeb94-8077-5e4d-8181-a44fbc1c2fc4",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 145.0,
+      "y_mm": 425.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-EIT-OUT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "H-EIT-OUT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 45,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "EIT link",
+      "notes": "",
+      "item_uuid": "71677af4-42a6-530a-8498-afc321c7d787",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 190.0,
+      "y_mm": 425.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "M-EIT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "mirror",
+          "name": "M-EIT",
+          "reflectivity": 100
+        }
+      ],
+      "category": "EIT link",
+      "notes": "",
+      "item_uuid": "c06a6678-ecef-506d-a474-05c5ccd86d69",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 90.0,
+      "y_mm": 100.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "M-P-IN",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "mirror",
+          "name": "M-P-IN",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Pumping",
+      "notes": "",
+      "item_uuid": "612ef518-0e61-5624-aa66-5b5e39d6ab6c",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 90.0,
+      "y_mm": 245.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "PBS-DP",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "beam_splitter",
+          "name": "PBS-DP",
+          "split_T": 50.0,
+          "split_R": 50.0,
+          "is_polarizing": true,
+          "pbs_transmission_axis_deg": 0
+        }
+      ],
+      "category": "Input and splitting",
+      "notes": "",
+      "item_uuid": "64865c6f-6f20-5da9-9178-69554abb7f1d",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 90.0,
+      "y_mm": 300.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-DP",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -6.35,
+          "y1_mm": 0,
+          "x2_mm": 6.35,
+          "y2_mm": 0,
+          "element_type": "polarizing_interface",
+          "name": "H-DP",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 22.5,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Input and splitting",
+      "notes": "",
+      "item_uuid": "55b92e69-a337-5d6e-b453-3fb3524a8817",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 90.0,
+      "y_mm": 345.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "M-IN",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": -4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": 4.490128060534576,
+          "element_type": "mirror",
+          "name": "M-IN",
+          "reflectivity": 100
+        }
+      ],
+      "category": "Input and splitting",
+      "notes": "",
+      "item_uuid": "0a29578c-f2ec-588e-8b1a-19898c806237",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 190.0,
+      "y_mm": 345.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "PBS-EIT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "beam_splitter",
+          "name": "PBS-EIT",
+          "split_T": 50.0,
+          "split_R": 50.0,
+          "is_polarizing": true,
+          "pbs_transmission_axis_deg": 0
+        }
+      ],
+      "category": "Input and splitting",
+      "notes": "",
+      "item_uuid": "1d356430-b068-5c29-a84e-430249814819",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 230.0,
+      "y_mm": 345.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "H-EIT",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": 0,
+          "y1_mm": -6.35,
+          "x2_mm": 0,
+          "y2_mm": 6.35,
+          "element_type": "polarizing_interface",
+          "name": "H-EIT",
+          "polarizer_subtype": "waveplate",
+          "phase_shift_deg": 180,
+          "fast_axis_deg": 22.5,
+          "transmission_axis_deg": 0.0,
+          "extinction_ratio_db": 40.0,
+          "rotation_angle_deg": 45.0
+        }
+      ],
+      "category": "Input and splitting",
+      "notes": "",
+      "item_uuid": "698446c5-47fb-5cab-af35-b3c52a47e211",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 265.0,
+      "y_mm": 345.0,
+      "angle_deg": 0.0,
+      "object_height_mm": 12.7,
+      "mm_per_pixel": 0.1,
+      "name": "WM-PICK",
+      "image_path": null,
+      "reference_line_mm": null,
+      "interfaces": [
+        {
+          "x1_mm": -4.490128060534576,
+          "y1_mm": 4.490128060534576,
+          "x2_mm": 4.490128060534576,
+          "y2_mm": -4.490128060534576,
+          "element_type": "beam_splitter",
+          "name": "WM-PICK",
+          "split_T": 97,
+          "split_R": 3,
+          "is_polarizing": false,
+          "pbs_transmission_axis_deg": 0.0
+        }
+      ],
+      "category": "Input and splitting",
+      "notes": "3% is a visualization assumption, not a selected splitter or actual power requirement. Optiverse drops beams below its internal 2% splitter cutoff.",
+      "item_uuid": "279f93c3-9ff9-52f9-9466-d281cd7ca461",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "component"
+    },
+    {
+      "x_mm": 300.0,
+      "y_mm": 345.0,
+      "angle_deg": 180.0,
+      "name": "397 nm assumed Gaussian input",
+      "size_mm": 0.7,
+      "n_rays": 1,
+      "ray_length_mm": 2500,
+      "spread_deg": 0.0,
+      "color_hex": "#7548ce",
+      "wavelength_nm": 397,
+      "polarization_type": "horizontal",
+      "polarization_angle_deg": 0.0,
+      "custom_jones_ex_real": 1.0,
+      "custom_jones_ex_imag": 0.0,
+      "custom_jones_ey_real": 0.0,
+      "custom_jones_ey_imag": 0.0,
+      "use_custom_jones": false,
+      "source_type": "gaussian",
+      "beam_waist_mm": 0.35,
+      "item_uuid": "60c2396d-cd8a-5fec-a949-305bd7d455af",
+      "locked": false,
+      "z_value": 0.0,
+      "_type": "source"
+    }
+  ],
+  "rulers": [],
+  "texts": [
+    {
+      "type": "text",
+      "text": "AOM waist 99.2 um diameter (assumed input)",
+      "x": 385.0,
+      "y": 35.0,
+      "color": "#26384d",
+      "point_size": 4.4,
+      "item_uuid": "4632c4cc-643b-5b1f-9de7-b8384901559f",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "PUMPING  /  RF 120 MHz*",
+      "x": 385.0,
+      "y": 50.0,
+      "color": "#26384d",
+      "point_size": 6.0,
+      "item_uuid": "d8eb615f-f847-5f1c-9697-9d571587b4f9",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "P FIBER",
+      "x": 295.0,
+      "y": 15.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "99554427-e622-5d08-a6d2-31348eb35eed",
+      "z_value": 100.0,
+      "owner_uuid": "3909265d-aa9a-5194-9548-ede91457fd65",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -25.0
+    },
+    {
+      "type": "text",
+      "text": "Q",
+      "x": 235.0,
+      "y": 24.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "31bb8e05-ca3d-5516-8b7a-a65a47398120",
+      "z_value": 100.0,
+      "owner_uuid": "79468d94-7d01-55bc-8aaa-d7ada87b160d",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "H",
+      "x": 195.0,
+      "y": 24.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "c3a5e6b6-3efc-5376-80f3-b80707e5cf2e",
+      "z_value": 100.0,
+      "owner_uuid": "6b716ce1-f04d-54b5-bc5d-5a05c3aae8fb",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "M-P-OUT",
+      "x": 145.0,
+      "y": 24.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "30a04dd6-0b85-5d2f-86f5-fa116955ffc0",
+      "z_value": 100.0,
+      "owner_uuid": "77ca8ebc-07c3-5f9a-a78e-51cb9da5a6ce",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "RET-P",
+      "x": 508.5354418837761,
+      "y": 82.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "f3c5c9f0-b95b-5285-b2cd-453097fa70eb",
+      "z_value": 100.0,
+      "owner_uuid": "914fab63-c398-538e-a1fc-72ad60ca5e85",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -18.0
+    },
+    {
+      "type": "text",
+      "text": "SEL-P",
+      "x": 483.5354418837761,
+      "y": 122.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "873272dc-e883-533e-bdc4-08943ab4c4a2",
+      "z_value": 100.0,
+      "owner_uuid": "b5475e66-830e-55fa-866f-986697b6afa5",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "Q-P",
+      "x": 458.5354418837761,
+      "y": 82.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "97d46d08-37eb-5fd7-841c-6c0ecb226f27",
+      "z_value": 100.0,
+      "owner_uuid": "265256b4-4c39-531a-9829-31e8a2ef026f",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -18.0
+    },
+    {
+      "type": "text",
+      "text": "CAT-P 75",
+      "x": 433.5354418837761,
+      "y": 122.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "96039562-55b1-51be-8b56-fa3ce45eb515",
+      "z_value": 100.0,
+      "owner_uuid": "578a5611-4779-59b3-a454-e6e9dcbd34af",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "H stack ~34.2 mm*",
+      "x": 333.5354418837761,
+      "y": 62.0,
+      "color": "#26384d",
+      "point_size": 4.2,
+      "item_uuid": "856221ad-390c-5797-ab3f-c6f66d29952e",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "P TEM-110",
+      "x": 358.5354418837761,
+      "y": 149.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "67b54d30-8d45-5586-916f-304f8f1ca3e3",
+      "z_value": 100.0,
+      "owner_uuid": "09efe8ce-6639-53e7-bf6a-0f4d22a53857",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 49.0
+    },
+    {
+      "type": "text",
+      "text": "L-P 150",
+      "x": 200.0,
+      "y": 122.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "8ef3bf22-0b59-5666-8356-16260bb5f1ac",
+      "z_value": 100.0,
+      "owner_uuid": "b449b5bf-499c-5a56-a1d5-15b6c463736c",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "PBS-P",
+      "x": 145.0,
+      "y": 120.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "4a89147e-1703-5c5c-8740-2ff257d544d9",
+      "z_value": 100.0,
+      "owner_uuid": "a6aa500d-7fa4-5577-b4bd-fea4a313a9d1",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 20.0
+    },
+    {
+      "type": "text",
+      "text": "H-P",
+      "x": 110.0,
+      "y": 120.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "a483d682-f4ee-5258-b65d-17d51ce9b391",
+      "z_value": 100.0,
+      "owner_uuid": "2e9fca62-abcb-5179-84cd-aef3899c0e76",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 20.0
+    },
+    {
+      "type": "text",
+      "text": "AOM waist 104.1 um diameter (assumed input)",
+      "x": 385.0,
+      "y": 180.0,
+      "color": "#26384d",
+      "point_size": 4.4,
+      "item_uuid": "eba27ea4-ae62-5a0a-853f-66aca30ad77e",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "DOPPLER  /  RF 115 MHz*",
+      "x": 385.0,
+      "y": 195.0,
+      "color": "#26384d",
+      "point_size": 6.0,
+      "item_uuid": "e7b295ce-4797-5bcb-a1b1-fd658f2dc482",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "D FIBER",
+      "x": 295.0,
+      "y": 160.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "7e6c9c30-bcc0-5247-8596-86429154b88d",
+      "z_value": 100.0,
+      "owner_uuid": "07ec89a5-7fa3-51c4-9b29-f97931966d1d",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -25.0
+    },
+    {
+      "type": "text",
+      "text": "Q",
+      "x": 235.0,
+      "y": 169.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "b029e689-18d7-5f89-9143-e96422bcbb4b",
+      "z_value": 100.0,
+      "owner_uuid": "41830e36-3ae4-53d2-9ea7-b07dce0dd233",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "H",
+      "x": 195.0,
+      "y": 169.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "12989b9d-9df8-5c3f-bfe6-7670e85408cf",
+      "z_value": 100.0,
+      "owner_uuid": "79268a32-f3a3-58ca-a443-77adc73bbfa8",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "M-D-OUT",
+      "x": 145.0,
+      "y": 169.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "fd31105d-80e7-5d48-badf-2fdd32208843",
+      "z_value": 100.0,
+      "owner_uuid": "d4b6492b-6f74-5fb1-b492-5c50ae20e73f",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "RET-D",
+      "x": 556.1879751241743,
+      "y": 227.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "121ab042-0195-59cd-9779-5d4982d966f7",
+      "z_value": 100.0,
+      "owner_uuid": "a75f1924-dc87-55d2-ab10-1f036daf3e2d",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -18.0
+    },
+    {
+      "type": "text",
+      "text": "ELL15*",
+      "x": 506.1879751241743,
+      "y": 284.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "c7e2b432-e8ca-5431-a5af-d2d37686855b",
+      "z_value": 100.0,
+      "owner_uuid": "e9ebd6cc-d803-56c2-aee2-5c6ecdda2327",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 39.0
+    },
+    {
+      "type": "text",
+      "text": "Q-D",
+      "x": 416.1879751241743,
+      "y": 227.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "1c375c52-4fb5-59df-8dff-7130d04bf240",
+      "z_value": 100.0,
+      "owner_uuid": "08144093-882f-5a21-a04f-5a3e2b1bbdc0",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -18.0
+    },
+    {
+      "type": "text",
+      "text": "CAT-D 100",
+      "x": 456.1879751241743,
+      "y": 267.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "50cbe284-bfbc-50f7-9cb4-ea722ce12dc0",
+      "z_value": 100.0,
+      "owner_uuid": "f25f0489-61c9-5344-91ba-69539614f622",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "H stack ~34.2 mm*",
+      "x": 331.1879751241743,
+      "y": 207.0,
+      "color": "#26384d",
+      "point_size": 4.2,
+      "item_uuid": "3c29e973-13d6-5fbc-8482-afb9957c29fb",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "D TEM-110",
+      "x": 356.1879751241743,
+      "y": 294.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "994c5813-c650-5555-99c0-18de5195ceec",
+      "z_value": 100.0,
+      "owner_uuid": "dcfcc90b-8bee-5308-a673-f4a4a10cb98e",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 49.0
+    },
+    {
+      "type": "text",
+      "text": "L-D 150",
+      "x": 200.0,
+      "y": 267.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "bbf054fe-c633-5423-ac12-677a5d8052c6",
+      "z_value": 100.0,
+      "owner_uuid": "6c71aea0-f56a-532b-9bd5-a11af8b7c5ad",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "PBS-D",
+      "x": 145.0,
+      "y": 265.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "2dc7c4c3-f840-5742-b781-a2110a78c300",
+      "z_value": 100.0,
+      "owner_uuid": "f092921e-de89-5bca-9724-7079e18ff5ac",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 20.0
+    },
+    {
+      "type": "text",
+      "text": "H-D",
+      "x": 110.0,
+      "y": 265.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "1f7a7dfa-55c5-5313-9254-e8b48aaf359e",
+      "z_value": 100.0,
+      "owner_uuid": "f45498ad-0fe1-53e7-9296-9d5590d9a0c6",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 20.0
+    },
+    {
+      "type": "text",
+      "text": "WM OUT",
+      "x": 350.0,
+      "y": 400.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "a25e16f5-26b6-5a53-9569-a7cc9d1dc53f",
+      "z_value": 100.0,
+      "owner_uuid": "be2c7192-c9c1-5937-ad7b-ec5a3921468e",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -25.0
+    },
+    {
+      "type": "text",
+      "text": "M-WM",
+      "x": 255.0,
+      "y": 409.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "7a2ff02b-dbd0-5bb7-a63e-dd5c4329be16",
+      "z_value": 100.0,
+      "owner_uuid": "06ca13f0-74da-5c28-89f3-91aa908a594a",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -16.0
+    },
+    {
+      "type": "text",
+      "text": "EIT PM OUT",
+      "x": 50.0,
+      "y": 400.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "08a8d5cd-204d-5fb5-9e9f-0c1e0114ca6b",
+      "z_value": 100.0,
+      "owner_uuid": "b018f758-3f3c-59d2-be48-15ae8e01470f",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -25.0
+    },
+    {
+      "type": "text",
+      "text": "Q",
+      "x": 100.0,
+      "y": 410.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "d95c35f1-1423-59db-b950-9974d7b5b5a0",
+      "z_value": 100.0,
+      "owner_uuid": "f5adeb94-8077-5e4d-8181-a44fbc1c2fc4",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -15.0
+    },
+    {
+      "type": "text",
+      "text": "H",
+      "x": 135.0,
+      "y": 410.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "9c138592-0490-5e82-8050-6a2718e26ff8",
+      "z_value": 100.0,
+      "owner_uuid": "71677af4-42a6-530a-8498-afc321c7d787",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -15.0
+    },
+    {
+      "type": "text",
+      "text": "M-EIT",
+      "x": 180.0,
+      "y": 410.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "b092f90f-e068-5591-a1b4-80363c7453cb",
+      "z_value": 100.0,
+      "owner_uuid": "c06a6678-ecef-506d-a474-05c5ccd86d69",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -15.0
+    },
+    {
+      "type": "text",
+      "text": "M-P-IN",
+      "x": 80.0,
+      "y": 82.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "2faa8b5d-59b9-5d7b-8651-a34109aaeeef",
+      "z_value": 100.0,
+      "owner_uuid": "612ef518-0e61-5624-aa66-5b5e39d6ab6c",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -18.0
+    },
+    {
+      "type": "text",
+      "text": "PBS-DP",
+      "x": 80.0,
+      "y": 228.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "0572ec54-e93a-5f4e-b438-e2c3eeca1108",
+      "z_value": 100.0,
+      "owner_uuid": "64865c6f-6f20-5da9-9178-69554abb7f1d",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": -17.0
+    },
+    {
+      "type": "text",
+      "text": "H-DP",
+      "x": 80.0,
+      "y": 320.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "a63ac7cb-a3d4-557a-a637-749938cded93",
+      "z_value": 100.0,
+      "owner_uuid": "55b92e69-a337-5d6e-b453-3fb3524a8817",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 20.0
+    },
+    {
+      "type": "text",
+      "text": "Matching reserve",
+      "x": 104.0,
+      "y": 380.0,
+      "color": "#26384d",
+      "point_size": 4.5,
+      "item_uuid": "b655c6fe-fcf3-566b-af9d-1d945d0461f3",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "M-IN",
+      "x": 80.0,
+      "y": 367.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "193715d6-a879-5747-ace0-3b79662f31c7",
+      "z_value": 100.0,
+      "owner_uuid": "0a29578c-f2ec-588e-8b1a-19898c806237",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "PBS-EIT",
+      "x": 180.0,
+      "y": 367.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "323a20f9-2ca6-5889-af04-c199646c4ccc",
+      "z_value": 100.0,
+      "owner_uuid": "1d356430-b068-5c29-a84e-430249814819",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "H-EIT",
+      "x": 220.0,
+      "y": 367.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "82dea9e5-eb53-528c-80f3-71e94570997d",
+      "z_value": 100.0,
+      "owner_uuid": "698446c5-47fb-5cab-af35-b3c52a47e211",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "WM pick 3%*",
+      "x": 255.0,
+      "y": 367.0,
+      "color": "#26384d",
+      "point_size": 4.6,
+      "item_uuid": "5796ceb2-784f-52cc-a82a-f3eddd280331",
+      "z_value": 100.0,
+      "owner_uuid": "279f93c3-9ff9-52f9-9466-d281cd7ca461",
+      "owner_offset_x": -10.0,
+      "owner_offset_y": 22.0
+    },
+    {
+      "type": "text",
+      "text": "Editable geometry; provisional footprints. No machining hole pattern released.",
+      "x": 10.0,
+      "y": -21.0,
+      "color": "#26384d",
+      "point_size": 5.2,
+      "item_uuid": "031fd006-be57-5fda-990b-c698006a10c7",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "AOMs and fiber ports are placeholders: no diffraction, RF shift or coupling prediction.",
+      "x": 10.0,
+      "y": -8.0,
+      "color": "#26384d",
+      "point_size": 5.2,
+      "item_uuid": "3b8ed4b7-8609-587d-baf3-1d5f6e8f0967",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "600 x 450 mm / H = 49.8 mm / half-inch optics priority",
+      "x": 10.0,
+      "y": 468.0,
+      "color": "#26384d",
+      "point_size": 5.3,
+      "item_uuid": "2ced52f5-4565-56e3-babd-ae30201e4cf9",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "397 nm | DOPPLER + PUMPING | Optiverse draft v1",
+      "x": 10.0,
+      "y": 483.0,
+      "color": "#26384d",
+      "point_size": 9.0,
+      "item_uuid": "76cbde2e-cef6-5e33-b7a3-ab2c110268ac",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "Free-space output; actual beam ellipse and q not measured",
+      "x": 319.0,
+      "y": 332.0,
+      "color": "#26384d",
+      "point_size": 4.3,
+      "item_uuid": "6402f06a-b751-5938-9930-ce402078453e",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "240 x 90 mm body / output height 49.8 mm",
+      "x": 319.0,
+      "y": 348.0,
+      "color": "#26384d",
+      "point_size": 4.8,
+      "item_uuid": "f0c8b2fe-d2f5-5240-aa86-660bee9deace",
+      "z_value": 100.0
+    },
+    {
+      "type": "text",
+      "text": "TOPTICA DL pro",
+      "x": 335.0,
+      "y": 368.0,
+      "color": "#26384d",
+      "point_size": 8.0,
+      "item_uuid": "1560bceb-034a-5d2d-b764-ef2fe5af4d91",
+      "z_value": 100.0
+    }
+  ],
+  "rectangles": [
+    {
+      "type": "rectangle",
+      "x": 305.0,
+      "y": 40.0,
+      "width_mm": 40.6,
+      "height_mm": 40.6,
+      "angle_deg": 0.0,
+      "item_uuid": "f37e45f5-5872-59d6-af5b-823044b55dde",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 493.5354418837761,
+      "y": 100.0,
+      "width_mm": 16.0,
+      "height_mm": 16.0,
+      "angle_deg": 0.0,
+      "item_uuid": "71664283-0007-5039-b80c-933711f05e35",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 368.5354418837761,
+      "y": 100.0,
+      "width_mm": 80.0,
+      "height_mm": 70.0,
+      "angle_deg": 0.0,
+      "item_uuid": "89a38655-73ca-56c8-964f-8cf6f4d7cff8",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 305.0,
+      "y": 185.0,
+      "width_mm": 40.6,
+      "height_mm": 40.6,
+      "angle_deg": 0.0,
+      "item_uuid": "b88bac25-338f-5032-800c-620c1b85deb1",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 516.1879751241743,
+      "y": 245.0,
+      "width_mm": 50.0,
+      "height_mm": 50.0,
+      "angle_deg": 0.0,
+      "item_uuid": "f7b13c67-7bb2-5915-97fc-be9cc0e45824",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 366.1879751241743,
+      "y": 245.0,
+      "width_mm": 80.0,
+      "height_mm": 70.0,
+      "angle_deg": 0.0,
+      "item_uuid": "c0b31b88-9d1d-52af-b2de-39908014cf3b",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 360.0,
+      "y": 425.0,
+      "width_mm": 40.6,
+      "height_mm": 40.6,
+      "angle_deg": 0.0,
+      "item_uuid": "5fdf95d1-4395-556b-8fde-b747c783e654",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 60.0,
+      "y": 425.0,
+      "width_mm": 40.6,
+      "height_mm": 40.6,
+      "angle_deg": 0.0,
+      "item_uuid": "a2882825-f3eb-58d3-a8e8-b0eb733dcd03",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 140.0,
+      "y": 345.0,
+      "width_mm": 70.0,
+      "height_mm": 45.0,
+      "angle_deg": 0.0,
+      "item_uuid": "4e150ebe-c3d4-515d-bf2d-30bfe4a6131a",
+      "z_value": -50.0
+    },
+    {
+      "type": "rectangle",
+      "x": 435.0,
+      "y": 340.0,
+      "width_mm": 300.0,
+      "height_mm": 120.0,
+      "angle_deg": 0.0,
+      "item_uuid": "9023dc62-df07-5d95-bb2c-9f0b714eac40",
+      "z_value": -50.0,
+      "locked": true
+    },
+    {
+      "type": "rectangle",
+      "x": 420.0,
+      "y": 345.0,
+      "width_mm": 240.0,
+      "height_mm": 90.0,
+      "angle_deg": 0.0,
+      "item_uuid": "fb38f6c4-1211-5fcf-8332-8845060c6453",
+      "z_value": -50.0,
+      "locked": true
+    },
+    {
+      "type": "rectangle",
+      "x": 300.0,
+      "y": 225.0,
+      "width_mm": 600.0,
+      "height_mm": 450.0,
+      "angle_deg": 0.0,
+      "item_uuid": "9eea45ee-a76a-5b67-94c5-209ccd69635b",
+      "z_value": -50.0,
+      "locked": true
+    }
+  ],
+  "path_measures": [],
+  "layer_state": {
+    "version": 1,
+    "nodes": [
+      {
+        "uuid": "17d4eff8-27a9-41bd-ba02-3670e60456d0",
+        "type": "group",
+        "name": "Notes",
+        "children": [
+          {
+            "uuid": "b655c6fe-fcf3-566b-af9d-1d945d0461f3",
+            "type": "item"
+          },
+          {
+            "uuid": "031fd006-be57-5fda-990b-c698006a10c7",
+            "type": "item"
+          },
+          {
+            "uuid": "3b8ed4b7-8609-587d-baf3-1d5f6e8f0967",
+            "type": "item"
+          },
+          {
+            "uuid": "2ced52f5-4565-56e3-babd-ae30201e4cf9",
+            "type": "item"
+          },
+          {
+            "uuid": "76cbde2e-cef6-5e33-b7a3-ab2c110268ac",
+            "type": "item"
+          },
+          {
+            "uuid": "6402f06a-b751-5938-9930-ce402078453e",
+            "type": "item"
+          },
+          {
+            "uuid": "f0c8b2fe-d2f5-5240-aa86-660bee9deace",
+            "type": "item"
+          },
+          {
+            "uuid": "1560bceb-034a-5d2d-b764-ef2fe5af4d91",
+            "type": "item"
+          }
+        ]
+      },
+      {
+        "uuid": "ed62794e-9ef1-4cda-ac9e-c2747da0866e",
+        "type": "group",
+        "name": "Pumping",
+        "children": [
+          {
+            "uuid": "4632c4cc-643b-5b1f-9de7-b8384901559f",
+            "type": "item"
+          },
+          {
+            "uuid": "d8eb615f-f847-5f1c-9697-9d571587b4f9",
+            "type": "item"
+          },
+          {
+            "uuid": "f37e45f5-5872-59d6-af5b-823044b55dde",
+            "type": "item"
+          },
+          {
+            "uuid": "99554427-e622-5d08-a6d2-31348eb35eed",
+            "type": "item"
+          },
+          {
+            "uuid": "3909265d-aa9a-5194-9548-ede91457fd65",
+            "type": "item"
+          },
+          {
+            "uuid": "31bb8e05-ca3d-5516-8b7a-a65a47398120",
+            "type": "item"
+          },
+          {
+            "uuid": "79468d94-7d01-55bc-8aaa-d7ada87b160d",
+            "type": "item"
+          },
+          {
+            "uuid": "c3a5e6b6-3efc-5376-80f3-b80707e5cf2e",
+            "type": "item"
+          },
+          {
+            "uuid": "6b716ce1-f04d-54b5-bc5d-5a05c3aae8fb",
+            "type": "item"
+          },
+          {
+            "uuid": "30a04dd6-0b85-5d2f-86f5-fa116955ffc0",
+            "type": "item"
+          },
+          {
+            "uuid": "77ca8ebc-07c3-5f9a-a78e-51cb9da5a6ce",
+            "type": "item"
+          },
+          {
+            "uuid": "f3c5c9f0-b95b-5285-b2cd-453097fa70eb",
+            "type": "item"
+          },
+          {
+            "uuid": "914fab63-c398-538e-a1fc-72ad60ca5e85",
+            "type": "item"
+          },
+          {
+            "uuid": "71664283-0007-5039-b80c-933711f05e35",
+            "type": "item"
+          },
+          {
+            "uuid": "873272dc-e883-533e-bdc4-08943ab4c4a2",
+            "type": "item"
+          },
+          {
+            "uuid": "b5475e66-830e-55fa-866f-986697b6afa5",
+            "type": "item"
+          },
+          {
+            "uuid": "97d46d08-37eb-5fd7-841c-6c0ecb226f27",
+            "type": "item"
+          },
+          {
+            "uuid": "265256b4-4c39-531a-9829-31e8a2ef026f",
+            "type": "item"
+          },
+          {
+            "uuid": "96039562-55b1-51be-8b56-fa3ce45eb515",
+            "type": "item"
+          },
+          {
+            "uuid": "578a5611-4779-59b3-a454-e6e9dcbd34af",
+            "type": "item"
+          },
+          {
+            "uuid": "856221ad-390c-5797-ab3f-c6f66d29952e",
+            "type": "item"
+          },
+          {
+            "uuid": "89a38655-73ca-56c8-964f-8cf6f4d7cff8",
+            "type": "item"
+          },
+          {
+            "uuid": "67b54d30-8d45-5586-916f-304f8f1ca3e3",
+            "type": "item"
+          },
+          {
+            "uuid": "09efe8ce-6639-53e7-bf6a-0f4d22a53857",
+            "type": "item"
+          },
+          {
+            "uuid": "8ef3bf22-0b59-5666-8356-16260bb5f1ac",
+            "type": "item"
+          },
+          {
+            "uuid": "b449b5bf-499c-5a56-a1d5-15b6c463736c",
+            "type": "item"
+          },
+          {
+            "uuid": "4a89147e-1703-5c5c-8740-2ff257d544d9",
+            "type": "item"
+          },
+          {
+            "uuid": "a6aa500d-7fa4-5577-b4bd-fea4a313a9d1",
+            "type": "item"
+          },
+          {
+            "uuid": "a483d682-f4ee-5258-b65d-17d51ce9b391",
+            "type": "item"
+          },
+          {
+            "uuid": "2e9fca62-abcb-5179-84cd-aef3899c0e76",
+            "type": "item"
+          },
+          {
+            "uuid": "2faa8b5d-59b9-5d7b-8651-a34109aaeeef",
+            "type": "item"
+          },
+          {
+            "uuid": "612ef518-0e61-5624-aa66-5b5e39d6ab6c",
+            "type": "item"
+          }
+        ]
+      },
+      {
+        "uuid": "c0cf20a4-a8d8-4713-b6f7-bae113cfb356",
+        "type": "group",
+        "name": "Doppler",
+        "children": [
+          {
+            "uuid": "eba27ea4-ae62-5a0a-853f-66aca30ad77e",
+            "type": "item"
+          },
+          {
+            "uuid": "e7b295ce-4797-5bcb-a1b1-fd658f2dc482",
+            "type": "item"
+          },
+          {
+            "uuid": "b88bac25-338f-5032-800c-620c1b85deb1",
+            "type": "item"
+          },
+          {
+            "uuid": "7e6c9c30-bcc0-5247-8596-86429154b88d",
+            "type": "item"
+          },
+          {
+            "uuid": "07ec89a5-7fa3-51c4-9b29-f97931966d1d",
+            "type": "item"
+          },
+          {
+            "uuid": "b029e689-18d7-5f89-9143-e96422bcbb4b",
+            "type": "item"
+          },
+          {
+            "uuid": "41830e36-3ae4-53d2-9ea7-b07dce0dd233",
+            "type": "item"
+          },
+          {
+            "uuid": "12989b9d-9df8-5c3f-bfe6-7670e85408cf",
+            "type": "item"
+          },
+          {
+            "uuid": "79268a32-f3a3-58ca-a443-77adc73bbfa8",
+            "type": "item"
+          },
+          {
+            "uuid": "fd31105d-80e7-5d48-badf-2fdd32208843",
+            "type": "item"
+          },
+          {
+            "uuid": "d4b6492b-6f74-5fb1-b492-5c50ae20e73f",
+            "type": "item"
+          },
+          {
+            "uuid": "121ab042-0195-59cd-9779-5d4982d966f7",
+            "type": "item"
+          },
+          {
+            "uuid": "a75f1924-dc87-55d2-ab10-1f036daf3e2d",
+            "type": "item"
+          },
+          {
+            "uuid": "f7b13c67-7bb2-5915-97fc-be9cc0e45824",
+            "type": "item"
+          },
+          {
+            "uuid": "c7e2b432-e8ca-5431-a5af-d2d37686855b",
+            "type": "item"
+          },
+          {
+            "uuid": "e9ebd6cc-d803-56c2-aee2-5c6ecdda2327",
+            "type": "item"
+          },
+          {
+            "uuid": "1c375c52-4fb5-59df-8dff-7130d04bf240",
+            "type": "item"
+          },
+          {
+            "uuid": "08144093-882f-5a21-a04f-5a3e2b1bbdc0",
+            "type": "item"
+          },
+          {
+            "uuid": "50cbe284-bfbc-50f7-9cb4-ea722ce12dc0",
+            "type": "item"
+          },
+          {
+            "uuid": "f25f0489-61c9-5344-91ba-69539614f622",
+            "type": "item"
+          },
+          {
+            "uuid": "3c29e973-13d6-5fbc-8482-afb9957c29fb",
+            "type": "item"
+          },
+          {
+            "uuid": "c0b31b88-9d1d-52af-b2de-39908014cf3b",
+            "type": "item"
+          },
+          {
+            "uuid": "994c5813-c650-5555-99c0-18de5195ceec",
+            "type": "item"
+          },
+          {
+            "uuid": "dcfcc90b-8bee-5308-a673-f4a4a10cb98e",
+            "type": "item"
+          },
+          {
+            "uuid": "bbf054fe-c633-5423-ac12-677a5d8052c6",
+            "type": "item"
+          },
+          {
+            "uuid": "6c71aea0-f56a-532b-9bd5-a11af8b7c5ad",
+            "type": "item"
+          },
+          {
+            "uuid": "2dc7c4c3-f840-5742-b781-a2110a78c300",
+            "type": "item"
+          },
+          {
+            "uuid": "f092921e-de89-5bca-9724-7079e18ff5ac",
+            "type": "item"
+          },
+          {
+            "uuid": "1f7a7dfa-55c5-5313-9254-e8b48aaf359e",
+            "type": "item"
+          },
+          {
+            "uuid": "f45498ad-0fe1-53e7-9296-9d5590d9a0c6",
+            "type": "item"
+          }
+        ]
+      },
+      {
+        "uuid": "5a4f6010-0a95-4e36-b6b9-e5abc5c9471c",
+        "type": "group",
+        "name": "Wavemeter",
+        "children": [
+          {
+            "uuid": "5fdf95d1-4395-556b-8fde-b747c783e654",
+            "type": "item"
+          },
+          {
+            "uuid": "a25e16f5-26b6-5a53-9569-a7cc9d1dc53f",
+            "type": "item"
+          },
+          {
+            "uuid": "be2c7192-c9c1-5937-ad7b-ec5a3921468e",
+            "type": "item"
+          },
+          {
+            "uuid": "7a2ff02b-dbd0-5bb7-a63e-dd5c4329be16",
+            "type": "item"
+          },
+          {
+            "uuid": "06ca13f0-74da-5c28-89f3-91aa908a594a",
+            "type": "item"
+          }
+        ]
+      },
+      {
+        "uuid": "99a1a095-aa9f-4543-a643-693d9cff2dea",
+        "type": "group",
+        "name": "EIT link",
+        "children": [
+          {
+            "uuid": "a2882825-f3eb-58d3-a8e8-b0eb733dcd03",
+            "type": "item"
+          },
+          {
+            "uuid": "08a8d5cd-204d-5fb5-9e9f-0c1e0114ca6b",
+            "type": "item"
+          },
+          {
+            "uuid": "b018f758-3f3c-59d2-be48-15ae8e01470f",
+            "type": "item"
+          },
+          {
+            "uuid": "d95c35f1-1423-59db-b950-9974d7b5b5a0",
+            "type": "item"
+          },
+          {
+            "uuid": "f5adeb94-8077-5e4d-8181-a44fbc1c2fc4",
+            "type": "item"
+          },
+          {
+            "uuid": "9c138592-0490-5e82-8050-6a2718e26ff8",
+            "type": "item"
+          },
+          {
+            "uuid": "71677af4-42a6-530a-8498-afc321c7d787",
+            "type": "item"
+          },
+          {
+            "uuid": "b092f90f-e068-5591-a1b4-80363c7453cb",
+            "type": "item"
+          },
+          {
+            "uuid": "c06a6678-ecef-506d-a474-05c5ccd86d69",
+            "type": "item"
+          }
+        ]
+      },
+      {
+        "uuid": "cb51fb23-f291-4191-95ba-fd709d3a2df1",
+        "type": "group",
+        "name": "Input and splitting",
+        "children": [
+          {
+            "uuid": "0572ec54-e93a-5f4e-b438-e2c3eeca1108",
+            "type": "item"
+          },
+          {
+            "uuid": "64865c6f-6f20-5da9-9178-69554abb7f1d",
+            "type": "item"
+          },
+          {
+            "uuid": "a63ac7cb-a3d4-557a-a637-749938cded93",
+            "type": "item"
+          },
+          {
+            "uuid": "55b92e69-a337-5d6e-b453-3fb3524a8817",
+            "type": "item"
+          },
+          {
+            "uuid": "193715d6-a879-5747-ace0-3b79662f31c7",
+            "type": "item"
+          },
+          {
+            "uuid": "0a29578c-f2ec-588e-8b1a-19898c806237",
+            "type": "item"
+          },
+          {
+            "uuid": "323a20f9-2ca6-5889-af04-c199646c4ccc",
+            "type": "item"
+          },
+          {
+            "uuid": "1d356430-b068-5c29-a84e-430249814819",
+            "type": "item"
+          },
+          {
+            "uuid": "82dea9e5-eb53-528c-80f3-71e94570997d",
+            "type": "item"
+          },
+          {
+            "uuid": "698446c5-47fb-5cab-af35-b3c52a47e211",
+            "type": "item"
+          },
+          {
+            "uuid": "5796ceb2-784f-52cc-a82a-f3eddd280331",
+            "type": "item"
+          },
+          {
+            "uuid": "279f93c3-9ff9-52f9-9466-d281cd7ca461",
+            "type": "item"
+          },
+          {
+            "uuid": "60c2396d-cd8a-5fec-a949-305bd7d455af",
+            "type": "item"
+          }
+        ]
+      },
+      {
+        "uuid": "68fb4eb3-7c3f-4c7f-8194-df66d0347c43",
+        "type": "group",
+        "name": "Board / planning envelopes",
+        "children": [
+          {
+            "uuid": "4e150ebe-c3d4-515d-bf2d-30bfe4a6131a",
+            "type": "item"
+          },
+          {
+            "uuid": "9023dc62-df07-5d95-bb2c-9f0b714eac40",
+            "type": "item"
+          },
+          {
+            "uuid": "fb38f6c4-1211-5fcf-8332-8845060c6453",
+            "type": "item"
+          },
+          {
+            "uuid": "9eea45ee-a76a-5b67-94c5-209ccd69635b",
+            "type": "item"
+          }
+        ]
+      }
+    ]
+  }
+}

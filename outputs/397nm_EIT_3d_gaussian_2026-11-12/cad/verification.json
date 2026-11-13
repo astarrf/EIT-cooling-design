@@ -1,0 +1,1320 @@
+{
+  "passed": true,
+  "STEP_components": 100,
+  "STEP_max_bbox_difference_mm": 0.00027572920771490317,
+  "STEP_plate_valid": true,
+  "AOM_count": 3,
+  "same_edge_ports": 4,
+  "plate_intersection_checks": [
+    {
+      "name": "M-IN / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM INPUT / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM INPUT / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-TAP-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-IN-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E1 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-CAT-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E1 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-E1 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-OUT-E1 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-OUT-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-OUT-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E1 / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E1 / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-TAP-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-IN-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E2 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-CAT-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E2 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-E2 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-OUT-E2 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-OUT-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-OUT-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E2 / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E2 / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-TAP-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-IN-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E3 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-CAT-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E3 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-E3 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-OUT-E3 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-OUT-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-OUT-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E3 / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E3 / edge L bracket",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "cross_group_candidates": [],
+  "new_connection_checks": [
+    {
+      "a": "AOM-E1 / TEM-200-50-397 envelope",
+      "b": "AOM-E1 / 6.5 mm carrier",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E1 / TEM-200-50-397 envelope",
+      "b": "AOM-E1 / SMA reserve",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E1 / 6.5 mm carrier",
+      "b": "AOM-E1 / carrier washer 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E1 / 6.5 mm carrier",
+      "b": "AOM-E1 / carrier washer 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E2 / TEM-200-50-397 envelope",
+      "b": "AOM-E2 / 6.5 mm carrier",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E2 / TEM-200-50-397 envelope",
+      "b": "AOM-E2 / SMA reserve",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E2 / 6.5 mm carrier",
+      "b": "AOM-E2 / carrier washer 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E2 / 6.5 mm carrier",
+      "b": "AOM-E2 / carrier washer 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E3 / TEM-200-50-397 envelope",
+      "b": "AOM-E3 / 6.5 mm carrier",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E3 / TEM-200-50-397 envelope",
+      "b": "AOM-E3 / SMA reserve",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E3 / 6.5 mm carrier",
+      "b": "AOM-E3 / carrier washer 1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "AOM-E3 / 6.5 mm carrier",
+      "b": "AOM-E3 / carrier washer 2",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PM INPUT / PAF2A-5A",
+      "b": "PM INPUT / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PM OUT E1 / PAF2A-5A",
+      "b": "PM OUT E1 / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PM OUT E2 / PAF2A-5A",
+      "b": "PM OUT E2 / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PM OUT E3 / PAF2A-5A",
+      "b": "PM OUT E3 / edge L bracket",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "port_checks": [
+    {
+      "reference": "PM INPUT",
+      "axis_mm": [
+        450.0,
+        415.0,
+        12.7
+      ],
+      "connector_outward": true,
+      "factory_axes_and_bracket_pilot_checks": [
+        {
+          "part": "PM INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / PAF2A-5A",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "PM OUT E1",
+      "axis_mm": [
+        450.0,
+        275.0,
+        12.7
+      ],
+      "connector_outward": true,
+      "factory_axes_and_bracket_pilot_checks": [
+        {
+          "part": "PM OUT E1 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E1 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E1 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E1 / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "PM OUT E2",
+      "axis_mm": [
+        450.0,
+        160.0,
+        12.7
+      ],
+      "connector_outward": true,
+      "factory_axes_and_bracket_pilot_checks": [
+        {
+          "part": "PM OUT E2 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E2 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E2 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E2 / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "reference": "PM OUT E3",
+      "axis_mm": [
+        450.0,
+        45.0,
+        12.7
+      ],
+      "connector_outward": true,
+      "factory_axes_and_bracket_pilot_checks": [
+        {
+          "part": "PM OUT E3 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E3 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E3 / edge L bracket",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E3 / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "proposed_setup_endpoint_checks": [
+    {
+      "name": "LF-E1 / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E1 / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E1 / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E1 / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E1 / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E1 / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E1 / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E1 / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "SEL-E1 / adjustable order aperture",
+      "dx_mm": 0,
+      "dy_mm": -2,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "SEL-E1 / adjustable order aperture",
+      "dx_mm": 0,
+      "dy_mm": 2,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E2 / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E2 / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E2 / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E2 / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E2 / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E2 / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E2 / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E2 / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "SEL-E2 / adjustable order aperture",
+      "dx_mm": 0,
+      "dy_mm": -2,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "SEL-E2 / adjustable order aperture",
+      "dx_mm": 0,
+      "dy_mm": 2,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E3 / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E3 / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E3 / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E3 / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E3 / LMR05",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E3 / LA4327-A",
+      "dx_mm": -2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E3 / LMR05",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E3 / LA4327-A",
+      "dx_mm": 2,
+      "dy_mm": 0,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "SEL-E3 / adjustable order aperture",
+      "dx_mm": 0,
+      "dy_mm": -2,
+      "plate_intersection_mm3": 0.0
+    },
+    {
+      "name": "SEL-E3 / adjustable order aperture",
+      "dx_mm": 0,
+      "dy_mm": 2,
+      "plate_intersection_mm3": 0.0
+    }
+  ],
+  "beam_passage_checks": [
+    {
+      "name": "Input",
+      "start_mm": [
+        450,
+        415,
+        12.7
+      ],
+      "end_mm": [
+        65,
+        415,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-IN / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM INPUT / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Distribution bus",
+      "start_mm": [
+        65,
+        415,
+        12.7
+      ],
+      "end_mm": [
+        65,
+        45,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-IN / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-TAP-E1 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-TAP-E2 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-TAP-E3 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 feed",
+      "start_mm": [
+        65,
+        335.0,
+        12.7
+      ],
+      "end_mm": [
+        186.71586348863647,
+        335.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "H-IN-E1 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "LF-E1 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 return to PBS",
+      "start_mm": [
+        184.3258634886365,
+        335.0,
+        12.7
+      ],
+      "end_mm": [
+        145,
+        335.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "LF-E1 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 output turn",
+      "start_mm": [
+        145,
+        335.0,
+        12.7
+      ],
+      "end_mm": [
+        145,
+        275.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-OUT-E1 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 output fiber",
+      "start_mm": [
+        145,
+        275.0,
+        12.7
+      ],
+      "end_mm": [
+        450.0,
+        275.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-OUT-E1 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-OUT-E1 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-OUT-E1 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E1 / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 focus to AOM",
+      "start_mm": [
+        186.71586348863647,
+        335.0,
+        12.7
+      ],
+      "end_mm": [
+        260,
+        335.0,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LF-E1 / LMR05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "AOM-E1 / TEM-200-50-397 envelope",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 core 1",
+      "start_mm": [
+        260,
+        335.0,
+        12.7
+      ],
+      "end_mm": [
+        299.0,
+        335.702,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "AOM-E1 / TEM-200-50-397 envelope",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-CAT-E1 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 core 2",
+      "start_mm": [
+        299.0,
+        335.702,
+        12.7
+      ],
+      "end_mm": [
+        301.0,
+        335.7250769230769,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "Q-CAT-E1 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 core 3",
+      "start_mm": [
+        301.0,
+        335.7250769230769,
+        12.7
+      ],
+      "end_mm": [
+        332.4482914377148,
+        336.2911461689558,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "Q-CAT-E1 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "LC-E1 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 core 4",
+      "start_mm": [
+        332.4482914377148,
+        336.2911461689558,
+        12.7
+      ],
+      "end_mm": [
+        334.83829143771476,
+        336.3204025701209,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LC-E1 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E1 core 5",
+      "start_mm": [
+        334.83829143771476,
+        336.3204025701209,
+        12.7
+      ],
+      "end_mm": [
+        408.1939897777635,
+        336.3204025701209,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LC-E1 / LMR05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "SEL-E1 / adjustable order aperture",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "RET-E1 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 feed",
+      "start_mm": [
+        65,
+        220.0,
+        12.7
+      ],
+      "end_mm": [
+        186.2374536906369,
+        220.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "H-IN-E2 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "LF-E2 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 return to PBS",
+      "start_mm": [
+        183.8474536906369,
+        220.0,
+        12.7
+      ],
+      "end_mm": [
+        145,
+        220.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "LF-E2 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 output turn",
+      "start_mm": [
+        145,
+        220.0,
+        12.7
+      ],
+      "end_mm": [
+        145,
+        160.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-OUT-E2 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 output fiber",
+      "start_mm": [
+        145,
+        160.0,
+        12.7
+      ],
+      "end_mm": [
+        450.0,
+        160.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-OUT-E2 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-OUT-E2 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-OUT-E2 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E2 / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 focus to AOM",
+      "start_mm": [
+        186.2374536906369,
+        220.0,
+        12.7
+      ],
+      "end_mm": [
+        260,
+        220.0,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LF-E2 / LMR05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "AOM-E2 / TEM-200-50-397 envelope",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 core 1",
+      "start_mm": [
+        260,
+        220.0,
+        12.7
+      ],
+      "end_mm": [
+        299.0,
+        220.702,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "AOM-E2 / TEM-200-50-397 envelope",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-CAT-E2 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 core 2",
+      "start_mm": [
+        299.0,
+        220.702,
+        12.7
+      ],
+      "end_mm": [
+        301.0,
+        220.72507692307693,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "Q-CAT-E2 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 core 3",
+      "start_mm": [
+        301.0,
+        220.72507692307693,
+        12.7
+      ],
+      "end_mm": [
+        332.4482914377148,
+        221.29114616895578,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "Q-CAT-E2 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "LC-E2 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 core 4",
+      "start_mm": [
+        332.4482914377148,
+        221.29114616895578,
+        12.7
+      ],
+      "end_mm": [
+        334.83829143771476,
+        221.32040257012088,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LC-E2 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E2 core 5",
+      "start_mm": [
+        334.83829143771476,
+        221.32040257012088,
+        12.7
+      ],
+      "end_mm": [
+        408.1939897777635,
+        221.32040257012088,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LC-E2 / LMR05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "SEL-E2 / adjustable order aperture",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "RET-E2 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 feed",
+      "start_mm": [
+        65,
+        105.0,
+        12.7
+      ],
+      "end_mm": [
+        185.8753614946416,
+        105.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "H-IN-E3 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "LF-E3 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 return to PBS",
+      "start_mm": [
+        183.4853614946416,
+        105.0,
+        12.7
+      ],
+      "end_mm": [
+        145,
+        105.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "LF-E3 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 output turn",
+      "start_mm": [
+        145,
+        105.0,
+        12.7
+      ],
+      "end_mm": [
+        145,
+        45.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-OUT-E3 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 output fiber",
+      "start_mm": [
+        145,
+        45.0,
+        12.7
+      ],
+      "end_mm": [
+        450.0,
+        45.0,
+        12.7
+      ],
+      "test_radius_mm": 1.0,
+      "checked_shapes": [
+        {
+          "part": "M-OUT-E3 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "H-OUT-E3 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-OUT-E3 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "PM OUT E3 / edge L bracket",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 focus to AOM",
+      "start_mm": [
+        185.8753614946416,
+        105.0,
+        12.7
+      ],
+      "end_mm": [
+        260,
+        105.0,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LF-E3 / LMR05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "AOM-E3 / TEM-200-50-397 envelope",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 core 1",
+      "start_mm": [
+        260,
+        105.0,
+        12.7
+      ],
+      "end_mm": [
+        299.0,
+        105.702,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "AOM-E3 / TEM-200-50-397 envelope",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "Q-CAT-E3 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 core 2",
+      "start_mm": [
+        299.0,
+        105.702,
+        12.7
+      ],
+      "end_mm": [
+        301.0,
+        105.72507692307693,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "Q-CAT-E3 / RSP05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 core 3",
+      "start_mm": [
+        301.0,
+        105.72507692307693,
+        12.7
+      ],
+      "end_mm": [
+        332.4482914377148,
+        106.29114616895579,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "Q-CAT-E3 / RSP05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "LC-E3 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 core 4",
+      "start_mm": [
+        332.4482914377148,
+        106.29114616895579,
+        12.7
+      ],
+      "end_mm": [
+        334.83829143771476,
+        106.32040257012088,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LC-E3 / LMR05",
+          "intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "name": "E3 core 5",
+      "start_mm": [
+        334.83829143771476,
+        106.32040257012088,
+        12.7
+      ],
+      "end_mm": [
+        408.1939897777635,
+        106.32040257012088,
+        12.7
+      ],
+      "test_radius_mm": 0.1,
+      "checked_shapes": [
+        {
+          "part": "LC-E3 / LMR05",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "SEL-E3 / adjustable order aperture",
+          "intersection_mm3": 0.0
+        },
+        {
+          "part": "RET-E3 / POLARIS-K05S1",
+          "intersection_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "Gaussian_recalculation_errors": {
+    "E1": 0.0,
+    "E2": 0.0,
+    "E3": 0.0
+  },
+  "Gaussian_result_sha256": "1fa9aaf1d1f193ea5370de788d02da776ebf003da4def0755b21699bd1444b85",
+  "STEP_sha256": "21f4f4312c31319af55ef1b11efc0ddf218c7d1adde337744de84df3d99b45cf",
+  "elapsed_seconds": 53.97900438308716,
+  "scope": "Nominal CAD fit, four interfaces, limited setup endpoints, free-space passages and narrow chief-ray traces. Finite-beam aperture loss is a separate paraxial calculation. Full threads/fasteners, actual AOM internals, tolerances, cables, stability and measured optical performance are not certified."
+}

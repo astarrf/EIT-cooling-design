@@ -1,0 +1,129 @@
+{
+  "id": "dcd671dc-c431-4f59-984b-2e1f9e88a9b9",
+  "code": "C453TMD-A",
+  "name": "C453TMD-A",
+  "assets": [
+    {
+      "id": "997e77c1-a45e-4bc6-ab8b-72768019ca02",
+      "name": "TTN202424-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.pdf?v=0116104944",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.pdf?v=0116104944"
+    },
+    {
+      "id": "c9fad57f-ed1d-4d8f-ac4d-a2acd2962d19",
+      "name": "TTN202424-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.dxf?v=0116104945",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.dxf?v=0116104945"
+    },
+    {
+      "id": "f441e249-7b29-432e-8d07-10a00ff5369e",
+      "name": "TTN202424-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.sldprt?v=0116104945",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.sldprt?v=0116104945"
+    },
+    {
+      "id": "971e85cc-a580-4eef-8cd4-793e30a298b8",
+      "name": "TTN202424-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.html?v=0116104946",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.html?v=0116104946"
+    },
+    {
+      "id": "a189f1bc-4125-4b54-a422-4f3c51da00f8",
+      "name": "TTN202424-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.step?v=0116104946",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-e0w.step?v=0116104946"
+    },
+    {
+      "id": "34fdcc66-bd8c-4ccd-97e7-47c6d75906e4",
+      "name": "TTN202424-S02.zar",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s02.zar?v=0116104947",
+      "mimeType": null,
+      "group": "Zemax (ZAR)",
+      "description": "Zemax (ZAR)",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s02.zar?v=0116104947"
+    },
+    {
+      "id": "97d3a22e-cc23-488e-bbb9-8362853f4461",
+      "name": "TTN202424-S03.zmx",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s03.zmx?v=0116104947",
+      "mimeType": null,
+      "group": "Zemax (ZMX)",
+      "description": "Zemax (ZMX)",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/c4/c45/c453tmd-a/ttn202424-s03.zmx?v=0116104947"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/c453tmd-a"
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Molded Glass Aspheric Lenses: 350 - 700 nm AR Coating"
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/molded-glass-aspheric-lenses-350---700-nm-ar-coating"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Molded Glass Aspheric Lenses: 350 - 700 nm AR Coating\",\"/molded-glass-aspheric-lenses-350---700-nm-ar-coating\"],[\"Molded Aspheric Lenses\",\"/molded-aspheric-lenses\"],[\"Aspheric Lenses: Molded \\u0026 Precision Polished\",\"/aspheric-lenses-molded-precision-polished\"],[\"Optical Lenses\",\"/optical-lenses\"],[\"Optical Elements\",\"/optical-elements\"],[\"Optics\",\"/optics\"],[\"All Products\",\"/main-visual-navigation\"],[\"C453TMD-A\",\"/item/c453tmd-a\"]]"
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "f = 4.6 mm, NA = 0.50, WD = 0.9 mm, Mounted Aspheric Lens, ARC: 350 - 700 nm"
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    }
+  ]
+}

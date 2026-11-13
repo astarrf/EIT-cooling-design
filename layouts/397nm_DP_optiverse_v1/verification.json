@@ -1,0 +1,98 @@
+{
+  "status": "ideal_relay_passed; engineering_draft_not_released",
+  "native_roundtrip": true,
+  "component_count": 38,
+  "text_count": 51,
+  "optical_interface_count": 33,
+  "trace_branches": 4,
+  "fiber_port_hits": {
+    "EIT PM OUT": [
+      {
+        "power_fraction": 0.4850000000000001,
+        "diameter_mm": 0.7371523285199051,
+        "jones_intensity_H": 1.0000000000000004,
+        "jones_intensity_V": 5.569634773813022e-33
+      }
+    ],
+    "WM OUT": [
+      {
+        "power_fraction": 0.03,
+        "diameter_mm": 0.7162367693819676,
+        "jones_intensity_H": 1.0,
+        "jones_intensity_V": 0.0
+      }
+    ],
+    "D FIBER": [
+      {
+        "power_fraction": 0.24250000000000033,
+        "diameter_mm": 0.710080755946429,
+        "jones_intensity_H": 1.0000000000000004,
+        "jones_intensity_V": 5.569634773813022e-33
+      }
+    ],
+    "P FIBER": [
+      {
+        "power_fraction": 0.2425000000000001,
+        "diameter_mm": 0.7349269824272954,
+        "jones_intensity_H": 1.0000000000000004,
+        "jones_intensity_V": 5.569634773813022e-33
+      }
+    ]
+  },
+  "source_assumption": {
+    "wavelength_nm": 397,
+    "waist_radius_mm": 0.35,
+    "waist_diameter_mm": 0.7,
+    "waist_plane_mm": [
+      300.0,
+      345.0
+    ],
+    "M2": 1,
+    "measured": false
+  },
+  "channels": {
+    "D": {
+      "source_to_lens_mm": 430.0,
+      "assumed_efl_at_397_mm": 150.0,
+      "cat_efl_at_397_mm": 100.0,
+      "focus_to_aom_mm": 156.18797512417427,
+      "aom_x_mm": 366.1879751241743,
+      "cat_x_mm": 466.1879751241743,
+      "retro_x_mm": 566.1879751241743,
+      "waist_diameter_um": 104.06227206487944,
+      "rayleigh_range_mm": 21.423280909149256,
+      "lens_incident_diameter_mm": 0.7657770169826786
+    },
+    "P": {
+      "source_to_lens_mm": 575.0,
+      "assumed_efl_at_397_mm": 150.0,
+      "cat_efl_at_397_mm": 75.0,
+      "focus_to_aom_mm": 158.53544188377612,
+      "aom_x_mm": 368.5354418837761,
+      "cat_x_mm": 443.5354418837761,
+      "retro_x_mm": 518.5354418837761,
+      "waist_diameter_um": 99.20112099758344,
+      "rayleigh_range_mm": 19.468501916483522,
+      "lens_incident_diameter_mm": 0.8138804755913397
+    }
+  },
+  "board_mm": [
+    600,
+    450
+  ],
+  "optical_axis_height_mm": 49.8,
+  "listed_envelopes_inside_board": true,
+  "listed_envelope_overlaps": [],
+  "limitations": [
+    "No AOM diffraction, frequency shift or efficiency model",
+    "Fiber ports terminate rays; no coupling efficiency or actual output-power validation",
+    "3% wavemeter and 50/50 PBS power allocations are display assumptions",
+    "150/100/75 mm EFLs at 397 nm are design assumptions; half-inch vendor lens selection pending",
+    "ELL15 rescue 0/0 mode unverified; selected-order spacing and beam dumps pending",
+    "Actual input q, ellipticity and M2 not measured; beam shaping may require layout changes",
+    "49.8 mm axis and ~34.2 mm AOM stack are provisional, contingent on actual laser installation and AOM datum",
+    "Planning envelopes omit final post/clamp geometry; no full 3-D collision check or machining hole layout",
+    "One steering mirror plus five-axis FiberPort per output in v1; second steering mirror can be added if required"
+  ],
+  "native_sha256": "c37de5da2c733e134ae3c55230d8e04c8d9e6496cf3784e1913d85a344fc783d"
+}

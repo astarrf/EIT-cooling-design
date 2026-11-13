@@ -1,0 +1,111 @@
+{
+  "id": "b085f37a-2092-4ad6-a5c7-200f7a74d6a2",
+  "code": "BA1S",
+  "name": "BA1S",
+  "assets": [
+    {
+      "id": "224caf41-b98e-4323-80c8-1d1ce6e1de0f",
+      "name": "0079-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.pdf?v=0116103817",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.pdf?v=0116103817"
+    },
+    {
+      "id": "00a01eb1-813e-46af-b72c-d7db03fc8c4c",
+      "name": "0079-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.dxf?v=0116103817",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.dxf?v=0116103817"
+    },
+    {
+      "id": "111c575b-ad39-4cd6-9c95-c54e7c0d0419",
+      "name": "0079-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.sldprt?v=0116103817",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.sldprt?v=0116103817"
+    },
+    {
+      "id": "edbbf84c-cdde-4fdf-87fb-079f27aee9df",
+      "name": "0079-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.step?v=0116103819",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.step?v=0116103819"
+    },
+    {
+      "id": "9ce79320-0dca-4a8d-9c6b-b87b348bdb8b",
+      "name": "0079-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/ba/ba1/ba1s/0079-e0w.html?v=0116103818",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/ba/ba1/ba1s/0079-e0w.html?v=0116103818"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/slotted-bases"
+    },
+    {
+      "reviewType": "Title",
+      "content": "Mounting Base, 1\" x 2.3\" x 3/8\""
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Slotted Bases"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/ba1s"
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Slotted Bases\",\"/slotted-bases\"],[\"Bases / Table Clamps\",\"/bases-table-clamps\"],[\"Optical Post Assemblies\",\"/optical-post-assemblies\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"BA1S\",\"/item/ba1s\"]]"
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "1f442c6c-33e6-4700-91aa-8f0f0b0f6d15",
+  "code": "CP08FP",
+  "name": "CP08FP",
+  "assets": [
+    {
+      "id": "89f5422c-9092-4f7e-9ef5-2847e2a07502",
+      "name": "22264-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.pdf?v=0116110207",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.pdf?v=0116110207"
+    },
+    {
+      "id": "fe115694-be59-48af-9a21-9297562f0952",
+      "name": "22264-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.dxf?v=0116110208",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.dxf?v=0116110208"
+    },
+    {
+      "id": "7efccdc1-7a0d-4898-a835-710c9e0abd34",
+      "name": "22264-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.sldprt?v=0116110209",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.sldprt?v=0116110209"
+    },
+    {
+      "id": "4ce01bae-a4c0-48c1-8fbd-cd37d03ac152",
+      "name": "22264-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.html?v=0116110209",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.html?v=0116110209"
+    },
+    {
+      "id": "ac029646-db0f-49d0-aa30-140bb633a2c1",
+      "name": "22264-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.step?v=0116110211",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/c/cp/cp0/cp08fp/22264-e0w.step?v=0116110211"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/cp08fp"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Cage Plate Adapter for FiberPorts"
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "FiberPort Adapter for 30 mm Cage System, Enhanced Clamping"
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/cage-plate-adapter-for-fiberports"
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Cage Plate Adapter for FiberPorts\",\"/cage-plate-adapter-for-fiberports\"],[\"30 mm Cage Plates\",\"/30-mm-cage-plates\"],[\"30 mm Cage Components\",\"/30-mm-cage-components\"],[\"Optical Cage Systems\",\"/optical-cage-systems\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"CP08FP\",\"/item/cp08fp\"]]"
+    }
+  ]
+}

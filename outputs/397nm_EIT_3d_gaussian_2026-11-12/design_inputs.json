@@ -1,0 +1,98 @@
+{
+  "version": "EIT independent board v1",
+  "board_dimensions_mm": [
+    450.0,
+    450.0,
+    12.7
+  ],
+  "optical_height_mm": 12.7,
+  "whole_board_feet_height_mm": 15.0,
+  "input_from": "D/P V3 EIT PM OUT via a separate PM fiber",
+  "input_reference_mm": [
+    450.0,
+    415.0,
+    12.7
+  ],
+  "input_fiber_MFD_um": 3.3,
+  "input_collimator_EFL_mm": 4.6,
+  "input_fiber_spacing_model_mm": 4.605293052165283,
+  "input_spacing_change_um": 5.29305216528364,
+  "max_waist_diameter_relative_error": 0.04092387987457291,
+  "channels": {
+    "E1": {
+      "channel": "E1",
+      "y_mm": 335.0,
+      "output_y_mm": 275.0,
+      "RF_MHz": 180.0,
+      "focus_x_mm": 185.52086348863648,
+      "AOM_x_mm": 260.0,
+      "QWP_x_mm": 300.0,
+      "cat_x_mm": 333.64329143771477,
+      "selector_x_mm": 364.83829143771476,
+      "mirror_x_mm": 408.1939897777635,
+      "selector_radius_mm": 0.6,
+      "selector_center_offset_mm": 1.3204025701208768,
+      "source_path": {
+        "geometric_to_lens_center_mm": 585.5208634886365,
+        "equivalent_to_lens_front_mm": 574.0912732422814,
+        "PBS_count": 2,
+        "HWP_count": 2
+      }
+    },
+    "E2": {
+      "channel": "E2",
+      "y_mm": 220.0,
+      "output_y_mm": 160.0,
+      "RF_MHz": 180.0,
+      "focus_x_mm": 185.0424536906369,
+      "AOM_x_mm": 260.0,
+      "QWP_x_mm": 300.0,
+      "cat_x_mm": 333.64329143771477,
+      "selector_x_mm": 364.83829143771476,
+      "mirror_x_mm": 408.1939897777635,
+      "selector_radius_mm": 0.6,
+      "selector_center_offset_mm": 1.3204025701208768,
+      "source_path": {
+        "geometric_to_lens_center_mm": 700.0424536906369,
+        "equivalent_to_lens_front_mm": 683.4955683211043,
+        "PBS_count": 3,
+        "HWP_count": 3
+      }
+    },
+    "E3": {
+      "channel": "E3",
+      "y_mm": 105.0,
+      "output_y_mm": 45.0,
+      "RF_MHz": 180.0,
+      "focus_x_mm": 184.6803614946416,
+      "AOM_x_mm": 260.0,
+      "QWP_x_mm": 300.0,
+      "cat_x_mm": 333.64329143771477,
+      "selector_x_mm": 364.83829143771476,
+      "mirror_x_mm": 408.1939897777635,
+      "selector_radius_mm": 0.6,
+      "selector_center_offset_mm": 1.3204025701208768,
+      "source_path": {
+        "geometric_to_lens_center_mm": 814.6803614946416,
+        "equivalent_to_lens_front_mm": 793.0161810019316,
+        "PBS_count": 4,
+        "HWP_count": 4
+      }
+    }
+  },
+  "lens_prescription": {
+    "part": "LA4327-A",
+    "R_mm": 34.51,
+    "t_mm": 2.39,
+    "n": 1.4704474332726676,
+    "diameter_mm": 12.7,
+    "clear_aperture_mm": 11.43,
+    "source": "sources/LA4327-A/ctn017529-s03.zmx",
+    "CAD_source": "sources/LA4327-A/ctn017529-e0w.step",
+    "efl_397_mm": 73.3556983400487
+  },
+  "RF_status": "180 MHz geometric baseline in each arm; final transition and Zeeman calibration pending",
+  "polarization_status": "E1/E2/E3 independent PM outputs; ion-side sigma/pi preparation is downstream and not established by the cat-eye QWPs",
+  "power_split": "Three sequential adjustable HWP+PBS taps; ratios and power budget not specified",
+  "manufacturing_ready": false
+}

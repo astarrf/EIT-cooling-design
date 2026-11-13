@@ -1,0 +1,6984 @@
+{
+  "assembly": "397 nm EIT independent board v1",
+  "units": "STEP mm; GLB m",
+  "design": {
+    "version": "EIT independent board v1",
+    "board_dimensions_mm": [
+      450.0,
+      450.0,
+      12.7
+    ],
+    "optical_height_mm": 12.7,
+    "whole_board_feet_height_mm": 15.0,
+    "input_from": "D/P V3 EIT PM OUT via a separate PM fiber",
+    "input_reference_mm": [
+      450.0,
+      415.0,
+      12.7
+    ],
+    "input_fiber_MFD_um": 3.3,
+    "input_collimator_EFL_mm": 4.6,
+    "input_fiber_spacing_model_mm": 4.605293052165283,
+    "input_spacing_change_um": 5.29305216528364,
+    "max_waist_diameter_relative_error": 0.04092387987457291,
+    "channels": {
+      "E1": {
+        "channel": "E1",
+        "y_mm": 335.0,
+        "output_y_mm": 275.0,
+        "RF_MHz": 180.0,
+        "focus_x_mm": 185.52086348863648,
+        "AOM_x_mm": 260.0,
+        "QWP_x_mm": 300.0,
+        "cat_x_mm": 333.64329143771477,
+        "selector_x_mm": 364.83829143771476,
+        "mirror_x_mm": 408.1939897777635,
+        "selector_radius_mm": 0.6,
+        "selector_center_offset_mm": 1.3204025701208768,
+        "source_path": {
+          "geometric_to_lens_center_mm": 585.5208634886365,
+          "equivalent_to_lens_front_mm": 574.0912732422814,
+          "PBS_count": 2,
+          "HWP_count": 2
+        }
+      },
+      "E2": {
+        "channel": "E2",
+        "y_mm": 220.0,
+        "output_y_mm": 160.0,
+        "RF_MHz": 180.0,
+        "focus_x_mm": 185.0424536906369,
+        "AOM_x_mm": 260.0,
+        "QWP_x_mm": 300.0,
+        "cat_x_mm": 333.64329143771477,
+        "selector_x_mm": 364.83829143771476,
+        "mirror_x_mm": 408.1939897777635,
+        "selector_radius_mm": 0.6,
+        "selector_center_offset_mm": 1.3204025701208768,
+        "source_path": {
+          "geometric_to_lens_center_mm": 700.0424536906369,
+          "equivalent_to_lens_front_mm": 683.4955683211043,
+          "PBS_count": 3,
+          "HWP_count": 3
+        }
+      },
+      "E3": {
+        "channel": "E3",
+        "y_mm": 105.0,
+        "output_y_mm": 45.0,
+        "RF_MHz": 180.0,
+        "focus_x_mm": 184.6803614946416,
+        "AOM_x_mm": 260.0,
+        "QWP_x_mm": 300.0,
+        "cat_x_mm": 333.64329143771477,
+        "selector_x_mm": 364.83829143771476,
+        "mirror_x_mm": 408.1939897777635,
+        "selector_radius_mm": 0.6,
+        "selector_center_offset_mm": 1.3204025701208768,
+        "source_path": {
+          "geometric_to_lens_center_mm": 814.6803614946416,
+          "equivalent_to_lens_front_mm": 793.0161810019316,
+          "PBS_count": 4,
+          "HWP_count": 4
+        }
+      }
+    },
+    "lens_prescription": {
+      "part": "LA4327-A",
+      "R_mm": 34.51,
+      "t_mm": 2.39,
+      "n": 1.4704474332726676,
+      "diameter_mm": 12.7,
+      "clear_aperture_mm": 11.43,
+      "source": "sources/LA4327-A/ctn017529-s03.zmx",
+      "CAD_source": "sources/LA4327-A/ctn017529-e0w.step",
+      "efl_397_mm": 73.3556983400487
+    },
+    "RF_status": "180 MHz geometric baseline in each arm; final transition and Zeeman calibration pending",
+    "polarization_status": "E1/E2/E3 independent PM outputs; ion-side sigma/pi preparation is downstream and not established by the cat-eye QWPs",
+    "power_split": "Three sequential adjustable HWP+PBS taps; ratios and power budget not specified",
+    "manufacturing_ready": false
+  },
+  "optical_components": {
+    "M-IN": {
+      "reference": "M-IN",
+      "kind": "mirror",
+      "xyz_mm": [
+        65.0,
+        415.0,
+        12.7
+      ],
+      "normal": [
+        -1.0,
+        1.0,
+        0.0
+      ]
+    },
+    "PM INPUT": {
+      "reference": "PM INPUT",
+      "kind": "fiber_port",
+      "xyz_mm": [
+        450.0,
+        415.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ]
+    },
+    "H-TAP-E1": {
+      "reference": "H-TAP-E1",
+      "kind": "waveplate",
+      "xyz_mm": [
+        65.0,
+        375.0,
+        12.7
+      ],
+      "role": "branch power allocation"
+    },
+    "TAP-E1": {
+      "reference": "TAP-E1",
+      "kind": "PBS",
+      "xyz_mm": [
+        65.0,
+        335.0,
+        12.7
+      ],
+      "role": "sequential HWP/PBS tap: downstream bus continues, branch turns +X"
+    },
+    "H-IN-E1": {
+      "reference": "H-IN-E1",
+      "kind": "waveplate",
+      "xyz_mm": [
+        105.0,
+        335.0,
+        12.7
+      ],
+      "role": "double-pass input polarization"
+    },
+    "DP-PBS-E1": {
+      "reference": "DP-PBS-E1",
+      "kind": "PBS",
+      "xyz_mm": [
+        145.0,
+        335.0,
+        12.7
+      ],
+      "role": "forward transmission; orthogonal double-pass return exits -Y"
+    },
+    "LF-E1": {
+      "reference": "LF-E1",
+      "kind": "lens",
+      "xyz_mm": [
+        185.52086348863648,
+        335.0,
+        12.7
+      ],
+      "convex_first": true,
+      "part": "LA4327-A"
+    },
+    "AOM-E1": {
+      "reference": "AOM-E1",
+      "kind": "AOM",
+      "xyz_mm": [
+        260.0,
+        335.0,
+        12.7
+      ],
+      "model": "TEM-200-50-397",
+      "reference_axis_above_foot_mm": 6.2,
+      "carrier_thickness_mm": 6.499999999999999
+    },
+    "Q-CAT-E1": {
+      "reference": "Q-CAT-E1",
+      "kind": "waveplate",
+      "xyz_mm": [
+        300.0,
+        335.0,
+        12.7
+      ],
+      "role": "double-pass polarization rotation"
+    },
+    "LC-E1": {
+      "reference": "LC-E1",
+      "kind": "lens",
+      "xyz_mm": [
+        333.64329143771477,
+        335.0,
+        12.7
+      ],
+      "convex_first": false,
+      "part": "LA4327-A"
+    },
+    "SEL-E1": {
+      "reference": "SEL-E1",
+      "kind": "order_selector",
+      "xyz_mm": [
+        364.83829143771476,
+        336.3204025701209,
+        12.7
+      ],
+      "aperture_radius_mm": 0.6,
+      "zero_order_y_mm": 335.0,
+      "proposed_transverse_setup_mm": [
+        -2,
+        2
+      ]
+    },
+    "RET-E1": {
+      "reference": "RET-E1",
+      "kind": "mirror",
+      "xyz_mm": [
+        408.1939897777635,
+        335.0,
+        12.7
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "M-OUT-E1": {
+      "reference": "M-OUT-E1",
+      "kind": "mirror",
+      "xyz_mm": [
+        145.0,
+        275.0,
+        12.7
+      ],
+      "normal": [
+        -1.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "H-OUT-E1": {
+      "reference": "H-OUT-E1",
+      "kind": "waveplate",
+      "xyz_mm": [
+        195.0,
+        275.0,
+        12.7
+      ],
+      "role": "PM-fiber axis preparation"
+    },
+    "Q-OUT-E1": {
+      "reference": "Q-OUT-E1",
+      "kind": "waveplate",
+      "xyz_mm": [
+        235.0,
+        275.0,
+        12.7
+      ],
+      "role": "PM-fiber polarization preparation; not ion-side sigma/pi"
+    },
+    "PM OUT E1": {
+      "reference": "PM OUT E1",
+      "kind": "fiber_port",
+      "xyz_mm": [
+        450.0,
+        275.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ]
+    },
+    "H-TAP-E2": {
+      "reference": "H-TAP-E2",
+      "kind": "waveplate",
+      "xyz_mm": [
+        65.0,
+        277.5,
+        12.7
+      ],
+      "role": "branch power allocation"
+    },
+    "TAP-E2": {
+      "reference": "TAP-E2",
+      "kind": "PBS",
+      "xyz_mm": [
+        65.0,
+        220.0,
+        12.7
+      ],
+      "role": "sequential HWP/PBS tap: downstream bus continues, branch turns +X"
+    },
+    "H-IN-E2": {
+      "reference": "H-IN-E2",
+      "kind": "waveplate",
+      "xyz_mm": [
+        105.0,
+        220.0,
+        12.7
+      ],
+      "role": "double-pass input polarization"
+    },
+    "DP-PBS-E2": {
+      "reference": "DP-PBS-E2",
+      "kind": "PBS",
+      "xyz_mm": [
+        145.0,
+        220.0,
+        12.7
+      ],
+      "role": "forward transmission; orthogonal double-pass return exits -Y"
+    },
+    "LF-E2": {
+      "reference": "LF-E2",
+      "kind": "lens",
+      "xyz_mm": [
+        185.0424536906369,
+        220.0,
+        12.7
+      ],
+      "convex_first": true,
+      "part": "LA4327-A"
+    },
+    "AOM-E2": {
+      "reference": "AOM-E2",
+      "kind": "AOM",
+      "xyz_mm": [
+        260.0,
+        220.0,
+        12.7
+      ],
+      "model": "TEM-200-50-397",
+      "reference_axis_above_foot_mm": 6.2,
+      "carrier_thickness_mm": 6.499999999999999
+    },
+    "Q-CAT-E2": {
+      "reference": "Q-CAT-E2",
+      "kind": "waveplate",
+      "xyz_mm": [
+        300.0,
+        220.0,
+        12.7
+      ],
+      "role": "double-pass polarization rotation"
+    },
+    "LC-E2": {
+      "reference": "LC-E2",
+      "kind": "lens",
+      "xyz_mm": [
+        333.64329143771477,
+        220.0,
+        12.7
+      ],
+      "convex_first": false,
+      "part": "LA4327-A"
+    },
+    "SEL-E2": {
+      "reference": "SEL-E2",
+      "kind": "order_selector",
+      "xyz_mm": [
+        364.83829143771476,
+        221.32040257012088,
+        12.7
+      ],
+      "aperture_radius_mm": 0.6,
+      "zero_order_y_mm": 220.0,
+      "proposed_transverse_setup_mm": [
+        -2,
+        2
+      ]
+    },
+    "RET-E2": {
+      "reference": "RET-E2",
+      "kind": "mirror",
+      "xyz_mm": [
+        408.1939897777635,
+        220.0,
+        12.7
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "M-OUT-E2": {
+      "reference": "M-OUT-E2",
+      "kind": "mirror",
+      "xyz_mm": [
+        145.0,
+        160.0,
+        12.7
+      ],
+      "normal": [
+        -1.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "H-OUT-E2": {
+      "reference": "H-OUT-E2",
+      "kind": "waveplate",
+      "xyz_mm": [
+        195.0,
+        160.0,
+        12.7
+      ],
+      "role": "PM-fiber axis preparation"
+    },
+    "Q-OUT-E2": {
+      "reference": "Q-OUT-E2",
+      "kind": "waveplate",
+      "xyz_mm": [
+        235.0,
+        160.0,
+        12.7
+      ],
+      "role": "PM-fiber polarization preparation; not ion-side sigma/pi"
+    },
+    "PM OUT E2": {
+      "reference": "PM OUT E2",
+      "kind": "fiber_port",
+      "xyz_mm": [
+        450.0,
+        160.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ]
+    },
+    "H-TAP-E3": {
+      "reference": "H-TAP-E3",
+      "kind": "waveplate",
+      "xyz_mm": [
+        65.0,
+        162.5,
+        12.7
+      ],
+      "role": "branch power allocation"
+    },
+    "TAP-E3": {
+      "reference": "TAP-E3",
+      "kind": "PBS",
+      "xyz_mm": [
+        65.0,
+        105.0,
+        12.7
+      ],
+      "role": "sequential HWP/PBS tap: downstream bus continues, branch turns +X"
+    },
+    "H-IN-E3": {
+      "reference": "H-IN-E3",
+      "kind": "waveplate",
+      "xyz_mm": [
+        105.0,
+        105.0,
+        12.7
+      ],
+      "role": "double-pass input polarization"
+    },
+    "DP-PBS-E3": {
+      "reference": "DP-PBS-E3",
+      "kind": "PBS",
+      "xyz_mm": [
+        145.0,
+        105.0,
+        12.7
+      ],
+      "role": "forward transmission; orthogonal double-pass return exits -Y"
+    },
+    "LF-E3": {
+      "reference": "LF-E3",
+      "kind": "lens",
+      "xyz_mm": [
+        184.6803614946416,
+        105.0,
+        12.7
+      ],
+      "convex_first": true,
+      "part": "LA4327-A"
+    },
+    "AOM-E3": {
+      "reference": "AOM-E3",
+      "kind": "AOM",
+      "xyz_mm": [
+        260.0,
+        105.0,
+        12.7
+      ],
+      "model": "TEM-200-50-397",
+      "reference_axis_above_foot_mm": 6.2,
+      "carrier_thickness_mm": 6.499999999999999
+    },
+    "Q-CAT-E3": {
+      "reference": "Q-CAT-E3",
+      "kind": "waveplate",
+      "xyz_mm": [
+        300.0,
+        105.0,
+        12.7
+      ],
+      "role": "double-pass polarization rotation"
+    },
+    "LC-E3": {
+      "reference": "LC-E3",
+      "kind": "lens",
+      "xyz_mm": [
+        333.64329143771477,
+        105.0,
+        12.7
+      ],
+      "convex_first": false,
+      "part": "LA4327-A"
+    },
+    "SEL-E3": {
+      "reference": "SEL-E3",
+      "kind": "order_selector",
+      "xyz_mm": [
+        364.83829143771476,
+        106.32040257012088,
+        12.7
+      ],
+      "aperture_radius_mm": 0.6,
+      "zero_order_y_mm": 105.0,
+      "proposed_transverse_setup_mm": [
+        -2,
+        2
+      ]
+    },
+    "RET-E3": {
+      "reference": "RET-E3",
+      "kind": "mirror",
+      "xyz_mm": [
+        408.1939897777635,
+        105.0,
+        12.7
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "M-OUT-E3": {
+      "reference": "M-OUT-E3",
+      "kind": "mirror",
+      "xyz_mm": [
+        145.0,
+        45.0,
+        12.7
+      ],
+      "normal": [
+        -1.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "H-OUT-E3": {
+      "reference": "H-OUT-E3",
+      "kind": "waveplate",
+      "xyz_mm": [
+        195.0,
+        45.0,
+        12.7
+      ],
+      "role": "PM-fiber axis preparation"
+    },
+    "Q-OUT-E3": {
+      "reference": "Q-OUT-E3",
+      "kind": "waveplate",
+      "xyz_mm": [
+        235.0,
+        45.0,
+        12.7
+      ],
+      "role": "PM-fiber polarization preparation; not ion-side sigma/pi"
+    },
+    "PM OUT E3": {
+      "reference": "PM OUT E3",
+      "kind": "fiber_port",
+      "xyz_mm": [
+        450.0,
+        45.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ]
+    },
+    "BUS-DUMP": {
+      "reference": "BUS-DUMP",
+      "kind": "beam_dump",
+      "xyz_mm": [
+        65.0,
+        45.0,
+        12.7
+      ]
+    }
+  },
+  "ports": [
+    {
+      "reference": "PM INPUT",
+      "optical_reference_mm": [
+        450.0,
+        415.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "factory_hole_axes_mm": [
+        [
+          451.127,
+          406.6688,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          406.6688,
+          27.130062
+        ],
+        [
+          451.127,
+          423.3312,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          423.3312,
+          27.130062
+        ]
+      ]
+    },
+    {
+      "reference": "PM OUT E1",
+      "optical_reference_mm": [
+        450.0,
+        275.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "factory_hole_axes_mm": [
+        [
+          451.127,
+          266.6688,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          266.6688,
+          27.130062
+        ],
+        [
+          451.127,
+          283.3312,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          283.3312,
+          27.130062
+        ]
+      ]
+    },
+    {
+      "reference": "PM OUT E2",
+      "optical_reference_mm": [
+        450.0,
+        160.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "factory_hole_axes_mm": [
+        [
+          451.127,
+          151.6688,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          151.6688,
+          27.130062
+        ],
+        [
+          451.127,
+          168.3312,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          168.3312,
+          27.130062
+        ]
+      ]
+    },
+    {
+      "reference": "PM OUT E3",
+      "optical_reference_mm": [
+        450.0,
+        45.0,
+        12.7
+      ],
+      "connector_direction": [
+        1,
+        0,
+        0
+      ],
+      "factory_hole_axes_mm": [
+        [
+          451.127,
+          36.6688,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          36.6688,
+          27.130062
+        ],
+        [
+          451.127,
+          53.3312,
+          -1.7300620000000002
+        ],
+        [
+          451.127,
+          53.3312,
+          27.130062
+        ]
+      ]
+    }
+  ],
+  "direct_mounts": [
+    {
+      "reference": "M-IN",
+      "xy_mm": [
+        55.6488663721985,
+        424.35113362780146
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-TAP-E1",
+      "xy_mm": [
+        65.0,
+        374.603
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "TAP-E1",
+      "xy_mm": [
+        67.237,
+        335.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-IN-E1",
+      "xy_mm": [
+        105.39699999999999,
+        335.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "DP-PBS-E1",
+      "xy_mm": [
+        147.237,
+        335.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "LF-E1",
+      "xy_mm": [
+        185.52086348863648,
+        335.0
+      ],
+      "seat_z_mm": -3.3019999999999996,
+      "proposed_axial_travel_mm": 2.0
+    },
+    {
+      "reference": "Q-CAT-E1",
+      "xy_mm": [
+        300.397,
+        335.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "LC-E1",
+      "xy_mm": [
+        333.64329143771477,
+        335.0
+      ],
+      "seat_z_mm": -3.3019999999999996,
+      "proposed_axial_travel_mm": 2.0
+    },
+    {
+      "reference": "RET-E1",
+      "xy_mm": [
+        421.41848977776345,
+        335.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "M-OUT-E1",
+      "xy_mm": [
+        135.64886637219848,
+        265.64886637219854
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-OUT-E1",
+      "xy_mm": [
+        195.39700000000002,
+        275.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "Q-OUT-E1",
+      "xy_mm": [
+        235.39700000000002,
+        275.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-TAP-E2",
+      "xy_mm": [
+        65.0,
+        277.103
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "TAP-E2",
+      "xy_mm": [
+        67.237,
+        220.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-IN-E2",
+      "xy_mm": [
+        105.39699999999999,
+        220.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "DP-PBS-E2",
+      "xy_mm": [
+        147.237,
+        220.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "LF-E2",
+      "xy_mm": [
+        185.0424536906369,
+        220.0
+      ],
+      "seat_z_mm": -3.3019999999999996,
+      "proposed_axial_travel_mm": 2.0
+    },
+    {
+      "reference": "Q-CAT-E2",
+      "xy_mm": [
+        300.397,
+        220.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "LC-E2",
+      "xy_mm": [
+        333.64329143771477,
+        220.0
+      ],
+      "seat_z_mm": -3.3019999999999996,
+      "proposed_axial_travel_mm": 2.0
+    },
+    {
+      "reference": "RET-E2",
+      "xy_mm": [
+        421.41848977776345,
+        220.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "M-OUT-E2",
+      "xy_mm": [
+        135.64886637219848,
+        150.6488663721985
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-OUT-E2",
+      "xy_mm": [
+        195.39700000000002,
+        160.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "Q-OUT-E2",
+      "xy_mm": [
+        235.39700000000002,
+        160.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-TAP-E3",
+      "xy_mm": [
+        65.0,
+        162.10299999999998
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "TAP-E3",
+      "xy_mm": [
+        67.237,
+        105.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-IN-E3",
+      "xy_mm": [
+        105.39699999999999,
+        105.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "DP-PBS-E3",
+      "xy_mm": [
+        147.237,
+        105.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "LF-E3",
+      "xy_mm": [
+        184.6803614946416,
+        105.0
+      ],
+      "seat_z_mm": -3.3019999999999996,
+      "proposed_axial_travel_mm": 2.0
+    },
+    {
+      "reference": "Q-CAT-E3",
+      "xy_mm": [
+        300.397,
+        105.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "LC-E3",
+      "xy_mm": [
+        333.64329143771477,
+        105.0
+      ],
+      "seat_z_mm": -3.3019999999999996,
+      "proposed_axial_travel_mm": 2.0
+    },
+    {
+      "reference": "RET-E3",
+      "xy_mm": [
+        421.41848977776345,
+        105.0
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "M-OUT-E3",
+      "xy_mm": [
+        135.64886637219848,
+        35.6488663721985
+      ],
+      "seat_z_mm": 0.0,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "H-OUT-E3",
+      "xy_mm": [
+        195.39700000000002,
+        45.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    },
+    {
+      "reference": "Q-OUT-E3",
+      "xy_mm": [
+        235.39700000000002,
+        45.0
+      ],
+      "seat_z_mm": -1.2753000000000014,
+      "proposed_axial_travel_mm": 0
+    }
+  ],
+  "baseplate_features": [
+    {
+      "ref": "PM INPUT",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        403.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM INPUT",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        427.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM INPUT",
+      "type": "pocket",
+      "lo_mm": [
+        444.627,
+        396.5,
+        -8
+      ],
+      "hi_mm": [
+        450.1,
+        433.5,
+        0.1
+      ],
+      "note": "Open-edge clearance for low-axis L bracket and FiberPort flange"
+    },
+    {
+      "ref": "AOM-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        238.0,
+        328.6
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.25,
+      "note": "M3 blind pilot under coarse alignment slot; screw and thermal interface pending"
+    },
+    {
+      "ref": "AOM-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        282.0,
+        328.6
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.25,
+      "note": "M3 blind pilot under coarse alignment slot; screw and thermal interface pending"
+    },
+    {
+      "ref": "SEL-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        356.83829143771476,
+        336.3204025701209
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot beneath transverse selector slot; manual setup, not a motorized stage"
+    },
+    {
+      "ref": "PM OUT E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        263.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM OUT E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        287.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM OUT E1",
+      "type": "pocket",
+      "lo_mm": [
+        444.627,
+        256.5,
+        -8
+      ],
+      "hi_mm": [
+        450.1,
+        293.5,
+        0.1
+      ],
+      "note": "Open-edge clearance for low-axis L bracket and FiberPort flange"
+    },
+    {
+      "ref": "AOM-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        238.0,
+        213.6
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.25,
+      "note": "M3 blind pilot under coarse alignment slot; screw and thermal interface pending"
+    },
+    {
+      "ref": "AOM-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        282.0,
+        213.6
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.25,
+      "note": "M3 blind pilot under coarse alignment slot; screw and thermal interface pending"
+    },
+    {
+      "ref": "SEL-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        356.83829143771476,
+        221.32040257012088
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot beneath transverse selector slot; manual setup, not a motorized stage"
+    },
+    {
+      "ref": "PM OUT E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        148.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM OUT E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        172.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM OUT E2",
+      "type": "pocket",
+      "lo_mm": [
+        444.627,
+        141.5,
+        -8
+      ],
+      "hi_mm": [
+        450.1,
+        178.5,
+        0.1
+      ],
+      "note": "Open-edge clearance for low-axis L bracket and FiberPort flange"
+    },
+    {
+      "ref": "AOM-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        238.0,
+        98.6
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.25,
+      "note": "M3 blind pilot under coarse alignment slot; screw and thermal interface pending"
+    },
+    {
+      "ref": "AOM-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        282.0,
+        98.6
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.25,
+      "note": "M3 blind pilot under coarse alignment slot; screw and thermal interface pending"
+    },
+    {
+      "ref": "SEL-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        356.83829143771476,
+        106.32040257012088
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot beneath transverse selector slot; manual setup, not a motorized stage"
+    },
+    {
+      "ref": "PM OUT E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        33.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM OUT E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        429.0,
+        57.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "M4 blind pilot under L foot; exact thread/fastener release pending"
+    },
+    {
+      "ref": "PM OUT E3",
+      "type": "pocket",
+      "lo_mm": [
+        444.627,
+        26.5,
+        -8
+      ],
+      "hi_mm": [
+        450.1,
+        63.5,
+        0.1
+      ],
+      "note": "Open-edge clearance for low-axis L bracket and FiberPort flange"
+    },
+    {
+      "ref": "BUS-DUMP",
+      "type": "vertical hole",
+      "xy_mm": [
+        65.0,
+        35.0
+      ],
+      "z_mm": [
+        -10,
+        0.1
+      ],
+      "r_mm": 1.65,
+      "note": "Provisional attachment for future selected beam dump"
+    },
+    {
+      "ref": "M-IN",
+      "type": "vertical hole",
+      "xy_mm": [
+        55.6488663721985,
+        424.35113362780146
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "H-TAP-E1",
+      "type": "pocket",
+      "lo_mm": [
+        51.529019500149104,
+        366.75243764407907,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        78.4709804998509,
+        381.18356235592046,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-TAP-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        65.0,
+        374.603
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "TAP-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        67.237,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "H-IN-E1",
+      "type": "pocket",
+      "lo_mm": [
+        98.81643764407957,
+        321.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        113.24756235592098,
+        348.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-IN-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        105.39699999999999,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "DP-PBS-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        147.237,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "LF-E1",
+      "type": "pocket",
+      "lo_mm": [
+        178.21086338863648,
+        324.6099999,
+        -3.3019999999999996
+      ],
+      "hi_mm": [
+        192.83086358863648,
+        345.3900001,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "LF-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        185.52086348863648,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        -3.1019999999999994
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "Q-CAT-E1",
+      "type": "pocket",
+      "lo_mm": [
+        293.81643764407954,
+        321.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        308.24756235592093,
+        348.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "Q-CAT-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        300.397,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "LC-E1",
+      "type": "pocket",
+      "lo_mm": [
+        326.33329133771474,
+        324.6099999,
+        -3.3019999999999996
+      ],
+      "hi_mm": [
+        340.9532915377148,
+        345.3900001,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "LC-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        333.64329143771477,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        -3.1019999999999994
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "RET-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        421.41848977776345,
+        335.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "M-OUT-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        135.64886637219848,
+        265.64886637219854
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "H-OUT-E1",
+      "type": "pocket",
+      "lo_mm": [
+        188.81643764407957,
+        261.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        203.247562355921,
+        288.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-OUT-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        195.39700000000002,
+        275.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "Q-OUT-E1",
+      "type": "pocket",
+      "lo_mm": [
+        228.81643764407957,
+        261.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        243.247562355921,
+        288.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "Q-OUT-E1",
+      "type": "vertical hole",
+      "xy_mm": [
+        235.39700000000002,
+        275.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "H-TAP-E2",
+      "type": "pocket",
+      "lo_mm": [
+        51.529019500149104,
+        269.25243764407907,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        78.4709804998509,
+        283.68356235592046,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-TAP-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        65.0,
+        277.103
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "TAP-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        67.237,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "H-IN-E2",
+      "type": "pocket",
+      "lo_mm": [
+        98.81643764407957,
+        206.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        113.24756235592098,
+        233.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-IN-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        105.39699999999999,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "DP-PBS-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        147.237,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "LF-E2",
+      "type": "pocket",
+      "lo_mm": [
+        177.7324535906369,
+        209.60999990000002,
+        -3.3019999999999996
+      ],
+      "hi_mm": [
+        192.3524537906369,
+        230.39000009999998,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "LF-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        185.0424536906369,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        -3.1019999999999994
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "Q-CAT-E2",
+      "type": "pocket",
+      "lo_mm": [
+        293.81643764407954,
+        206.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        308.24756235592093,
+        233.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "Q-CAT-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        300.397,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "LC-E2",
+      "type": "pocket",
+      "lo_mm": [
+        326.33329133771474,
+        209.60999990000002,
+        -3.3019999999999996
+      ],
+      "hi_mm": [
+        340.9532915377148,
+        230.39000009999998,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "LC-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        333.64329143771477,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        -3.1019999999999994
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "RET-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        421.41848977776345,
+        220.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "M-OUT-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        135.64886637219848,
+        150.6488663721985
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "H-OUT-E2",
+      "type": "pocket",
+      "lo_mm": [
+        188.81643764407957,
+        146.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        203.247562355921,
+        173.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-OUT-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        195.39700000000002,
+        160.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "Q-OUT-E2",
+      "type": "pocket",
+      "lo_mm": [
+        228.81643764407957,
+        146.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        243.247562355921,
+        173.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "Q-OUT-E2",
+      "type": "vertical hole",
+      "xy_mm": [
+        235.39700000000002,
+        160.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "H-TAP-E3",
+      "type": "pocket",
+      "lo_mm": [
+        51.529019500149104,
+        154.252437644079,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        78.4709804998509,
+        168.68356235592043,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-TAP-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        65.0,
+        162.10299999999998
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "TAP-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        67.237,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "H-IN-E3",
+      "type": "pocket",
+      "lo_mm": [
+        98.81643764407957,
+        91.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        113.24756235592098,
+        118.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-IN-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        105.39699999999999,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "DP-PBS-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        147.237,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "LF-E3",
+      "type": "pocket",
+      "lo_mm": [
+        177.3703613946416,
+        94.6099999,
+        -3.3019999999999996
+      ],
+      "hi_mm": [
+        191.9903615946416,
+        115.3900001,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "LF-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        184.6803614946416,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        -3.1019999999999994
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "Q-CAT-E3",
+      "type": "pocket",
+      "lo_mm": [
+        293.81643764407954,
+        91.5290195001491,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        308.24756235592093,
+        118.4709804998509,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "Q-CAT-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        300.397,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "LC-E3",
+      "type": "pocket",
+      "lo_mm": [
+        326.33329133771474,
+        94.6099999,
+        -3.3019999999999996
+      ],
+      "hi_mm": [
+        340.9532915377148,
+        115.3900001,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "LC-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        333.64329143771477,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        -3.1019999999999994
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "RET-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        421.41848977776345,
+        105.0
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "M-OUT-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        135.64886637219848,
+        35.6488663721985
+      ],
+      "z_mm": [
+        -13,
+        0.2
+      ],
+      "r_mm": 1.65,
+      "note": "M4 pilot concept, top-access mirror fixing"
+    },
+    {
+      "ref": "H-OUT-E3",
+      "type": "pocket",
+      "lo_mm": [
+        188.81643764407957,
+        31.529019500149104,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        203.247562355921,
+        58.47098049985089,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "H-OUT-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        195.39700000000002,
+        45.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    },
+    {
+      "ref": "Q-OUT-E3",
+      "type": "pocket",
+      "lo_mm": [
+        228.81643764407957,
+        31.529019500149104,
+        -1.2753000000000014
+      ],
+      "hi_mm": [
+        243.247562355921,
+        58.47098049985089,
+        0.1
+      ],
+      "note": "Direct native holder seat; lens pockets include proposed +/-2 mm setup"
+    },
+    {
+      "ref": "Q-OUT-E3",
+      "type": "vertical hole",
+      "xy_mm": [
+        235.39700000000002,
+        45.0
+      ],
+      "z_mm": [
+        -13,
+        -1.0753000000000015
+      ],
+      "r_mm": 2.2,
+      "note": "Through clearance into native imperial bottom thread; screw length pending"
+    }
+  ],
+  "part_definitions": {
+    "MIRROR_DISC_12p7": {
+      "source": "Provisional 12.7 x 3 mm mirror substrate; actual 397 nm coating/thickness not selected",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -1.5000001,
+        6.3500001,
+        6.3500001,
+        1.5000001
+      ]
+    },
+    "WAVEPLATE_DISC_12p7": {
+      "source": "Provisional 397 nm waveplate substrate; 2 mm modeling assumption",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -1.0000001,
+        6.3500001,
+        6.3500001,
+        1.0000001
+      ]
+    },
+    "PBS_397_PENDING": {
+      "source": "Generic cube for an unselected 397 nm PBS; PBS101 excluded because its rated band starts at 420 nm",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -6.3500001,
+        -6.3500001,
+        -6.3500001,
+        6.3500001,
+        6.3500001,
+        6.3500001
+      ]
+    },
+    "POLARIS-K05S1": {
+      "source": "sources\\POLARIS-K05S1\\ttn023689-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -15.075977006551044,
+        -15.104674337550708,
+        -9.817764452408374,
+        13.628871779096743,
+        13.557621687520095,
+        9.752439530987036
+      ]
+    },
+    "PAF2A-5A": {
+      "source": "sources\\PAF2A-5A\\ttn210977-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -14.288268813542112,
+        -19.050768813542106,
+        -12.176768813542157,
+        14.288268813542105,
+        19.050768813542106,
+        6.934682115654085
+      ]
+    },
+    "PM INPUT_L": {
+      "source": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        419.99999985,
+        396.99999985,
+        -8.00000015,
+        451.12700015,
+        433.00000015,
+        34.00000015
+      ]
+    },
+    "RSP05": {
+      "source": "sources\\RSP05\\6576-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -11.970980499850896,
+        -13.97584790505336,
+        -5.715562355920419,
+        11.97098049985089,
+        11.80627680678746,
+        5.71556235592098
+      ]
+    },
+    "BSH05": {
+      "source": "sources\\BSH05\\ttn157497-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -12.55518966178089,
+        14.704269891252508,
+        -19.69798127645637,
+        5.225542432354916,
+        22.960001985388395,
+        -0.9012491823205573
+      ]
+    },
+    "LMR05": {
+      "source": "sources\\LMR05\\2606-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -8.890000099999995,
+        -16.0020001,
+        -7.6200000999999995,
+        8.890000099999995,
+        8.890000099999995,
+        1.0000000049301276e-07
+      ]
+    },
+    "LA4327-A": {
+      "source": "sources\\LA4327-A\\ctn017529-e0w.step",
+      "kind": "manufacturer_STEP",
+      "bounds": [
+        -5.584903803240619,
+        5.430342068747533,
+        7.5093678862110975,
+        7.115096396759381,
+        18.130342268747533,
+        9.899368086211096
+      ]
+    },
+    "AOM-E1_TEM200": {
+      "source": "Reconstructed from supplied 397 nm drawing. Base 42.8x13x3.2; body 30.6 wide, 6.2 deep, total height22.4 assumed. Reference window height6.2 and offset15 are provisional; true crystal and acoustic datum unknown.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        253.49999985,
+        307.19999985,
+        6.499999849999999,
+        266.50000015,
+        350.00000015,
+        28.90000015
+      ]
+    },
+    "AOM-E1_SMA": {
+      "source": "Illustrative upward SMA connector envelope; mating plug and cable bend not modeled.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        256.7999999,
+        333.7999999,
+        28.899999899999997,
+        263.2000001,
+        340.2000001,
+        35.9000001
+      ]
+    },
+    "AOM-E1_WASHER_0": {
+      "source": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        231.9999999,
+        322.5999999,
+        6.499999899999999,
+        244.0000001,
+        334.60000010000005,
+        7.500000099999999
+      ]
+    },
+    "AOM-E1_WASHER_1": {
+      "source": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        275.9999999,
+        322.5999999,
+        6.499999899999999,
+        288.0000001,
+        334.60000010000005,
+        7.500000099999999
+      ]
+    },
+    "AOM-E1_CARRIER": {
+      "source": "A 6.5 mm carrier raises the drawing reference axis6.2 to12.7 mm. Slots permit coarse alignment; final Bragg-angle mechanism and heat contact require vendor confirmation.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        229.99999985,
+        296.99999985,
+        -1.5e-07,
+        290.00000015,
+        361.00000015,
+        6.500000149999999
+      ]
+    },
+    "SEL-E1_APERTURE": {
+      "source": "Custom nominal 1.2 mm aperture centered on the calculated +1 ray. Foot slot proposes +/-2 mm transverse alignment. Edge absorption/coating, tolerance and an actual mechanism remain unselected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        351.83829128771475,
+        326.3204024201209,
+        -1.5e-07,
+        367.83829158771476,
+        346.3204027201209,
+        24.00000015
+      ]
+    },
+    "PM OUT E1_L": {
+      "source": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        419.99999985,
+        256.99999985,
+        -8.00000015,
+        451.12700015,
+        293.00000015,
+        34.00000015
+      ]
+    },
+    "AOM-E2_TEM200": {
+      "source": "Reconstructed from supplied 397 nm drawing. Base 42.8x13x3.2; body 30.6 wide, 6.2 deep, total height22.4 assumed. Reference window height6.2 and offset15 are provisional; true crystal and acoustic datum unknown.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        253.49999985,
+        192.19999984999998,
+        6.499999849999999,
+        266.50000015,
+        235.00000015,
+        28.90000015
+      ]
+    },
+    "AOM-E2_SMA": {
+      "source": "Illustrative upward SMA connector envelope; mating plug and cable bend not modeled.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        256.7999999,
+        218.79999990000002,
+        28.899999899999997,
+        263.2000001,
+        225.20000009999998,
+        35.9000001
+      ]
+    },
+    "AOM-E2_WASHER_0": {
+      "source": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        231.9999999,
+        207.5999999,
+        6.499999899999999,
+        244.0000001,
+        219.6000001,
+        7.500000099999999
+      ]
+    },
+    "AOM-E2_WASHER_1": {
+      "source": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        275.9999999,
+        207.5999999,
+        6.499999899999999,
+        288.0000001,
+        219.6000001,
+        7.500000099999999
+      ]
+    },
+    "AOM-E2_CARRIER": {
+      "source": "A 6.5 mm carrier raises the drawing reference axis6.2 to12.7 mm. Slots permit coarse alignment; final Bragg-angle mechanism and heat contact require vendor confirmation.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        229.99999985,
+        181.99999985,
+        -1.5e-07,
+        290.00000015,
+        246.00000015,
+        6.500000149999999
+      ]
+    },
+    "SEL-E2_APERTURE": {
+      "source": "Custom nominal 1.2 mm aperture centered on the calculated +1 ray. Foot slot proposes +/-2 mm transverse alignment. Edge absorption/coating, tolerance and an actual mechanism remain unselected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        351.83829128771475,
+        211.32040242012087,
+        -1.5e-07,
+        367.83829158771476,
+        231.32040272012088,
+        24.00000015
+      ]
+    },
+    "PM OUT E2_L": {
+      "source": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        419.99999985,
+        141.99999985,
+        -8.00000015,
+        451.12700015,
+        178.00000015,
+        34.00000015
+      ]
+    },
+    "AOM-E3_TEM200": {
+      "source": "Reconstructed from supplied 397 nm drawing. Base 42.8x13x3.2; body 30.6 wide, 6.2 deep, total height22.4 assumed. Reference window height6.2 and offset15 are provisional; true crystal and acoustic datum unknown.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        253.49999985,
+        77.19999985,
+        6.499999849999999,
+        266.50000015,
+        120.00000015,
+        28.90000015
+      ]
+    },
+    "AOM-E3_SMA": {
+      "source": "Illustrative upward SMA connector envelope; mating plug and cable bend not modeled.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        256.7999999,
+        103.7999999,
+        28.899999899999997,
+        263.2000001,
+        110.2000001,
+        35.9000001
+      ]
+    },
+    "AOM-E3_WASHER_0": {
+      "source": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        231.9999999,
+        92.5999999,
+        6.499999899999999,
+        244.0000001,
+        104.60000009999999,
+        7.500000099999999
+      ]
+    },
+    "AOM-E3_WASHER_1": {
+      "source": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        275.9999999,
+        92.5999999,
+        6.499999899999999,
+        288.0000001,
+        104.60000009999999,
+        7.500000099999999
+      ]
+    },
+    "AOM-E3_CARRIER": {
+      "source": "A 6.5 mm carrier raises the drawing reference axis6.2 to12.7 mm. Slots permit coarse alignment; final Bragg-angle mechanism and heat contact require vendor confirmation.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        229.99999985,
+        66.99999985,
+        -1.5e-07,
+        290.00000015,
+        131.00000015,
+        6.500000149999999
+      ]
+    },
+    "SEL-E3_APERTURE": {
+      "source": "Custom nominal 1.2 mm aperture centered on the calculated +1 ray. Foot slot proposes +/-2 mm transverse alignment. Edge absorption/coating, tolerance and an actual mechanism remain unselected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        351.83829128771475,
+        96.32040242012087,
+        -1.5e-07,
+        367.83829158771476,
+        116.32040272012088,
+        24.00000015
+      ]
+    },
+    "PM OUT E3_L": {
+      "source": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        419.99999985,
+        26.99999985,
+        -8.00000015,
+        451.12700015,
+        63.00000015,
+        34.00000015
+      ]
+    },
+    "BUS_DUMP": {
+      "source": "Terminal residual-power dump placeholder; actual absorber and thermal rating not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        54.9999999,
+        24.9999999,
+        -1e-07,
+        75.0000001,
+        45.0000001,
+        25.0000001
+      ]
+    },
+    "EIT_BASEPLATE": {
+      "source": "450x450x12.7 mm aluminum plate concept. Native holder seats, fixing holes and edge reliefs are modeled. Threads, cutter radii and tolerances not released.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        -1.5e-07,
+        -1.5e-07,
+        -12.70000015,
+        450.00000015,
+        450.00000015,
+        1.5e-07
+      ]
+    },
+    "BOARD_FOOT_0": {
+      "source": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        14.9999999,
+        14.9999999,
+        -27.7000001,
+        35.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    "BOARD_FOOT_1": {
+      "source": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        414.9999999,
+        14.9999999,
+        -27.7000001,
+        435.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    "BOARD_FOOT_2": {
+      "source": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        14.9999999,
+        414.9999999,
+        -27.7000001,
+        35.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    },
+    "BOARD_FOOT_3": {
+      "source": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "kind": "reconstructed_or_provisional",
+      "bounds": [
+        414.9999999,
+        414.9999999,
+        -27.7000001,
+        435.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    }
+  },
+  "instances": [
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-IN / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          58.30546654911636
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865475,
+          422.0537436957264
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-IN",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        43.43536038545776,
+        406.3890807033605,
+        -2.658674337550708,
+        75.77670795603551,
+        436.56463961454205,
+        26.003621687520095
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-IN / optic pending",
+      "transform_mm": [
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          63.93933982822018
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865475,
+          416.06066017177983
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-IN",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        58.38855149590578,
+        410.5098718394654,
+        6.3499999,
+        69.49012816053457,
+        421.61144850409426,
+        19.0500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "PM INPUT / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          462.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          415.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PM INPUT",
+      "notes": "Fiber connector faces +X, outside the right board edge. Mechanical aperture is a proxy for unknown internal principal planes.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        449.87223118645784,
+        400.7117311864579,
+        -6.350768813542107,
+        468.983682115654,
+        429.2882688135421,
+        31.750768813542106
+      ]
+    },
+    {
+      "part": "PM INPUT_L",
+      "name": "PM INPUT / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "PM INPUT",
+      "notes": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        419.99999985,
+        396.99999985,
+        -8.00000015,
+        451.12700015,
+        433.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-TAP-E1 / RSP05",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          373.968
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-TAP-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        53.029019500149104,
+        368.25243764407907,
+        -1.2758479050533607,
+        76.9709804998509,
+        379.68356235592046,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-TAP-E1 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          375.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-TAP-E1",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        58.6499999,
+        373.9999999,
+        6.349999899999999,
+        71.35000009999999,
+        376.0000001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "TAP-E1 / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          78.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          338.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.7046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "TAP-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        58.60061872354362,
+        326.10961033821906,
+        -0.0003301087474892895,
+        77.39735081767942,
+        343.890342432355,
+        8.255401985388398
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "TAP-E1 / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "TAP-E1",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        58.6499999,
+        328.64999989999995,
+        6.349999899999999,
+        71.35000009999999,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-IN-E1 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          106.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-IN-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        100.31643764407957,
+        323.0290195001491,
+        -1.2758479050533607,
+        111.74756235592098,
+        346.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-IN-E1 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          105.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-IN-E1",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        103.9999999,
+        328.64999989999995,
+        6.349999899999999,
+        106.0000001,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "DP-PBS-E1 / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          158.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          338.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.7046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "DP-PBS-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        138.60061872354365,
+        326.10961033821906,
+        -0.0003301087474892895,
+        157.39735081767944,
+        343.890342432355,
+        8.255401985388398
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "DP-PBS-E1 / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          145.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "DP-PBS-E1",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        138.6499999,
+        328.64999989999995,
+        6.349999899999999,
+        151.3500001,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "LF-E1 / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          189.33086348863648
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "LF-E1",
+      "notes": "Center-thickness midpoint is the optical position; axial adjustment in baseplate slot.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        181.71086338863648,
+        326.1099999,
+        -3.3020000999999994,
+        189.33086358863648,
+        343.8900001,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "LF-E1 / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          194.2252314748476
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          335.7650962967594
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524668
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "LF-E1",
+      "notes": "Factory glass solid. Convex face points upstream.",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        184.32586338863646,
+        328.64999989999995,
+        6.349999899999999,
+        186.71586358863647,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "AOM-E1_TEM200",
+      "name": "AOM-E1 / TEM-200-50-397 envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-E1",
+      "notes": "Reconstructed from supplied 397 nm drawing. Base 42.8x13x3.2; body 30.6 wide, 6.2 deep, total height22.4 assumed. Reference window height6.2 and offset15 are provisional; true crystal and acoustic datum unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        253.49999985,
+        307.19999985,
+        6.499999849999999,
+        266.50000015,
+        350.00000015,
+        28.90000015
+      ]
+    },
+    {
+      "part": "AOM-E1_SMA",
+      "name": "AOM-E1 / SMA reserve",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-E1",
+      "notes": "Illustrative upward SMA connector envelope; mating plug and cable bend not modeled.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        256.7999999,
+        333.7999999,
+        28.899999899999997,
+        263.2000001,
+        340.2000001,
+        35.9000001
+      ]
+    },
+    {
+      "part": "AOM-E1_WASHER_0",
+      "name": "AOM-E1 / carrier washer 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9da3a9",
+      "group": "AOM-E1",
+      "notes": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        231.9999999,
+        322.5999999,
+        6.499999899999999,
+        244.0000001,
+        334.60000010000005,
+        7.500000099999999
+      ]
+    },
+    {
+      "part": "AOM-E1_WASHER_1",
+      "name": "AOM-E1 / carrier washer 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9da3a9",
+      "group": "AOM-E1",
+      "notes": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        275.9999999,
+        322.5999999,
+        6.499999899999999,
+        288.0000001,
+        334.60000010000005,
+        7.500000099999999
+      ]
+    },
+    {
+      "part": "AOM-E1_CARRIER",
+      "name": "AOM-E1 / 6.5 mm carrier",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-E1",
+      "notes": "A 6.5 mm carrier raises the drawing reference axis6.2 to12.7 mm. Slots permit coarse alignment; final Bragg-angle mechanism and heat contact require vendor confirmation.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        229.99999985,
+        296.99999985,
+        -1.5e-07,
+        290.00000015,
+        361.00000015,
+        6.500000149999999
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-CAT-E1 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          301.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-CAT-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        295.31643764407954,
+        323.0290195001491,
+        -1.2758479050533607,
+        306.74756235592093,
+        346.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-CAT-E1 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          300.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-CAT-E1",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        298.9999999,
+        328.64999989999995,
+        6.349999899999999,
+        301.0000001,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "LC-E1 / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          337.45329143771477
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "LC-E1",
+      "notes": "Center-thickness midpoint is the optical position; axial adjustment in baseplate slot.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        329.83329133771474,
+        326.1099999,
+        -3.3020000999999994,
+        337.4532915377148,
+        343.8900001,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "LC-E1 / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          324.9389234515037
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          334.2349037032406
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524668
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "LC-E1",
+      "notes": "Factory glass solid. Plane face points toward AOM; convex face toward retro mirror.",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        332.44829133771475,
+        328.64999989999995,
+        6.349999899999999,
+        334.8382915377148,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "SEL-E1_APERTURE",
+      "name": "SEL-E1 / adjustable order aperture",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "SEL-E1",
+      "notes": "Custom nominal 1.2 mm aperture centered on the calculated +1 ray. Foot slot proposes +/-2 mm transverse alignment. Edge absorption/coating, tolerance and an actual mechanism remain unselected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        351.83829128771475,
+        326.3204024201209,
+        -1.5e-07,
+        367.83829158771476,
+        346.3204027201209,
+        24.00000015
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-E1 / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          417.91548977776347
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          334.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-E1",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        408.0977253253551,
+        319.670022993449,
+        -2.6586743375507096,
+        427.6679293087505,
+        348.3748717790967,
+        26.0036216875201
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-E1 / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          409.6939897777635
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          335.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-E1",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        408.19398967776345,
+        328.64999989999995,
+        6.349999899999999,
+        411.1939898777635,
+        341.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-OUT-E1 / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          137.9462563042736
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          268.3054665491164
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-OUT-E1",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        123.4353603854579,
+        253.43536038545778,
+        -2.658674337550708,
+        153.61091929663954,
+        285.7767079560355,
+        26.003621687520095
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-OUT-E1 / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          143.93933982822017
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          273.93933982822017
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-OUT-E1",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        138.38855149590577,
+        268.38855149590574,
+        6.3499999,
+        149.49012816053457,
+        279.4901281605346,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-OUT-E1 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          196.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          275.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-OUT-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        190.31643764407957,
+        263.0290195001491,
+        -1.2758479050533607,
+        201.747562355921,
+        286.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-OUT-E1 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          195.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          275.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-OUT-E1",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        193.9999999,
+        268.64999989999995,
+        6.349999899999999,
+        196.0000001,
+        281.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-OUT-E1 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          236.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          275.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-OUT-E1",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        230.31643764407957,
+        263.0290195001491,
+        -1.2758479050533607,
+        241.747562355921,
+        286.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-OUT-E1 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          235.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          275.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-OUT-E1",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        233.9999999,
+        268.64999989999995,
+        6.349999899999999,
+        236.0000001,
+        281.35000010000005,
+        19.0500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "PM OUT E1 / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          462.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          275.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PM OUT E1",
+      "notes": "Fiber connector faces +X, outside the right board edge. Mechanical aperture is a proxy for unknown internal principal planes.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        449.87223118645784,
+        260.7117311864579,
+        -6.350768813542107,
+        468.983682115654,
+        289.2882688135421,
+        31.750768813542106
+      ]
+    },
+    {
+      "part": "PM OUT E1_L",
+      "name": "PM OUT E1 / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "PM OUT E1",
+      "notes": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        419.99999985,
+        256.99999985,
+        -8.00000015,
+        451.12700015,
+        293.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-TAP-E2 / RSP05",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          276.468
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-TAP-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        53.029019500149104,
+        270.75243764407907,
+        -1.2758479050533607,
+        76.9709804998509,
+        282.18356235592046,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-TAP-E2 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          277.5
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-TAP-E2",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        58.6499999,
+        276.4999999,
+        6.349999899999999,
+        71.35000009999999,
+        278.5000001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "TAP-E2 / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          78.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          223.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.7046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "TAP-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        58.60061872354362,
+        211.1096103382191,
+        -0.0003301087474892895,
+        77.39735081767942,
+        228.89034243235494,
+        8.255401985388398
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "TAP-E2 / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "TAP-E2",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        58.6499999,
+        213.6499999,
+        6.349999899999999,
+        71.35000009999999,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-IN-E2 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          106.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-IN-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        100.31643764407957,
+        208.0290195001491,
+        -1.2758479050533607,
+        111.74756235592098,
+        231.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-IN-E2 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          105.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-IN-E2",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        103.9999999,
+        213.6499999,
+        6.349999899999999,
+        106.0000001,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "DP-PBS-E2 / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          158.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          223.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.7046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "DP-PBS-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        138.60061872354365,
+        211.1096103382191,
+        -0.0003301087474892895,
+        157.39735081767944,
+        228.89034243235494,
+        8.255401985388398
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "DP-PBS-E2 / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          145.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "DP-PBS-E2",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        138.6499999,
+        213.6499999,
+        6.349999899999999,
+        151.3500001,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "LF-E2 / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          188.8524536906369
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "LF-E2",
+      "notes": "Center-thickness midpoint is the optical position; axial adjustment in baseplate slot.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        181.2324535906369,
+        211.10999990000002,
+        -3.3020000999999994,
+        188.8524537906369,
+        228.89000009999998,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "LF-E2 / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          193.74682167684801
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          220.7650962967594
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524668
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "LF-E2",
+      "notes": "Factory glass solid. Convex face points upstream.",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        183.8474535906369,
+        213.6499999,
+        6.349999899999999,
+        186.2374537906369,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "AOM-E2_TEM200",
+      "name": "AOM-E2 / TEM-200-50-397 envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-E2",
+      "notes": "Reconstructed from supplied 397 nm drawing. Base 42.8x13x3.2; body 30.6 wide, 6.2 deep, total height22.4 assumed. Reference window height6.2 and offset15 are provisional; true crystal and acoustic datum unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        253.49999985,
+        192.19999984999998,
+        6.499999849999999,
+        266.50000015,
+        235.00000015,
+        28.90000015
+      ]
+    },
+    {
+      "part": "AOM-E2_SMA",
+      "name": "AOM-E2 / SMA reserve",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-E2",
+      "notes": "Illustrative upward SMA connector envelope; mating plug and cable bend not modeled.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        256.7999999,
+        218.79999990000002,
+        28.899999899999997,
+        263.2000001,
+        225.20000009999998,
+        35.9000001
+      ]
+    },
+    {
+      "part": "AOM-E2_WASHER_0",
+      "name": "AOM-E2 / carrier washer 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9da3a9",
+      "group": "AOM-E2",
+      "notes": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        231.9999999,
+        207.5999999,
+        6.499999899999999,
+        244.0000001,
+        219.6000001,
+        7.500000099999999
+      ]
+    },
+    {
+      "part": "AOM-E2_WASHER_1",
+      "name": "AOM-E2 / carrier washer 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9da3a9",
+      "group": "AOM-E2",
+      "notes": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        275.9999999,
+        207.5999999,
+        6.499999899999999,
+        288.0000001,
+        219.6000001,
+        7.500000099999999
+      ]
+    },
+    {
+      "part": "AOM-E2_CARRIER",
+      "name": "AOM-E2 / 6.5 mm carrier",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-E2",
+      "notes": "A 6.5 mm carrier raises the drawing reference axis6.2 to12.7 mm. Slots permit coarse alignment; final Bragg-angle mechanism and heat contact require vendor confirmation.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        229.99999985,
+        181.99999985,
+        -1.5e-07,
+        290.00000015,
+        246.00000015,
+        6.500000149999999
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-CAT-E2 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          301.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-CAT-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        295.31643764407954,
+        208.0290195001491,
+        -1.2758479050533607,
+        306.74756235592093,
+        231.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-CAT-E2 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          300.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-CAT-E2",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        298.9999999,
+        213.6499999,
+        6.349999899999999,
+        301.0000001,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "LC-E2 / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          337.45329143771477
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "LC-E2",
+      "notes": "Center-thickness midpoint is the optical position; axial adjustment in baseplate slot.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        329.83329133771474,
+        211.10999990000002,
+        -3.3020000999999994,
+        337.4532915377148,
+        228.89000009999998,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "LC-E2 / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          324.9389234515037
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          219.2349037032406
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524668
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "LC-E2",
+      "notes": "Factory glass solid. Plane face points toward AOM; convex face toward retro mirror.",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        332.44829133771475,
+        213.6499999,
+        6.349999899999999,
+        334.8382915377148,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "SEL-E2_APERTURE",
+      "name": "SEL-E2 / adjustable order aperture",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "SEL-E2",
+      "notes": "Custom nominal 1.2 mm aperture centered on the calculated +1 ray. Foot slot proposes +/-2 mm transverse alignment. Edge absorption/coating, tolerance and an actual mechanism remain unselected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        351.83829128771475,
+        211.32040242012087,
+        -1.5e-07,
+        367.83829158771476,
+        231.32040272012088,
+        24.00000015
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-E2 / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          417.91548977776347
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          219.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-E2",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        408.0977253253551,
+        204.67002299344895,
+        -2.6586743375507096,
+        427.6679293087505,
+        233.37487177909676,
+        26.0036216875201
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-E2 / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          409.6939897777635
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          220.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-E2",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        408.19398967776345,
+        213.6499999,
+        6.349999899999999,
+        411.1939898777635,
+        226.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-OUT-E2 / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          137.9462563042736
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          153.30546654911637
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-OUT-E2",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        123.4353603854579,
+        138.43536038545778,
+        -2.658674337550708,
+        153.61091929663954,
+        170.77670795603552,
+        26.003621687520095
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-OUT-E2 / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          143.93933982822017
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          158.93933982822017
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-OUT-E2",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        138.38855149590577,
+        153.38855149590577,
+        6.3499999,
+        149.49012816053457,
+        164.49012816053457,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-OUT-E2 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          196.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          160.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-OUT-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        190.31643764407957,
+        148.0290195001491,
+        -1.2758479050533607,
+        201.747562355921,
+        171.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-OUT-E2 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          195.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          160.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-OUT-E2",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        193.9999999,
+        153.6499999,
+        6.349999899999999,
+        196.0000001,
+        166.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-OUT-E2 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          236.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          160.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-OUT-E2",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        230.31643764407957,
+        148.0290195001491,
+        -1.2758479050533607,
+        241.747562355921,
+        171.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-OUT-E2 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          235.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          160.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-OUT-E2",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        233.9999999,
+        153.6499999,
+        6.349999899999999,
+        236.0000001,
+        166.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "PM OUT E2 / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          462.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          160.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PM OUT E2",
+      "notes": "Fiber connector faces +X, outside the right board edge. Mechanical aperture is a proxy for unknown internal principal planes.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        449.87223118645784,
+        145.7117311864579,
+        -6.350768813542107,
+        468.983682115654,
+        174.2882688135421,
+        31.750768813542106
+      ]
+    },
+    {
+      "part": "PM OUT E2_L",
+      "name": "PM OUT E2 / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "PM OUT E2",
+      "notes": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        419.99999985,
+        141.99999985,
+        -8.00000015,
+        451.12700015,
+        178.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-TAP-E3 / RSP05",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          161.468
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-TAP-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        53.029019500149104,
+        155.752437644079,
+        -1.2758479050533607,
+        76.9709804998509,
+        167.18356235592043,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-TAP-E3 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          162.5
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-TAP-E3",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        58.6499999,
+        161.4999999,
+        6.349999899999999,
+        71.35000009999999,
+        163.5000001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "TAP-E3 / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          78.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          108.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.7046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "TAP-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        58.60061872354362,
+        96.10961033821911,
+        -0.0003301087474892895,
+        77.39735081767942,
+        113.89034243235491,
+        8.255401985388398
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "TAP-E3 / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          65.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "TAP-E3",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        58.6499999,
+        98.64999990000001,
+        6.349999899999999,
+        71.35000009999999,
+        111.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-IN-E3 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          106.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-IN-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        100.31643764407957,
+        93.0290195001491,
+        -1.2758479050533607,
+        111.74756235592098,
+        116.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-IN-E3 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          105.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-IN-E3",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        103.9999999,
+        98.64999990000001,
+        6.349999899999999,
+        106.0000001,
+        111.35000009999999,
+        19.0500001
+      ]
+    },
+    {
+      "part": "BSH05",
+      "name": "DP-PBS-E3 / BSH05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          158.2986
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          108.6648
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -14.7046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "DP-PBS-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        138.60061872354365,
+        96.10961033821911,
+        -0.0003301087474892895,
+        157.39735081767944,
+        113.89034243235491,
+        8.255401985388398
+      ]
+    },
+    {
+      "part": "PBS_397_PENDING",
+      "name": "DP-PBS-E3 / 397 nm cube pending",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          145.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "DP-PBS-E3",
+      "notes": "",
+      "opacity": 0.5,
+      "world_bbox_mm": [
+        138.6499999,
+        98.64999990000001,
+        6.349999899999999,
+        151.3500001,
+        111.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "LF-E3 / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          188.4903614946416
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "LF-E3",
+      "notes": "Center-thickness midpoint is the optical position; axial adjustment in baseplate slot.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        180.8703613946416,
+        96.1099999,
+        -3.3020000999999994,
+        188.4903615946416,
+        113.8900001,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "LF-E3 / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          193.38472948085268
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          105.76509629675938
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524668
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "LF-E3",
+      "notes": "Factory glass solid. Convex face points upstream.",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        183.48536139464156,
+        98.64999990000001,
+        6.349999899999999,
+        185.87536159464156,
+        111.35000009999999,
+        19.0500001
+      ]
+    },
+    {
+      "part": "AOM-E3_TEM200",
+      "name": "AOM-E3 / TEM-200-50-397 envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-E3",
+      "notes": "Reconstructed from supplied 397 nm drawing. Base 42.8x13x3.2; body 30.6 wide, 6.2 deep, total height22.4 assumed. Reference window height6.2 and offset15 are provisional; true crystal and acoustic datum unknown.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        253.49999985,
+        77.19999985,
+        6.499999849999999,
+        266.50000015,
+        120.00000015,
+        28.90000015
+      ]
+    },
+    {
+      "part": "AOM-E3_SMA",
+      "name": "AOM-E3 / SMA reserve",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#c99941",
+      "group": "AOM-E3",
+      "notes": "Illustrative upward SMA connector envelope; mating plug and cable bend not modeled.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        256.7999999,
+        103.7999999,
+        28.899999899999997,
+        263.2000001,
+        110.2000001,
+        35.9000001
+      ]
+    },
+    {
+      "part": "AOM-E3_WASHER_0",
+      "name": "AOM-E3 / carrier washer 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9da3a9",
+      "group": "AOM-E3",
+      "notes": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        231.9999999,
+        92.5999999,
+        6.499999899999999,
+        244.0000001,
+        104.60000009999999,
+        7.500000099999999
+      ]
+    },
+    {
+      "part": "AOM-E3_WASHER_1",
+      "name": "AOM-E3 / carrier washer 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#9da3a9",
+      "group": "AOM-E3",
+      "notes": "Oversized clamp washer over coarse in-plane slot; fastening details provisional.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        275.9999999,
+        92.5999999,
+        6.499999899999999,
+        288.0000001,
+        104.60000009999999,
+        7.500000099999999
+      ]
+    },
+    {
+      "part": "AOM-E3_CARRIER",
+      "name": "AOM-E3 / 6.5 mm carrier",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "AOM-E3",
+      "notes": "A 6.5 mm carrier raises the drawing reference axis6.2 to12.7 mm. Slots permit coarse alignment; final Bragg-angle mechanism and heat contact require vendor confirmation.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        229.99999985,
+        66.99999985,
+        -1.5e-07,
+        290.00000015,
+        131.00000015,
+        6.500000149999999
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-CAT-E3 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          301.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-CAT-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        295.31643764407954,
+        93.0290195001491,
+        -1.2758479050533607,
+        306.74756235592093,
+        116.9709804998509,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-CAT-E3 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          300.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-CAT-E3",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        298.9999999,
+        98.64999990000001,
+        6.349999899999999,
+        301.0000001,
+        111.35000009999999,
+        19.0500001
+      ]
+    },
+    {
+      "part": "LMR05",
+      "name": "LC-E3 / LMR05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          337.45329143771477
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "LC-E3",
+      "notes": "Center-thickness midpoint is the optical position; axial adjustment in baseplate slot.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        329.83329133771474,
+        96.1099999,
+        -3.3020000999999994,
+        337.4532915377148,
+        113.8900001,
+        21.590000099999997
+      ]
+    },
+    {
+      "part": "LA4327-A",
+      "name": "LC-E3 / LA4327-A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          324.9389234515037
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          104.23490370324062
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.9196578312524668
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#71c6d4",
+      "group": "LC-E3",
+      "notes": "Factory glass solid. Plane face points toward AOM; convex face toward retro mirror.",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        332.44829133771475,
+        98.64999990000001,
+        6.349999899999999,
+        334.8382915377148,
+        111.35000009999999,
+        19.0500001
+      ]
+    },
+    {
+      "part": "SEL-E3_APERTURE",
+      "name": "SEL-E3 / adjustable order aperture",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "SEL-E3",
+      "notes": "Custom nominal 1.2 mm aperture centered on the calculated +1 ray. Foot slot proposes +/-2 mm transverse alignment. Edge absorption/coating, tolerance and an actual mechanism remain unselected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        351.83829128771475,
+        96.32040242012087,
+        -1.5e-07,
+        367.83829158771476,
+        116.32040272012088,
+        24.00000015
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "RET-E3 / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          417.91548977776347
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          104.746
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "RET-E3",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        408.0977253253551,
+        89.67002299344895,
+        -2.6586743375507096,
+        427.6679293087505,
+        118.37487177909674,
+        26.0036216875201
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "RET-E3 / optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          409.6939897777635
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          105.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "RET-E3",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        408.19398967776345,
+        98.64999990000001,
+        6.349999899999999,
+        411.1939898777635,
+        111.35000009999999,
+        19.0500001
+      ]
+    },
+    {
+      "part": "POLARIS-K05S1",
+      "name": "M-OUT-E3 / POLARIS-K05S1",
+      "transform_mm": [
+        [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          137.9462563042736
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          38.30546654911636
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.446
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "M-OUT-E3",
+      "notes": "Inferred front optical face; final substrate seating needs actual mirror thickness.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        123.4353603854579,
+        23.435360385457763,
+        -2.658674337550708,
+        153.61091929663954,
+        55.7767079560355,
+        26.003621687520095
+      ]
+    },
+    {
+      "part": "MIRROR_DISC_12p7",
+      "name": "M-OUT-E3 / optic pending",
+      "transform_mm": [
+        [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          143.93933982822017
+        ],
+        [
+          -0.7071067811865475,
+          0.0,
+          -0.7071067811865475,
+          43.93933982822018
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "M-OUT-E3",
+      "notes": "",
+      "opacity": 0.8,
+      "world_bbox_mm": [
+        138.38855149590577,
+        38.38855149590578,
+        6.3499999,
+        149.49012816053457,
+        49.490128160534574,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "H-OUT-E3 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          196.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          45.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "H-OUT-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        190.31643764407957,
+        33.029019500149104,
+        -1.2758479050533607,
+        201.747562355921,
+        56.97098049985089,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "H-OUT-E3 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          195.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          45.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "H-OUT-E3",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        193.9999999,
+        38.6499999,
+        6.349999899999999,
+        196.0000001,
+        51.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "RSP05",
+      "name": "Q-OUT-E3 / RSP05",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          236.032
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          45.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "Q-OUT-E3",
+      "notes": "",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        230.31643764407957,
+        33.029019500149104,
+        -1.2758479050533607,
+        241.747562355921,
+        56.97098049985089,
+        24.506276806787458
+      ]
+    },
+    {
+      "part": "WAVEPLATE_DISC_12p7",
+      "name": "Q-OUT-E3 / 397 nm optic pending",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          235.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          45.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#e5ac4a",
+      "group": "Q-OUT-E3",
+      "notes": "",
+      "opacity": 0.65,
+      "world_bbox_mm": [
+        233.9999999,
+        38.6499999,
+        6.349999899999999,
+        236.0000001,
+        51.3500001,
+        19.0500001
+      ]
+    },
+    {
+      "part": "PAF2A-5A",
+      "name": "PM OUT E3 / PAF2A-5A",
+      "transform_mm": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          462.049
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          45.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          12.7
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#445569",
+      "group": "PM OUT E3",
+      "notes": "Fiber connector faces +X, outside the right board edge. Mechanical aperture is a proxy for unknown internal principal planes.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        449.87223118645784,
+        30.711731186457886,
+        -6.350768813542107,
+        468.983682115654,
+        59.28826881354211,
+        31.750768813542106
+      ]
+    },
+    {
+      "part": "PM OUT E3_L",
+      "name": "PM OUT E3 / edge L bracket",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#b5a28a",
+      "group": "PM OUT E3",
+      "notes": "Custom 6 mm upright and4 mm foot,36 mm wide. PAF factory four-hole pattern reproduced; 1.8 mm nominal pilots for a proposed #2-56 mounting interface.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        419.99999985,
+        26.99999985,
+        -8.00000015,
+        451.12700015,
+        63.00000015,
+        34.00000015
+      ]
+    },
+    {
+      "part": "BUS_DUMP",
+      "name": "BUS dump / absorbing envelope",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#303943",
+      "group": "BUS-DUMP",
+      "notes": "Terminal residual-power dump placeholder; actual absorber and thermal rating not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        54.9999999,
+        24.9999999,
+        -1e-07,
+        75.0000001,
+        45.0000001,
+        25.0000001
+      ]
+    },
+    {
+      "part": "EIT_BASEPLATE",
+      "name": "Baseplate / EIT direct mounting",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#d8dde1",
+      "group": "board",
+      "notes": "450x450x12.7 mm aluminum plate concept. Native holder seats, fixing holes and edge reliefs are modeled. Threads, cutter radii and tolerances not released.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        -1.5e-07,
+        -1.5e-07,
+        -12.70000015,
+        450.00000015,
+        450.00000015,
+        1.5e-07
+      ]
+    },
+    {
+      "part": "BOARD_FOOT_0",
+      "name": "Board foot 1",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        14.9999999,
+        14.9999999,
+        -27.7000001,
+        35.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "BOARD_FOOT_1",
+      "name": "Board foot 2",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        414.9999999,
+        14.9999999,
+        -27.7000001,
+        435.0000001,
+        35.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "BOARD_FOOT_2",
+      "name": "Board foot 3",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        14.9999999,
+        414.9999999,
+        -27.7000001,
+        35.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    },
+    {
+      "part": "BOARD_FOOT_3",
+      "name": "Board foot 4",
+      "transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": "#6c7e88",
+      "group": "board_foot",
+      "notes": "15 mm whole-board foot envelope; table fixing and level adjustment not selected.",
+      "opacity": 1.0,
+      "world_bbox_mm": [
+        414.9999999,
+        414.9999999,
+        -27.7000001,
+        435.0000001,
+        435.0000001,
+        -12.6999999
+      ]
+    }
+  ],
+  "plate_volume_mm3": 2544236.353156803,
+  "plate_intersection_checks": [
+    {
+      "name": "M-IN / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM INPUT / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM INPUT / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-TAP-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-IN-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E1 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-CAT-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E1 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-E1 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-OUT-E1 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-OUT-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-OUT-E1 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E1 / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E1 / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-TAP-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-IN-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E2 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-CAT-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E2 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-E2 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-OUT-E2 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-OUT-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-OUT-E2 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E2 / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E2 / edge L bracket",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-TAP-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-IN-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LF-E3 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-CAT-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "LC-E3 / LMR05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "RET-E3 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "M-OUT-E3 / POLARIS-K05S1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "H-OUT-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "Q-OUT-E3 / RSP05",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E3 / PAF2A-5A",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "PM OUT E3 / edge L bracket",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "cross_group_candidates": [],
+  "step_bytes": 50783605,
+  "manufacturing_ready": false,
+  "limits": [
+    "AOM enclosure reconstructed from limited dimensioned perspective; window and interaction datums not certified.",
+    "PBS, waveplates, mirror substrates, order apertures and dump remain provisional. Native manufacturer optical/mechanical seat offsets need final hardware checks.",
+    "All screw threads, full fasteners, cable boots/bends, thermal contact, fine Bragg-angle adjustment, motion range and tolerances require detailed release.",
+    "AOM carriers are6.5 mm nominal; this follows the unverified6.2 mm drawing optical reference height.",
+    "No total optical efficiency, RF tuning efficiency, input power or ion-side polarization result is certified."
+  ]
+}

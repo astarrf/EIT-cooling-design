@@ -1,0 +1,120 @@
+{
+  "id": "5eba1779-5f56-4b31-8bb1-2281a40d1ef4",
+  "code": "POLARIS-K05S1",
+  "name": "POLARIS-K05S1",
+  "assets": [
+    {
+      "id": "fd438bb6-b439-4aaf-a58c-a4e64d9a9d6e",
+      "name": "TTN023689-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.pdf?v=0116021918",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.pdf?v=0116021918"
+    },
+    {
+      "id": "00600a0f-56b7-4d0e-a872-215ec869e5ea",
+      "name": "TTN023689-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.dxf?v=0116021918",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.dxf?v=0116021918"
+    },
+    {
+      "id": "3d33f61c-f189-4da2-a898-c39b24ac1a75",
+      "name": "TTN023689-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.sldprt?v=0116021919",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.sldprt?v=0116021919"
+    },
+    {
+      "id": "8286fc90-d70b-482e-85eb-7d409454529a",
+      "name": "TTN023689-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.html?v=0116021920",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.html?v=0116021920"
+    },
+    {
+      "id": "ee2a5f43-7e57-4c6c-9242-9b543d06e047",
+      "name": "TTN023689-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.step?v=0116021926",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-e0w.step?v=0116021926"
+    },
+    {
+      "id": "8436a008-a0be-4d63-807b-c77e23c5a9ed",
+      "name": "TTN023689-S01.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-s01.pdf?v=0116021927",
+      "mimeType": null,
+      "group": "Spec Sheet",
+      "description": "Spec Sheet",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/p/po/pol/polaris-k05s1/ttn023689-s01.pdf?v=0116021927"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "Title",
+      "content": "Polaris<sup>®</sup> Ø1/2\" Mirror Mount, 2 Low-Profile Hex Adjusters"
+    },
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Polaris® Side Optic Retention Mounts for Ø1/2\" Optics"
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/polaris-r-side-optic-retention-mounts-for-half-inch-optics"
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Polaris\\u00AE Side Optic Retention Mounts for \\u00D81/2\\u0022 Optics\",\"/polaris-r-side-optic-retention-mounts-for-half-inch-optics\"],[\"Side Optic Retention Polaris Mirror Mounts\",\"/side-optic-retention-polaris-mirror-mounts\"],[\"Stainless Steel Polaris\\u00AE Kinematic Mounts\",\"/stainless-steel-polaris-r-kinematic-mounts\"],[\"Polaris\\u00AE Mirror Mounts\",\"/polaris-r-mirror-mounts\"],[\"Optical Mirror Mounts\",\"/optical-mirror-mounts\"],[\"Optomechanical Mounts\",\"/optomechanical-mounts\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"POLARIS-K05S1\",\"/item/polaris-k05s1\"]]"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/polaris-k05s1"
+    }
+  ]
+}

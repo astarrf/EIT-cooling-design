@@ -1,0 +1,111 @@
+{
+  "id": "b04461a3-ebb6-4c31-b2e7-1721b34815fc",
+  "code": "TR1",
+  "name": "TR1",
+  "assets": [
+    {
+      "id": "823ed453-5159-4962-b964-abda5b669b76",
+      "name": "0333-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.pdf?v=0116032821",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.pdf?v=0116032821"
+    },
+    {
+      "id": "c8b39552-662e-44a9-b915-945f0593bc00",
+      "name": "0333-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.dxf?v=0116032822",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.dxf?v=0116032822"
+    },
+    {
+      "id": "3b79398b-386a-42c8-9c8a-eae8739c6390",
+      "name": "0333-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.sldprt?v=0116032822",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.sldprt?v=0116032822"
+    },
+    {
+      "id": "bcc640a1-cf7b-4181-be06-5d22e3ecd91d",
+      "name": "0333-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.step?v=0116032823",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.step?v=0116032823"
+    },
+    {
+      "id": "3260071f-361d-4cb7-9325-4b42238fe056",
+      "name": "0333-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/t/tr/tr1/tr1/0333-e0w.html?v=0116032823",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/t/tr/tr1/tr1/0333-e0w.html?v=0116032823"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/optical-posts-half-inch-and-12-mm"
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/tr1"
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Optical Posts: Ø1/2\" and Ø12 mm"
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Optical Posts: \\u00D81/2\\u0022 and \\u00D812 mm\",\"/optical-posts-half-inch-and-12-mm\"],[\"\\u00D81/2\\u0022 Optical Post Assemblies\",\"/half-inch-optical-post-assemblies\"],[\"Optical Post Assemblies\",\"/optical-post-assemblies\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"TR1\",\"/item/tr1\"]]"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "Ø1/2\" Optical Post, SS, 8-32 Setscrew, 1/4\"-20 Tap, L = 1\""
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    }
+  ]
+}

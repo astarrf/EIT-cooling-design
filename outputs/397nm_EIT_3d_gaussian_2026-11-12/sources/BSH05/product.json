@@ -1,0 +1,111 @@
+{
+  "id": "7f50c182-89d1-4bbc-b5e4-60e47ef56161",
+  "code": "BSH05",
+  "name": "BSH05",
+  "assets": [
+    {
+      "id": "edd07c3e-74e6-4df6-9922-da7c99de82e0",
+      "name": "TTN157497-E0W.pdf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.pdf?v=0116104514",
+      "mimeType": null,
+      "group": "CAD PDF",
+      "description": "CAD PDF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.pdf?v=0116104514"
+    },
+    {
+      "id": "635f8f89-b842-4528-87fe-46c3dfa375fd",
+      "name": "TTN157497-E0W.dxf",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.dxf?v=0116104515",
+      "mimeType": null,
+      "group": "CAD DXF",
+      "description": "CAD DXF",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.dxf?v=0116104515"
+    },
+    {
+      "id": "8defe29a-1aef-4051-a72b-8ebd5dc7b9b6",
+      "name": "TTN157497-E0W.sldprt",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.sldprt?v=0116104515",
+      "mimeType": null,
+      "group": "Solidworks",
+      "description": "Solidworks",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.sldprt?v=0116104515"
+    },
+    {
+      "id": "77397080-a845-478a-b1f0-da2591f099cd",
+      "name": "TTN157497-E0W.html",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.html?v=0116104516",
+      "mimeType": null,
+      "group": "eDrawing / 3D Model",
+      "description": "eDrawing / 3D Model",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.html?v=0116104516"
+    },
+    {
+      "id": "8ce52a23-8226-418c-aeda-f7e5442a39e1",
+      "name": "TTN157497-E0W.step",
+      "url": "https://thin01mstroc282prod.dxcloud.episerver.net/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.step?v=0116104517",
+      "mimeType": null,
+      "group": "Step",
+      "description": "Step",
+      "optiUrl": "https://media.thorlabs.com/globalassets/items/b/bs/bsh/bsh05/ttn157497-e0w.step?v=0116104517"
+    }
+  ],
+  "properties": [],
+  "descriptions": [
+    {
+      "reviewType": "PerItemNoteCNY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteBRL",
+      "content": null
+    },
+    {
+      "reviewType": "Breadcrumb",
+      "content": "[[\"Fixed Compact Platform Mounts\",\"/fixed-compact-platform-mounts\"],[\"Fixed Optic Mounts\",\"/fixed-optic-mounts\"],[\"Optomechanical Mounts\",\"/optomechanical-mounts\"],[\"Optomechanical Components\",\"/optomechanical-components\"],[\"Optomechanics\",\"/optomechanics\"],[\"All Products\",\"/main-visual-navigation\"],[\"BSH05\",\"/item/bsh05\"]]"
+    },
+    {
+      "reviewType": "PerItemNoteJPY",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNote",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteSEK",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteEUR",
+      "content": null
+    },
+    {
+      "reviewType": "Title",
+      "content": "Platform Mount for 1/2\" or 12.5 mm Beamsplitters and Right-Angle Prisms, 8-32 Tap"
+    },
+    {
+      "reviewType": "CalibrationInstructions",
+      "content": null
+    },
+    {
+      "reviewType": "FamilyPageUrl",
+      "content": "/fixed-compact-platform-mounts"
+    },
+    {
+      "reviewType": "ItemUrl",
+      "content": "/item/bsh05"
+    },
+    {
+      "reviewType": "FamilyPageName",
+      "content": "Fixed Compact Platform Mounts"
+    },
+    {
+      "reviewType": "CalibrationTerms",
+      "content": null
+    },
+    {
+      "reviewType": "PerItemNoteGBP",
+      "content": null
+    }
+  ]
+}

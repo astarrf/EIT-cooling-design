@@ -1,0 +1,62 @@
+"""Create a local, self-contained entry page for the CAD and optical study."""
+from pathlib import Path
+import json,html
+
+ROOT=Path(__file__).resolve().parents[1]
+g=json.loads((ROOT/'analysis/gaussian_results.json').read_text())
+v=json.loads((ROOT/'verification_postless.json').read_text())
+m=json.loads((ROOT/'cad_postless/assembly_manifest.json').read_text())
+d=json.loads((ROOT/'cad_postless/direct_mount_design.json').read_text())
+escape=html.escape
+
+def row(label,key,fmt='.2f',suffix=''):
+    vals=[format(g['nominal'][c][key],fmt)+suffix for c in 'DP']
+    return '<tr><th>'+label+'</th>'+''.join('<td>'+s+'</td>' for s in vals)+'</tr>'
+
+metrics=''.join([
+ row('AOM 前向 1/e² 束径','AOM_forward_diameter_um','.1f',' µm'),
+ row('AOM 回程 1/e² 束径','AOM_return_diameter_um','.1f',' µm'),
+ row('前向束腰直径','waist_diameter_um','.1f',' µm'),
+ row('束腰位置 − AOM 参考位置','waist_minus_AOM_mm','.2f',' mm'),
+ row('选级面上 +1 与 0 级中心间距','first_order_separation_at_selector_mm','.3f',' mm'),
+ row('输出面剩余中心偏移（回射镜未调角）','output_chief_offset_mm','.4f',' mm'),
+ row('输出面剩余角度（回射镜未调角）','output_chief_angle_mrad','.3f',' mrad')])
+prescriptions=''.join('<tr><td>'+escape(l['part'])+'</td><td>'+format(l['R_mm'],'.4f')+'</td><td>'+format(l['t_mm'],'.2f')+'</td><td>'+format(l['efl_397_mm'],'.3f')+'</td><td>'+('凸面朝入射光' if k=='focus' else '平面朝 AOM')+'</td></tr>' for k,l in g['lens_prescriptions'].items())
+sources=[]
+for filename in ['manufacturer_manifest.json','additional_manufacturer_manifest.json']:
+    data=json.loads((ROOT/'sources'/filename).read_text())
+    for rec in data['records']:
+        for asset in rec.get('downloads',[]):
+            if Path(asset.get('file','')).suffix.lower()=='.step':
+                part=rec['part'];used=part in m['part_definitions']
+                sources.append('<tr><td>'+escape(part)+'</td><td>'+('本装配已采用' if used else '资料库备选；未装配')+'</td><td><a href="'+escape(asset['file'].replace('\\','/'))+'">原始 STEP</a></td><td><a href="'+escape(asset['url'],quote=True)+'">厂家来源</a></td></tr>')
+source_rows=''.join(sources)
+support_rows=''.join('<tr><td>'+escape(s['reference'])+'</td><td>'+format(s['center_xy_mm'][0],'.3f')+'</td><td>'+format(s['center_xy_mm'][1],'.3f')+'</td><td>'+format(s['blank_size_xyz_mm'][2],'.3f')+'</td></tr>' for s in d['custom_support_blanks'])
+sens_rows=[]
+labels={'fiber_MFD_um':'光纤 MFD：3.0–3.6 µm','collimator_EFL_mm':'准直器 EFL：4.6 mm ±2%（试算范围）','AOM_equivalent_air_reduction_mm':'AOM 等效空气路径缩短：0–10 mm','waveplate_thickness_mm':'波片基底厚度：0–4 mm','PBS_side_mm':'PBS 边长：10–12.7 mm'}
+for key,label in labels.items():
+    cells=[]
+    for c in 'DP':
+        q=[s['AOM_forward_diameter_um'] for s in g['sensitivities'] if s['varied']==key and s['channel']==c]
+        cells.append(f'{min(q):.1f}–{max(q):.1f} µm')
+    sens_rows.append('<tr><th>'+label+'</th>'+''.join('<td>'+x+'</td>' for x in cells)+'</tr>')
+
+page='''<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>397 nm D/P · 定制基板与高斯模拟</title>
+<style>
+:root{--ink:#162d3c;--muted:#586c77;--line:#d9e2e5;--paper:#f1f4f2;--purple:#6655bd;--teal:#147f79;--gold:#ab762e}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1180px;margin:auto;padding:42px 28px 80px}a{color:var(--teal);text-underline-offset:3px}header{padding:32px;background:#152f3b;color:#fff;border-radius:18px}.eyebrow{font-size:13px;letter-spacing:2px;color:#aad1c5}h1{font-size:36px;line-height:1.3;margin:16px 0}header p{max-width:850px;color:#d4e4e7}.tag{display:inline-block;border:1px solid #68828a;border-radius:99px;padding:4px 12px;font-size:13px;margin:4px 7px 4px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.button{padding:11px 18px;border-radius:8px;text-decoration:none;background:#d2eee2;color:#123f38;font-weight:650}.button.secondary{background:#fff;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}.card,section{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;margin:20px 0}.card{margin:0}.number{font-size:29px;font-weight:700;line-height:1.3}.label{font-size:14px;color:var(--muted)}h2{font-size:24px;line-height:1.45;margin:4px 0 16px}h3{font-size:18px;margin:24px 0 10px}p{margin:10px 0}figure{margin:20px 0}img{width:100%;height:auto;display:block;border-radius:8px}figcaption{font-size:13px;color:var(--muted);margin:8px 0}.notice{padding:14px 18px;border-left:4px solid var(--gold);background:#fbf5e8;margin:20px 0}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left}thead{background:#edf2f3}tbody th{font-weight:500;width:50%}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}ul{padding-left:23px}li{margin:8px 0}.small{font-size:13px;color:var(--muted)}summary{cursor:pointer;font-weight:650;padding:8px 0}code{font-family:Consolas,monospace;font-size:.93em}.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}.footer{font-size:13px;color:var(--muted)}@media(max-width:740px){main{padding:18px 12px}header,section{padding:20px}h1{font-size:29px}.grid,.two{grid-template-columns:1fr}.number{font-size:25px}}@media print{main{max-width:none;padding:0}section,.card{break-inside:avoid}.actions{display:none}body{background:white}}
+</style></head><body><main>
+<header><div class="eyebrow">397 nm · DOPPLER + PUMPING · 2026-11-11</div><h1>定制基板装配<br>与真实透镜参数高斯模拟</h1><p>板外激光 → 光纤输入 → 可调准直器 → 分光与 D/P 双程。采用定制安装块代替通用立柱，保留现有镜片、AOM 和回射镜的光学参考位置。</p><span class="tag">结构概念版 · 未发布加工</span><span class="tag">600 × 450 mm · 光轴 49.8 mm</span><span class="tag">原 Optiverse 文件未改动</span><div class="actions"><a class="button" href="cad_postless/397nm_DP_interactive_3d.html">旋转查看三维装配 ↗</a><a class="button secondary" href="cad_postless/397nm_DP_gaussian_overlay.html">三维高斯包络 ↗</a><a class="button secondary" href="cad_postless/397nm_DP_fixed_coordinates.step" download>下载 STEP 装配</a></div></header>
+<div class="grid"><div class="card"><div class="number">9 类厂家模型</div><div class="label">已用于无立柱装配；原始 STEP、图纸和来源均保留</div></div><div class="card"><div class="number">34 个专用安装块</div><div class="label">另含 AOM 支承、光阑支架概念；螺钉与孔位待细化</div></div><div class="card"><div class="number">104 / 100 µm</div><div class="label">固定坐标下 D/P 的 AOM 前向束径；基于下列假设</div></div></div>
+<section><h2>先看结构</h2><p>这种结构可称为 <b>custom optical baseplate / AOM baseplate</b>。基板、专用安装块、可调镜架组成一个可整体移动的模块。各器件原生光轴高度不同，所以安装块高度也不同；当前 34 个安装块的高度约 29.48–37.10 mm。</p><figure><img src="cad_postless/397nm_DP_3d_isometric.png" alt="无通用立柱的定制光学基板装配"><figcaption><span class="swatch" style="background:#445569"></span>蓝灰：厂家实体模型　<span class="swatch" style="background:#e5ac4a"></span>金色／浅棕：重建、未选型光学件或定制结构概念。图中安装块为未钻孔毛坯。</figcaption></figure><div class="two"><div><h3>本版已表达的结构</h3><ul><li>移除 TR1、PH1、PH082E 通用立柱和夹座，改为专用矩形安装块。</li><li>保留现有光学高度和横向坐标；79 个保留实体的放置变换与上一版相同。</li><li>AOM 沿用专用支承包络；ELL15 增加落地框架概念。</li><li>激光头与入纤装置位于板外，板上采用光纤准直器。</li></ul></div><div><h3>详细设计必须保留的调节</h3><ul><li>AOM 的 Bragg 角、俯仰和横向对准。</li><li>透镜轴向调节、回射镜俯仰／偏摆。</li><li>波片旋转、FiberPort 的位置／角度／焦距调节。</li><li>选级光阑横向对准；螺钉工具空间与电缆弯曲余量。</li></ul></div></div><p>材料建议先以<b>铝工具板＋可更换安装块</b>评估。当前板厚 12.7 mm 仅用于包络。按相同外形和示例密度估算，未开孔的裸铝板约 9.26 kg、钢板约 26.92 kg；不含安装块和器件，也不代表刚度或热稳定性等效。</p><p class="small">材料参考：<a href="https://www.thorlabs.us/newgrouppage9.cfm?objectgroup_id=159&pn=MBH4545%2FM">Thorlabs 实心铝光学基板</a>。结构范例：<a href="https://github.com/UMassIonTrappers/PyOpticL/blob/main/README.md">PyOpticL 模块化光学基板与 double-pass AOM 示例</a>。本装配是本项目的独立结构副本，未套用该项目加工尺寸。</p><div class="notice">此版保留 49.8 mm 光轴，因此仍有较高的专用安装块。若以后追求更低的模块高度，需要整体重定光轴与支承基准。镜面前移及预留孔按你的要求留到最终 CAD；本版没有移动这些光学位置。</div></section>
+<section><h2>高斯计算用了哪些“真实参数”</h2><p>采用每个透镜的曲率、中心厚度和 397 nm 折射率，分别计算前向、回向的表面折射与传播，并叠加 AOM 的零级／一级中心光线。机械 STEP 决定安装包络；透镜的光学处方单独进入高斯传播计算。</p><div class="table-wrap"><table><thead><tr><th>元件</th><th>曲率半径 / mm</th><th>中心厚度 / mm</th><th>计算 EFL @397 nm / mm</th><th>方向</th></tr></thead><tbody>__PRESCRIPTIONS__</tbody></table></div><p class="small">猫眼透镜参数来自厂家 Zemax 文件；EO 11-675 的曲面依据官方产品参数重建。熔石英采用 Sellmeier 色散，n(397 nm) ≈ 1.470447。镜片中心厚度中点暂作为原布局坐标的对应平面。</p><div class="notice"><b>仍是有明确假设的实物参数模型。</b>名义输入采用 MFD = 3.3 µm、M² = 1、准直器 EFL = 4.6 mm。FiberPort 内部完整处方和主平面、Brimrose 晶体长度与作用面尚未获得；PBS、波片和采样镜也未全部完成 397 nm 选型。因此不能把结果视为已标定的实物性能。</div></section>
+<section><h2>保持现有坐标时的计算结果</h2><div class="table-wrap"><table><thead><tr><th>量</th><th>Doppler</th><th>Pumping</th></tr></thead><tbody>__METRICS__</tbody></table></div><p>所有束径采用强度 <b>1/e² 直径</b>。负的束腰位置表示束腰在入射方向上位于 AOM 参考点之前。束径接近 100 µm，并不意味着束腰已经正好落在 AOM 作用面。</p><figure><img src="analysis/aom_waist_and_input_adjustment.png" alt="AOM 附近高斯束径与输入准直调节敏感性"><figcaption>实线：名义准直；虚线：仅改变输入光纤与准直器的等效轴向间距试算，现有 D/P 光学元件未移动。</figcaption></figure><p>共同输入准直器的轴向试算给出约 <b>−6.87 µm</b> 的等效光纤至主平面间距变化：D/P 束腰偏差可分别变为约 <b>+0.60 / −0.82 mm</b>，同时 AOM 束径变为约 <b>94.0 / 87.2 µm</b>。这说明两个分支的束腰位置与束径需要同时权衡；该数值不是 FiberPort 调节螺钉的机械位移处方。</p><figure><img src="analysis/gaussian_roundtrip.png" alt="Doppler 与 Pumping 前后双程高斯传播和零一级中心光线"><figcaption>图中的累计路径坐标在未定的上游玻璃段采用等效传播长度；精确机械距离仍以三维装配坐标为准。回射镜采用原参考方向，尚未调角补偿。</figcaption></figure><p><b>耦合效率的边界：</b>理想共轴且独立调节输出焦点时，模式重叠上限约为 D 99.67%、P 99.92%；这不包括中心光线错位、角度误差、偏振、AOM 衍射、镀膜和光阑损耗，不能当作实际入纤效率或总透过率。</p><p><b>选级结构发现：</b>Doppler 在 ELL15 处的一级与零级光中心相隔约 1.24 mm。当前光阑中心仍在原零级参考轴，单靠缩孔不能通过偏置的一级而挡住零级。最终支架需要横向对准能力，覆盖这一偏置及调节余量；当前框架尚未实现该运动机构。</p><figure><img src="cad_postless/397nm_DP_gaussian_3d.png" alt="三维装配上的高斯包络"><figcaption>三维图的 1/e² 半径放大 10 倍便于观察；上面的数值图和结果表使用真实计算尺寸。</figcaption></figure></section>
+<section><h2>不确定参数对结果的影响</h2><p>下面是每次只改变一项参数的敏感性试算，不是厂家公差或统计置信区间。其余参数均保留名义值。</p><div class="table-wrap"><table><thead><tr><th>独立变化的参数</th><th>D：AOM 前向束径</th><th>P：AOM 前向束径</th></tr></thead><tbody>__SENS__</tbody></table></div><p>AOM 未知晶体的等效空气路径影响尤其需要核对。当前以零厚度偏转面为名义模型，并另算 0–10 mm 等效路径缩短；它不是晶体长度的测量值。完整假设与全部试算保存在 <a href="analysis/gaussian_results.json">计算结果 JSON</a>。</p></section>
+<section><h2>可下载的模型与依据</h2><div class="actions"><a class="button" href="cad_postless/397nm_DP_fixed_coordinates.step" download>STEP · 可导入 CAD</a><a class="button secondary" href="cad_postless/397nm_DP_fixed_coordinates.glb" download>GLB · 轻量查看</a><a class="button secondary" href="cad_postless/397nm_DP_3d_top.png">俯视图</a><a class="button secondary" href="cad/397nm_DP_interactive_3d.html">此前立柱版对照</a></div><p>本地三维页面包含查看器和模型，可离线旋转、缩放。STEP 长度单位为 mm，GLB 为 m。点击文件下载后可交给 CAD 软件继续详细设计。</p><details><summary>16 类原始厂家 STEP 文件与来源</summary><div class="table-wrap"><table><thead><tr><th>型号</th><th>本版用途</th><th>本地文件</th><th>来源</th></tr></thead><tbody>__SOURCES__</tbody></table></div><p class="small">PBS101 的 420–680 nm 波段不包含 397 nm，未作为本版正式 PBS 使用。C453TMD-A 未用来冒充 FiberPort 的内部镜片。未采用的支承件仍留在资料库供核对。</p></details><details><summary>34 个安装块参考位置及高度</summary><p class="small">下面为结构毛坯参考，不是最终钻孔坐标。X/Y 是对应镜架支承基准，可能与镜片中心不同。每个块的示意水平尺寸均为 20 × 20 mm。</p><div class="table-wrap"><table><thead><tr><th>器件</th><th>X / mm</th><th>Y / mm</th><th>高度 / mm</th></tr></thead><tbody>__SUPPORTS__</tbody></table></div></details><details><summary>验收记录与剩余设计项</summary><ul><li>STEP 导出后重新读入成功，包含 __SOLIDS__ 个实体；原厂复杂组件中的内部实体也计入此数。</li><li>已复核 39 个厂家资料下载文件的校验值；厂家模型与重建件在装配清单中分开记录。</li><li>原 Optiverse 布局文件校验值不变；已保留的光学元件放置变换不变。</li><li>无通用立柱；已做跨器件组的包络干涉筛查。本版筛查阈值为三方向重叠均超过 0.5 mm，未发现此类候选；这不替代含紧固件、工具、线缆和公差的最终实体检查。</li><li>高斯计算通过矩阵互易性、模式重叠不变性、解析输入光束检查；另用独立的精确球面交点与矢量 Snell 折射核对近轴透镜模型。</li><li>近轴核对通过只说明计算实现一致；有限视场光线抽查并非完整波动光学像差分析。</li><li>AOM 内部处方、有效作用面及安装基准、精确 397 nm 偏振件、FiberPort 主平面和光纤接头匹配仍需补齐。</li><li>安装块的螺纹／止转／公差、AOM 与透镜调节座、光阑平移机构、夹紧力及板的热机械稳定性尚未发布。</li></ul><p><a href="verification_postless.json">文件与装配验收记录</a> · <a href="analysis/independent_snell_verification.json">独立光学核对记录</a> · <a href="cad_postless/assembly_manifest.json">完整装配清单</a> · <a href="cad_postless/direct_mount_design.json">直接安装结构参数</a></p></details></section>
+<footer class="footer">本地可审查预研成果 · 2026-11-11 · 固定坐标 / 光纤输入 / 定制基板概念。未做实物标定，也未发布加工图。</footer>
+</main></body></html>'''
+for key,value in {'PRESCRIPTIONS':prescriptions,'METRICS':metrics,'SENS':''.join(sens_rows),'SOURCES':source_rows,'SUPPORTS':support_rows,'SOLIDS':str(v['STEP_roundtrip']['solids'])}.items():
+    page=page.replace('__'+key+'__',value)
+assert '__METRICS__' not in page
+(ROOT/'index.html').write_text(page,encoding='utf-8')
+print('Review page written:',(ROOT/'index.html').stat().st_size,'bytes')

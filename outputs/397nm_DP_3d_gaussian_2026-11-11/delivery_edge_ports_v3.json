@@ -1,0 +1,87 @@
+{
+  "version": "edge_ports_v3",
+  "entry": "index.html",
+  "version_entry": "index_edge_ports.html",
+  "local_links_verified": 15,
+  "verified_assembly": true,
+  "visual_review": "Static isometric, interface details, plan view and Gaussian plot reviewed.",
+  "browser_interaction_validation": "Not repeated in this revision; offline viewer exported using the existing serializer.",
+  "files": {
+    "index.html": {
+      "bytes": 10296,
+      "sha256": "4b71819b509cd19d43e3eebb63342b40e425eb13ce75426bdba37fdcecab043f"
+    },
+    "index_edge_ports.html": {
+      "bytes": 10296,
+      "sha256": "4b71819b509cd19d43e3eebb63342b40e425eb13ce75426bdba37fdcecab043f"
+    },
+    "cad_edge_ports_v3\\397nm_DP_3d_isometric.png": {
+      "bytes": 245811,
+      "sha256": "a64e0bea435750bb6804451c0b9895a175df3bc65ef0e2a5c02df0d1d35a405a"
+    },
+    "cad_edge_ports_v3\\397nm_DP_3d_top.png": {
+      "bytes": 135570,
+      "sha256": "5a1e24005132d2bde7c6fac5ec0bbfc3ca0931aee7fc58180087baf99371e0ec"
+    },
+    "cad_edge_ports_v3\\397nm_DP_edge_ports.glb": {
+      "bytes": 25119552,
+      "sha256": "15c790ad08bc6731179f43a3efcc077bfa9ddeb6689a7156d72144314c8676c7"
+    },
+    "cad_edge_ports_v3\\397nm_DP_edge_ports.step": {
+      "bytes": 100343562,
+      "sha256": "23303d8d66f0878a975fd313073d2a7400fa0873c0bc8aac7d389508f5f03a2d"
+    },
+    "cad_edge_ports_v3\\397nm_DP_gaussian_3d.png": {
+      "bytes": 432840,
+      "sha256": "9aebae12e2e376421d105a870299eb9ccf6c209f86ac11eb6fcf69519a23ff9c"
+    },
+    "cad_edge_ports_v3\\397nm_DP_gaussian_overlay.html": {
+      "bytes": 29525298,
+      "sha256": "ad7011e7963d68298ebc638587b70f698575ebf5f7db693c3e920416e5b5cf90"
+    },
+    "cad_edge_ports_v3\\397nm_DP_interactive_3d.html": {
+      "bytes": 28771422,
+      "sha256": "16e03c825b50c820462aa5f2c5d472a153cafa8bc88e25db0df36030cc25302b"
+    },
+    "cad_edge_ports_v3\\assembly_manifest.json": {
+      "bytes": 98128,
+      "sha256": "ae15a187331de339d2ee0f086ce3fe0c866680dd288d70154986ba721c7db4f8"
+    },
+    "cad_edge_ports_v3\\edge_L_bracket_detail.png": {
+      "bytes": 122372,
+      "sha256": "93d8e6ecc7cb81509a8a97e434d3e63c55f0eb60c4817bca9446d7f05b0d9e28"
+    },
+    "cad_edge_ports_v3\\edge_ports_design.json": {
+      "bytes": 65635,
+      "sha256": "55a79d146af5cc68460390abeaa9f516a8ebed63838386808a34d1865be1dde1"
+    },
+    "cad_edge_ports_v3\\edge_ports_plan.png": {
+      "bytes": 85790,
+      "sha256": "a86a836867ff71dd58bd45e94bd9e3bfcdb2bf3324820aba244cb7cb2e25a1e4"
+    },
+    "cad_edge_ports_v3\\edge_ports_plan.svg": {
+      "bytes": 57789,
+      "sha256": "1b2e6195df78e656d350007ff52d3ba22105992b67d1ca50ad619dfaf4ad91a5"
+    },
+    "cad_edge_ports_v3\\interference_candidates.json": {
+      "bytes": 94,
+      "sha256": "10ca343ef6a663f63d7e0ead0659b076278d8ab901e48420027e69a9f2535023"
+    },
+    "cad_edge_ports_v3\\verification_edge_ports.json": {
+      "bytes": 24269,
+      "sha256": "e9461673308df60e593923ce702f8d1ff675515306ba9209df0d24d22dbcc23b"
+    },
+    "analysis_edge_ports_v3\\edge_ports_gaussian_comparison.png": {
+      "bytes": 198647,
+      "sha256": "38369af9749021288f8eed4825b5d484a82db21cc0c17936d28d086a3a1f4d28"
+    },
+    "analysis_edge_ports_v3\\edge_ports_gaussian_comparison.svg": {
+      "bytes": 71758,
+      "sha256": "77fcffa1032eb06535881c1a61614d335417b8aa3d20e9ca4953f48ce7c29c10"
+    },
+    "analysis_edge_ports_v3\\gaussian_results_edge_ports.json": {
+      "bytes": 16825,
+      "sha256": "693e2d3cf293b767084fd10f9dd27aed2ac7436b5d8cbf08e674fdb7b9d8b994"
+    }
+  }
+}
