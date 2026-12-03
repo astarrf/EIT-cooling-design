@@ -1,0 +1,548 @@
+{
+  "units": "mm",
+  "frame": "Previous 450 mm square plate's southwest corner; +X east, +Y north; plate top Z=0. New southwest corner is (0,8) mm.",
+  "deck": {
+    "dimensions_mm": [
+      450,
+      440,
+      12.7
+    ],
+    "axis_above_deck_mm": 12.7,
+    "bounds_xy_mm": [
+      0,
+      8.0,
+      450,
+      448.0
+    ],
+    "rack_width_axis": "Y",
+    "trim_y_low_high_mm": [
+      8,
+      2
+    ]
+  },
+  "stations": {
+    "WM-PICK": {
+      "xy": [
+        372.25,
+        418.0
+      ],
+      "label": "Sampling window",
+      "stage": 1
+    },
+    "M-IN": {
+      "xy": [
+        326.0,
+        419.2431943716978
+      ],
+      "label": "Input fold",
+      "stage": 1
+    },
+    "M-WM": {
+      "xy": [
+        372.25,
+        315.5
+      ],
+      "label": "Wavemeter mirror",
+      "stage": 1
+    },
+    "EIT-DUMP": {
+      "xy": [
+        326,
+        42
+      ],
+      "label": "Lab beam dump",
+      "stage": 1
+    },
+    "H-TAP-E1": {
+      "xy": [
+        326.0,
+        395.0
+      ],
+      "label": "E1 Tap HWP",
+      "stage": 2
+    },
+    "SHARED-E1": {
+      "xy": [
+        326.0,
+        347.0
+      ],
+      "label": "E1 Shared PBS",
+      "stage": 2
+    },
+    "LF-E1": {
+      "xy": [
+        256.47913651136327,
+        347.0
+      ],
+      "label": "E1 Focus lens",
+      "stage": 2
+    },
+    "AOM-E1": {
+      "xy": [
+        182.0,
+        347.0
+      ],
+      "label": "E1 AOM",
+      "stage": 2
+    },
+    "Q-CAT-E1": {
+      "xy": [
+        141.0,
+        347.0
+      ],
+      "label": "E1 Double-pass QWP",
+      "stage": 2
+    },
+    "LC-E1": {
+      "xy": [
+        108.35670856,
+        347.0
+      ],
+      "label": "E1 Cat-eye lens",
+      "stage": 2
+    },
+    "SEL-E1": {
+      "xy": [
+        82.1617,
+        347.0
+      ],
+      "label": "E1 Order selector",
+      "stage": 2
+    },
+    "RET-E1": {
+      "xy": [
+        33.806010222,
+        347.0
+      ],
+      "label": "E1 Retro",
+      "stage": 2
+    },
+    "H-OUT-E1": {
+      "xy": [
+        349.0,
+        347.0
+      ],
+      "label": "E1 Output HWP",
+      "stage": 2
+    },
+    "E1 M1": {
+      "xy": [
+        386.0,
+        347.0
+      ],
+      "label": "E1 steering 1",
+      "stage": 2
+    },
+    "E1 M2": {
+      "xy": [
+        386.0,
+        253.0
+      ],
+      "label": "E1 steering 2",
+      "stage": 2
+    },
+    "H-TAP-E2": {
+      "xy": [
+        326,
+        265.5
+      ],
+      "label": "E2 Tap HWP",
+      "stage": 1
+    },
+    "SHARED-E2": {
+      "xy": [
+        326,
+        208
+      ],
+      "label": "E2 Shared PBS",
+      "stage": 1
+    },
+    "LF-E2": {
+      "xy": [
+        256.95754630936284,
+        208
+      ],
+      "label": "E2 Focus lens",
+      "stage": 1
+    },
+    "AOM-E2": {
+      "xy": [
+        182,
+        208
+      ],
+      "label": "E2 AOM",
+      "stage": 1
+    },
+    "Q-CAT-E2": {
+      "xy": [
+        141,
+        208
+      ],
+      "label": "E2 Double-pass QWP",
+      "stage": 1
+    },
+    "LC-E2": {
+      "xy": [
+        108.35670856,
+        208
+      ],
+      "label": "E2 Cat-eye lens",
+      "stage": 1
+    },
+    "SEL-E2": {
+      "xy": [
+        82.1617,
+        208
+      ],
+      "label": "E2 Order selector",
+      "stage": 1
+    },
+    "RET-E2": {
+      "xy": [
+        33.806010222,
+        208
+      ],
+      "label": "E2 Retro",
+      "stage": 1
+    },
+    "H-OUT-E2": {
+      "xy": [
+        355,
+        208
+      ],
+      "label": "E2 Output HWP",
+      "stage": 1
+    },
+    "E2 M1": {
+      "xy": [
+        386,
+        208
+      ],
+      "label": "E2 steering 1",
+      "stage": 1
+    },
+    "E2 M2": {
+      "xy": [
+        386,
+        160
+      ],
+      "label": "E2 steering 2",
+      "stage": 1
+    },
+    "H-TAP-E3": {
+      "xy": [
+        326,
+        150.5
+      ],
+      "label": "E3 Tap HWP",
+      "stage": 1
+    },
+    "SHARED-E3": {
+      "xy": [
+        326,
+        93
+      ],
+      "label": "E3 Shared PBS",
+      "stage": 1
+    },
+    "LF-E3": {
+      "xy": [
+        257.31963850535817,
+        93
+      ],
+      "label": "E3 Focus lens",
+      "stage": 1
+    },
+    "AOM-E3": {
+      "xy": [
+        182,
+        93
+      ],
+      "label": "E3 AOM",
+      "stage": 1
+    },
+    "Q-CAT-E3": {
+      "xy": [
+        141,
+        93
+      ],
+      "label": "E3 Double-pass QWP",
+      "stage": 1
+    },
+    "LC-E3": {
+      "xy": [
+        108.35670856,
+        93
+      ],
+      "label": "E3 Cat-eye lens",
+      "stage": 1
+    },
+    "SEL-E3": {
+      "xy": [
+        82.1617,
+        93
+      ],
+      "label": "E3 Order selector",
+      "stage": 1
+    },
+    "RET-E3": {
+      "xy": [
+        33.806010222,
+        93
+      ],
+      "label": "E3 Retro",
+      "stage": 1
+    },
+    "H-OUT-E3": {
+      "xy": [
+        355,
+        93
+      ],
+      "label": "E3 Output HWP",
+      "stage": 1
+    },
+    "E3 M1": {
+      "xy": [
+        386,
+        93
+      ],
+      "label": "E3 steering 1",
+      "stage": 1
+    },
+    "E3 M2": {
+      "xy": [
+        386,
+        45
+      ],
+      "label": "E3 steering 2",
+      "stage": 1
+    }
+  },
+  "collimators": {
+    "fc_in": {
+      "xy": [
+        418,
+        418
+      ],
+      "free_dir": [
+        -1,
+        0
+      ],
+      "stage": 1,
+      "label": "Common input",
+      "datum": "CFC mechanical front, lens about 3.6 mm behind",
+      "side_driver_access_direction_xyz": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "fc_WM": {
+      "xy": [
+        418.0,
+        315.5
+      ],
+      "free_dir": [
+        -1,
+        0
+      ],
+      "stage": 1,
+      "label": "Wavemeter",
+      "datum": "CFC mechanical front, lens about 3.6 mm behind",
+      "side_driver_access_direction_xyz": [
+        0,
+        1,
+        0
+      ]
+    },
+    "fc_E1": {
+      "xy": [
+        418.0,
+        253.0
+      ],
+      "free_dir": [
+        -1,
+        0
+      ],
+      "stage": 2,
+      "label": "E1 output",
+      "datum": "CFC mechanical front, lens about 3.6 mm behind",
+      "side_driver_access_direction_xyz": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "fc_E2": {
+      "xy": [
+        418,
+        160
+      ],
+      "free_dir": [
+        -1,
+        0
+      ],
+      "stage": 1,
+      "label": "E2 output",
+      "datum": "CFC mechanical front, lens about 3.6 mm behind",
+      "side_driver_access_direction_xyz": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "fc_E3": {
+      "xy": [
+        418,
+        45
+      ],
+      "free_dir": [
+        -1,
+        0
+      ],
+      "stage": 1,
+      "label": "E3 output",
+      "datum": "CFC mechanical front, lens about 3.6 mm behind",
+      "side_driver_access_direction_xyz": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "routes": {
+    "E1_out": {
+      "ids": [
+        "SHARED-E1",
+        "H-OUT-E1",
+        "E1 M1",
+        "E1 M2",
+        "fc_E1"
+      ],
+      "stage": 2,
+      "kind": "science return",
+      "double_pass": false
+    },
+    "E1_dp": {
+      "ids": [
+        "SHARED-E1",
+        "LF-E1",
+        "AOM-E1",
+        "Q-CAT-E1",
+        "LC-E1",
+        "SEL-E1",
+        "RET-E1"
+      ],
+      "stage": 2,
+      "kind": "double pass",
+      "double_pass": true
+    },
+    "E2_out": {
+      "ids": [
+        "SHARED-E2",
+        "H-OUT-E2",
+        "E2 M1",
+        "E2 M2",
+        "fc_E2"
+      ],
+      "stage": 1,
+      "kind": "science return",
+      "double_pass": false
+    },
+    "E2_dp": {
+      "ids": [
+        "SHARED-E2",
+        "LF-E2",
+        "AOM-E2",
+        "Q-CAT-E2",
+        "LC-E2",
+        "SEL-E2",
+        "RET-E2"
+      ],
+      "stage": 1,
+      "kind": "double pass",
+      "double_pass": true
+    },
+    "E3_out": {
+      "ids": [
+        "SHARED-E3",
+        "H-OUT-E3",
+        "E3 M1",
+        "E3 M2",
+        "fc_E3"
+      ],
+      "stage": 1,
+      "kind": "science return",
+      "double_pass": false
+    },
+    "E3_dp": {
+      "ids": [
+        "SHARED-E3",
+        "LF-E3",
+        "AOM-E3",
+        "Q-CAT-E3",
+        "LC-E3",
+        "SEL-E3",
+        "RET-E3"
+      ],
+      "stage": 1,
+      "kind": "double pass",
+      "double_pass": true
+    },
+    "input": {
+      "ids": [
+        "fc_in",
+        "WM-PICK",
+        "M-IN",
+        "H-TAP-E1",
+        "SHARED-E1",
+        "H-TAP-E2",
+        "SHARED-E2",
+        "H-TAP-E3",
+        "SHARED-E3",
+        "EIT-DUMP"
+      ],
+      "stage": 1,
+      "kind": "power distribution",
+      "double_pass": false
+    },
+    "sample": {
+      "ids": [
+        "WM-PICK",
+        "M-WM",
+        "fc_WM"
+      ],
+      "stage": 1,
+      "kind": "wavemeter",
+      "double_pass": false
+    }
+  },
+  "sampler_trace": {
+    "rear_surface_exit_xy_mm": [
+      369.03131,
+      418.93802
+    ],
+    "transmitted_direction_xy": [
+      -0.9999748533,
+      0.00709173617
+    ]
+  },
+  "fiberplate": {
+    "pocket_depth_mm": 4.932178446,
+    "stock_lower_edge_to_bore_mm": 17.632178446,
+    "side_screw_axial_planes_mm": [
+      3.048,
+      6.477
+    ],
+    "support": "Modified upright RevD; enlarged bore and collar relief, two original transverse screw axes, two bottom tapped holes."
+  },
+  "aomplate": {
+    "pocket_depth_mm": 0.2,
+    "top_z_mm": 6.5
+  },
+  "staging": {
+    "1": "E2 sigma+ and E3 pi with common input and sample",
+    "2": "E1; all three arms and all deck features included in the full STEP"
+  },
+  "side_driver_direction_convention": "side_driver_access_direction_xyz points outward from the selected FiberPlate face toward the driver handle. The key enters the screw in the opposite direction."
+}

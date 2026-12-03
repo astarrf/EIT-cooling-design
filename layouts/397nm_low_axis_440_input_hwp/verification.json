@@ -1,0 +1,3419 @@
+{
+  "wm_clearances": {
+    "WM_holder_to_E1_holder_mm": 11.699999999999989,
+    "WM_holder_to_input_holder_mm": 51.69999999999999,
+    "WM_mirror_mount_to_nearest_external": {
+      "component": "SHARED-E1 / sliding carrier",
+      "gap_mm": 13.304492143635528
+    },
+    "WM_mirror_mount_to_E1_full_rotation_mm": 15.214446276016888,
+    "WM_driver_to_external_mm": 11.599999999999966,
+    "WM_sample_probes_to_external": [
+      {
+        "component": "E1 M1 / POLARIS-K05S1",
+        "gap_mm": 6.58175883737062
+      },
+      {
+        "component": "E1 M1 / POLARIS-K05S1",
+        "gap_mm": 22.604646276016936
+      }
+    ]
+  },
+  "step_sha256": "1553df020fefdefaba5def2961384171473797cfbf768470c254d78a4a1e3e03",
+  "components": 197,
+  "features_checked": 105,
+  "features": [
+    {
+      "index": 1,
+      "feature": "H-TAP-E1",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        312.5290195001491,
+        386.75243764407907,
+        339.4709804998509,
+        401.18356235592046
+      ],
+      "rim_to_edge_mm": {
+        "west": 312.5290195001491,
+        "east": 110.5290195001491,
+        "south": 378.75243764407907,
+        "north": 46.81643764407954
+      },
+      "minimum_margin_mm": 46.81643764407954,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 2,
+      "feature": "H-TAP-E1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        323.8,
+        392.403,
+        328.2,
+        396.803
+      ],
+      "rim_to_edge_mm": {
+        "west": 323.8,
+        "east": 121.80000000000001,
+        "south": 384.403,
+        "north": 51.197
+      },
+      "minimum_margin_mm": 51.197,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 3,
+      "feature": "SHARED-E1",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        309.351615,
+        317.750024,
+        342.851615,
+        376.250024
+      ],
+      "rim_to_edge_mm": {
+        "west": 309.351615,
+        "east": 107.14838500000002,
+        "south": 309.750024,
+        "north": 71.749976
+      },
+      "minimum_margin_mm": 71.749976,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 4,
+      "feature": "SHARED-E1",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        324.55161499999997,
+        326.450024,
+        327.651615,
+        329.550024
+      ],
+      "rim_to_edge_mm": {
+        "west": 324.55161499999997,
+        "east": 122.34838500000001,
+        "south": 318.450024,
+        "north": 118.44997599999999
+      },
+      "minimum_margin_mm": 118.44997599999999,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 5,
+      "feature": "SHARED-E1",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        324.55161499999997,
+        364.450024,
+        327.651615,
+        367.550024
+      ],
+      "rim_to_edge_mm": {
+        "west": 324.55161499999997,
+        "east": 122.34838500000001,
+        "south": 356.450024,
+        "north": 80.44997599999999
+      },
+      "minimum_margin_mm": 80.44997599999999,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 6,
+      "feature": "LF-E1",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        233.22913651136352,
+        321.8,
+        266.72913651136355,
+        372.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 233.22913651136352,
+        "east": 183.27086348863645,
+        "south": 313.8,
+        "north": 75.80000000000001
+      },
+      "minimum_margin_mm": 75.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 7,
+      "feature": "LF-E1",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        243.23513651136352,
+        324.95,
+        246.33513651136354,
+        328.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 243.23513651136352,
+        "east": 203.66486348863646,
+        "south": 316.95,
+        "north": 119.94999999999999
+      },
+      "minimum_margin_mm": 119.94999999999999,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 8,
+      "feature": "LF-E1",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        243.23513651136352,
+        365.95,
+        246.33513651136354,
+        369.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 243.23513651136352,
+        "east": 203.66486348863646,
+        "south": 357.95,
+        "north": 78.94999999999999
+      },
+      "minimum_margin_mm": 78.94999999999999,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 9,
+      "feature": "Q-CAT-E1",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        133.75243764407907,
+        333.5290195001491,
+        148.18356235592046,
+        360.4709804998509
+      ],
+      "rim_to_edge_mm": {
+        "west": 133.75243764407907,
+        "east": 301.81643764407954,
+        "south": 325.5290195001491,
+        "north": 87.5290195001491
+      },
+      "minimum_margin_mm": 87.5290195001491,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 10,
+      "feature": "Q-CAT-E1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        139.40300000000002,
+        344.8,
+        143.803,
+        349.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 139.40300000000002,
+        "east": 306.197,
+        "south": 336.8,
+        "north": 98.80000000000001
+      },
+      "minimum_margin_mm": 98.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 11,
+      "feature": "LC-E1",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        98.10670856228523,
+        321.8,
+        131.60670856228523,
+        372.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 98.10670856228523,
+        "east": 318.39329143771477,
+        "south": 313.8,
+        "north": 75.80000000000001
+      },
+      "minimum_margin_mm": 75.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 12,
+      "feature": "LC-E1",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        118.50070856228525,
+        365.95,
+        121.60070856228525,
+        369.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 118.50070856228525,
+        "east": 328.39929143771474,
+        "south": 357.95,
+        "north": 78.94999999999999
+      },
+      "minimum_margin_mm": 78.94999999999999,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 13,
+      "feature": "LC-E1",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        118.50070856228525,
+        324.95,
+        121.60070856228525,
+        328.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 118.50070856228525,
+        "east": 328.39929143771474,
+        "south": 316.95,
+        "north": 119.94999999999999
+      },
+      "minimum_margin_mm": 118.50070856228525,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 14,
+      "feature": "SEL-E1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        83.51170856228524,
+        344.0295974298791,
+        86.81170856228525,
+        347.3295974298791
+      ],
+      "rim_to_edge_mm": {
+        "west": 83.51170856228524,
+        "east": 363.1882914377147,
+        "south": 336.0295974298791,
+        "north": 100.67040257012093
+      },
+      "minimum_margin_mm": 83.51170856228524,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 15,
+      "feature": "H-OUT-E1",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        344.0669999,
+        333.5290195001491,
+        357.247562355921,
+        360.4709804998509
+      ],
+      "rim_to_edge_mm": {
+        "west": 344.0669999,
+        "east": 92.75243764407901,
+        "south": 325.5290195001491,
+        "north": 87.5290195001491
+      },
+      "minimum_margin_mm": 87.5290195001491,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 16,
+      "feature": "H-OUT-E1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        347.19700000000006,
+        344.8,
+        351.59700000000004,
+        349.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 347.19700000000006,
+        "east": 98.40299999999996,
+        "south": 336.8,
+        "north": 98.80000000000001
+      },
+      "minimum_margin_mm": 98.40299999999996,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 17,
+      "feature": "AOM-E1 yaw relief",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        152.675,
+        323.9,
+        217.675,
+        388.9
+      ],
+      "rim_to_edge_mm": {
+        "west": 152.675,
+        "east": 232.325,
+        "south": 315.9,
+        "north": 59.10000000000002
+      },
+      "minimum_margin_mm": 59.10000000000002,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 18,
+      "feature": "AOM-E1 central dowel bore",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        183.675,
+        354.9,
+        186.675,
+        357.9
+      ],
+      "rim_to_edge_mm": {
+        "west": 183.675,
+        "east": 263.325,
+        "south": 346.9,
+        "north": 90.10000000000002
+      },
+      "minimum_margin_mm": 90.10000000000002,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 19,
+      "feature": "AOM-E1 M3 yaw lock 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        163.04590451851422,
+        376.02909548148574,
+        165.54590451851422,
+        378.52909548148574
+      ],
+      "rim_to_edge_mm": {
+        "west": 163.04590451851422,
+        "east": 284.45409548148575,
+        "south": 368.02909548148574,
+        "north": 69.47090451851426
+      },
+      "minimum_margin_mm": 69.47090451851426,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 20,
+      "feature": "AOM-E1 M3 yaw lock 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        204.8040954814858,
+        334.2709045185142,
+        207.3040954814858,
+        336.7709045185142
+      ],
+      "rim_to_edge_mm": {
+        "west": 204.8040954814858,
+        "east": 242.6959045185142,
+        "south": 326.2709045185142,
+        "north": 111.22909548148579
+      },
+      "minimum_margin_mm": 111.22909548148579,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 21,
+      "feature": "RET-E1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        18.138542088947055,
+        345.35,
+        21.438542088947052,
+        348.65
+      ],
+      "rim_to_edge_mm": {
+        "west": 18.138542088947055,
+        "east": 428.56145791105297,
+        "south": 337.35,
+        "north": 99.35000000000002
+      },
+      "minimum_margin_mm": 18.138542088947055,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 22,
+      "feature": "E1 M1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        394.2618467719481,
+        355.2618467719481,
+        397.56184677194807,
+        358.56184677194807
+      ],
+      "rim_to_edge_mm": {
+        "west": 394.2618467719481,
+        "east": 52.43815322805193,
+        "south": 347.2618467719481,
+        "north": 89.43815322805193
+      },
+      "minimum_margin_mm": 52.43815322805193,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 23,
+      "feature": "E1 M2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        374.43815322805193,
+        241.4381532280519,
+        377.7381532280519,
+        244.7381532280519
+      ],
+      "rim_to_edge_mm": {
+        "west": 374.43815322805193,
+        "east": 72.26184677194811,
+        "south": 233.4381532280519,
+        "north": 203.2618467719481
+      },
+      "minimum_margin_mm": 72.26184677194811,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 24,
+      "feature": "H-TAP-E2",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        312.5290195001491,
+        257.25243764407907,
+        339.4709804998509,
+        271.68356235592046
+      ],
+      "rim_to_edge_mm": {
+        "west": 312.5290195001491,
+        "east": 110.5290195001491,
+        "south": 249.25243764407907,
+        "north": 176.31643764407954
+      },
+      "minimum_margin_mm": 110.5290195001491,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 25,
+      "feature": "H-TAP-E2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        323.8,
+        262.903,
+        328.2,
+        267.303
+      ],
+      "rim_to_edge_mm": {
+        "west": 323.8,
+        "east": 121.80000000000001,
+        "south": 254.90300000000002,
+        "north": 180.697
+      },
+      "minimum_margin_mm": 121.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 26,
+      "feature": "SHARED-E2",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        309.351615,
+        178.750024,
+        342.851615,
+        237.250024
+      ],
+      "rim_to_edge_mm": {
+        "west": 309.351615,
+        "east": 107.14838500000002,
+        "south": 170.750024,
+        "north": 210.749976
+      },
+      "minimum_margin_mm": 107.14838500000002,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 27,
+      "feature": "SHARED-E2",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        324.55161499999997,
+        187.45002399999998,
+        327.651615,
+        190.550024
+      ],
+      "rim_to_edge_mm": {
+        "west": 324.55161499999997,
+        "east": 122.34838500000001,
+        "south": 179.45002399999998,
+        "north": 257.449976
+      },
+      "minimum_margin_mm": 122.34838500000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 28,
+      "feature": "SHARED-E2",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        324.55161499999997,
+        225.45002399999998,
+        327.651615,
+        228.550024
+      ],
+      "rim_to_edge_mm": {
+        "west": 324.55161499999997,
+        "east": 122.34838500000001,
+        "south": 217.45002399999998,
+        "north": 219.449976
+      },
+      "minimum_margin_mm": 122.34838500000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 29,
+      "feature": "LF-E2",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        233.7075463093631,
+        182.8,
+        267.2075463093631,
+        233.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 233.7075463093631,
+        "east": 182.79245369063688,
+        "south": 174.8,
+        "north": 214.8
+      },
+      "minimum_margin_mm": 174.8,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 30,
+      "feature": "LF-E2",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        243.7135463093631,
+        185.95,
+        246.81354630936312,
+        189.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 243.7135463093631,
+        "east": 203.18645369063688,
+        "south": 177.95,
+        "north": 258.95
+      },
+      "minimum_margin_mm": 177.95,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 31,
+      "feature": "LF-E2",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        243.7135463093631,
+        226.95,
+        246.81354630936312,
+        230.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 243.7135463093631,
+        "east": 203.18645369063688,
+        "south": 218.95,
+        "north": 217.95
+      },
+      "minimum_margin_mm": 203.18645369063688,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 32,
+      "feature": "Q-CAT-E2",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        133.75243764407907,
+        194.5290195001491,
+        148.18356235592046,
+        221.4709804998509
+      ],
+      "rim_to_edge_mm": {
+        "west": 133.75243764407907,
+        "east": 301.81643764407954,
+        "south": 186.5290195001491,
+        "north": 226.5290195001491
+      },
+      "minimum_margin_mm": 133.75243764407907,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 33,
+      "feature": "Q-CAT-E2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        139.40300000000002,
+        205.8,
+        143.803,
+        210.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 139.40300000000002,
+        "east": 306.197,
+        "south": 197.8,
+        "north": 237.8
+      },
+      "minimum_margin_mm": 139.40300000000002,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 34,
+      "feature": "LC-E2",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        98.10670856228523,
+        182.8,
+        131.60670856228523,
+        233.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 98.10670856228523,
+        "east": 318.39329143771477,
+        "south": 174.8,
+        "north": 214.8
+      },
+      "minimum_margin_mm": 98.10670856228523,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 35,
+      "feature": "LC-E2",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        118.50070856228525,
+        226.95,
+        121.60070856228525,
+        230.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 118.50070856228525,
+        "east": 328.39929143771474,
+        "south": 218.95,
+        "north": 217.95
+      },
+      "minimum_margin_mm": 118.50070856228525,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 36,
+      "feature": "LC-E2",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        118.50070856228525,
+        185.95,
+        121.60070856228525,
+        189.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 118.50070856228525,
+        "east": 328.39929143771474,
+        "south": 177.95,
+        "north": 258.95
+      },
+      "minimum_margin_mm": 118.50070856228525,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 37,
+      "feature": "SEL-E2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        83.51170856228524,
+        205.02959742987912,
+        86.81170856228525,
+        208.32959742987913
+      ],
+      "rim_to_edge_mm": {
+        "west": 83.51170856228524,
+        "east": 363.1882914377147,
+        "south": 197.02959742987912,
+        "north": 239.67040257012087
+      },
+      "minimum_margin_mm": 83.51170856228524,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 38,
+      "feature": "H-OUT-E2",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        348.81643764407954,
+        194.5290195001491,
+        363.247562355921,
+        221.4709804998509
+      ],
+      "rim_to_edge_mm": {
+        "west": 348.81643764407954,
+        "east": 86.75243764407901,
+        "south": 186.5290195001491,
+        "north": 226.5290195001491
+      },
+      "minimum_margin_mm": 86.75243764407901,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 39,
+      "feature": "H-OUT-E2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        353.19700000000006,
+        205.8,
+        357.59700000000004,
+        210.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 353.19700000000006,
+        "east": 92.40299999999996,
+        "south": 197.8,
+        "north": 237.8
+      },
+      "minimum_margin_mm": 92.40299999999996,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 40,
+      "feature": "AOM-E2 yaw relief",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        152.675,
+        184.9,
+        217.675,
+        249.9
+      ],
+      "rim_to_edge_mm": {
+        "west": 152.675,
+        "east": 232.325,
+        "south": 176.9,
+        "north": 198.1
+      },
+      "minimum_margin_mm": 152.675,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 41,
+      "feature": "AOM-E2 central dowel bore",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        183.675,
+        215.9,
+        186.675,
+        218.9
+      ],
+      "rim_to_edge_mm": {
+        "west": 183.675,
+        "east": 263.325,
+        "south": 207.9,
+        "north": 229.1
+      },
+      "minimum_margin_mm": 183.675,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 42,
+      "feature": "AOM-E2 M3 yaw lock 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        163.04590451851422,
+        237.0290954814858,
+        165.54590451851422,
+        239.5290954814858
+      ],
+      "rim_to_edge_mm": {
+        "west": 163.04590451851422,
+        "east": 284.45409548148575,
+        "south": 229.0290954814858,
+        "north": 208.4709045185142
+      },
+      "minimum_margin_mm": 163.04590451851422,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 43,
+      "feature": "AOM-E2 M3 yaw lock 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        204.8040954814858,
+        195.27090451851421,
+        207.3040954814858,
+        197.77090451851421
+      ],
+      "rim_to_edge_mm": {
+        "west": 204.8040954814858,
+        "east": 242.6959045185142,
+        "south": 187.27090451851421,
+        "north": 250.22909548148579
+      },
+      "minimum_margin_mm": 187.27090451851421,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 44,
+      "feature": "RET-E2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        18.138542088947055,
+        206.35,
+        21.438542088947052,
+        209.65
+      ],
+      "rim_to_edge_mm": {
+        "west": 18.138542088947055,
+        "east": 428.56145791105297,
+        "south": 198.35,
+        "north": 238.35
+      },
+      "minimum_margin_mm": 18.138542088947055,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 45,
+      "feature": "E2 M1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        394.2618467719481,
+        216.2618467719481,
+        397.56184677194807,
+        219.5618467719481
+      ],
+      "rim_to_edge_mm": {
+        "west": 394.2618467719481,
+        "east": 52.43815322805193,
+        "south": 208.2618467719481,
+        "north": 228.4381532280519
+      },
+      "minimum_margin_mm": 52.43815322805193,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 46,
+      "feature": "E2 M2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        374.43815322805193,
+        148.4381532280519,
+        377.7381532280519,
+        151.7381532280519
+      ],
+      "rim_to_edge_mm": {
+        "west": 374.43815322805193,
+        "east": 72.26184677194811,
+        "south": 140.4381532280519,
+        "north": 296.26184677194806
+      },
+      "minimum_margin_mm": 72.26184677194811,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 47,
+      "feature": "H-TAP-E3",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        312.5290195001491,
+        142.252437644079,
+        339.4709804998509,
+        156.68356235592043
+      ],
+      "rim_to_edge_mm": {
+        "west": 312.5290195001491,
+        "east": 110.5290195001491,
+        "south": 134.252437644079,
+        "north": 291.31643764407954
+      },
+      "minimum_margin_mm": 110.5290195001491,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 48,
+      "feature": "H-TAP-E3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        323.8,
+        147.903,
+        328.2,
+        152.30299999999997
+      ],
+      "rim_to_edge_mm": {
+        "west": 323.8,
+        "east": 121.80000000000001,
+        "south": 139.903,
+        "north": 295.697
+      },
+      "minimum_margin_mm": 121.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 49,
+      "feature": "SHARED-E3",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        309.351615,
+        63.750023999999996,
+        342.851615,
+        122.250024
+      ],
+      "rim_to_edge_mm": {
+        "west": 309.351615,
+        "east": 107.14838500000002,
+        "south": 55.750023999999996,
+        "north": 325.749976
+      },
+      "minimum_margin_mm": 55.750023999999996,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 50,
+      "feature": "SHARED-E3",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        324.55161499999997,
+        72.450024,
+        327.651615,
+        75.550024
+      ],
+      "rim_to_edge_mm": {
+        "west": 324.55161499999997,
+        "east": 122.34838500000001,
+        "south": 64.450024,
+        "north": 372.449976
+      },
+      "minimum_margin_mm": 64.450024,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 51,
+      "feature": "SHARED-E3",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        324.55161499999997,
+        110.450024,
+        327.651615,
+        113.550024
+      ],
+      "rim_to_edge_mm": {
+        "west": 324.55161499999997,
+        "east": 122.34838500000001,
+        "south": 102.450024,
+        "north": 334.449976
+      },
+      "minimum_margin_mm": 102.450024,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 52,
+      "feature": "LF-E3",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        234.0696385053584,
+        67.80000000000001,
+        267.5696385053584,
+        118.19999999999999
+      ],
+      "rim_to_edge_mm": {
+        "west": 234.0696385053584,
+        "east": 182.4303614946416,
+        "south": 59.80000000000001,
+        "north": 329.8
+      },
+      "minimum_margin_mm": 59.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 53,
+      "feature": "LF-E3",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        244.0756385053584,
+        70.95,
+        247.17563850535842,
+        74.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 244.0756385053584,
+        "east": 202.82436149464158,
+        "south": 62.95,
+        "north": 373.95
+      },
+      "minimum_margin_mm": 62.95,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 54,
+      "feature": "LF-E3",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        244.0756385053584,
+        111.95,
+        247.17563850535842,
+        115.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 244.0756385053584,
+        "east": 202.82436149464158,
+        "south": 103.95,
+        "north": 332.95
+      },
+      "minimum_margin_mm": 103.95,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 55,
+      "feature": "Q-CAT-E3",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        133.75243764407907,
+        79.5290195001491,
+        148.18356235592046,
+        106.4709804998509
+      ],
+      "rim_to_edge_mm": {
+        "west": 133.75243764407907,
+        "east": 301.81643764407954,
+        "south": 71.5290195001491,
+        "north": 341.5290195001491
+      },
+      "minimum_margin_mm": 71.5290195001491,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 56,
+      "feature": "Q-CAT-E3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        139.40300000000002,
+        90.8,
+        143.803,
+        95.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 139.40300000000002,
+        "east": 306.197,
+        "south": 82.8,
+        "north": 352.8
+      },
+      "minimum_margin_mm": 82.8,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 57,
+      "feature": "LC-E3",
+      "kind": "sliding pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        98.10670856228523,
+        67.80000000000001,
+        131.60670856228523,
+        118.19999999999999
+      ],
+      "rim_to_edge_mm": {
+        "west": 98.10670856228523,
+        "east": 318.39329143771477,
+        "south": 59.80000000000001,
+        "north": 329.8
+      },
+      "minimum_margin_mm": 59.80000000000001,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 58,
+      "feature": "LC-E3",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        118.50070856228525,
+        111.95,
+        121.60070856228525,
+        115.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 118.50070856228525,
+        "east": 328.39929143771474,
+        "south": 103.95,
+        "north": 332.95
+      },
+      "minimum_margin_mm": 103.95,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 59,
+      "feature": "LC-E3",
+      "kind": "M3 thread envelope",
+      "category": "circular",
+      "bounds_xy_mm": [
+        118.50070856228525,
+        70.95,
+        121.60070856228525,
+        74.05
+      ],
+      "rim_to_edge_mm": {
+        "west": 118.50070856228525,
+        "east": 328.39929143771474,
+        "south": 62.95,
+        "north": 373.95
+      },
+      "minimum_margin_mm": 62.95,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 60,
+      "feature": "SEL-E3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        83.51170856228524,
+        90.02959742987912,
+        86.81170856228525,
+        93.32959742987913
+      ],
+      "rim_to_edge_mm": {
+        "west": 83.51170856228524,
+        "east": 363.1882914377147,
+        "south": 82.02959742987912,
+        "north": 354.67040257012087
+      },
+      "minimum_margin_mm": 82.02959742987912,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 61,
+      "feature": "H-OUT-E3",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        348.81643764407954,
+        79.5290195001491,
+        363.247562355921,
+        106.4709804998509
+      ],
+      "rim_to_edge_mm": {
+        "west": 348.81643764407954,
+        "east": 86.75243764407901,
+        "south": 71.5290195001491,
+        "north": 341.5290195001491
+      },
+      "minimum_margin_mm": 71.5290195001491,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 62,
+      "feature": "H-OUT-E3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        353.19700000000006,
+        90.8,
+        357.59700000000004,
+        95.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 353.19700000000006,
+        "east": 92.40299999999996,
+        "south": 82.8,
+        "north": 352.8
+      },
+      "minimum_margin_mm": 82.8,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 63,
+      "feature": "AOM-E3 yaw relief",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        152.675,
+        69.9,
+        217.675,
+        134.9
+      ],
+      "rim_to_edge_mm": {
+        "west": 152.675,
+        "east": 232.325,
+        "south": 61.900000000000006,
+        "north": 313.1
+      },
+      "minimum_margin_mm": 61.900000000000006,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 64,
+      "feature": "AOM-E3 central dowel bore",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        183.675,
+        100.9,
+        186.675,
+        103.9
+      ],
+      "rim_to_edge_mm": {
+        "west": 183.675,
+        "east": 263.325,
+        "south": 92.9,
+        "north": 344.1
+      },
+      "minimum_margin_mm": 92.9,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 65,
+      "feature": "AOM-E3 M3 yaw lock 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        163.04590451851422,
+        122.02909548148578,
+        165.54590451851422,
+        124.52909548148578
+      ],
+      "rim_to_edge_mm": {
+        "west": 163.04590451851422,
+        "east": 284.45409548148575,
+        "south": 114.02909548148578,
+        "north": 323.4709045185142
+      },
+      "minimum_margin_mm": 114.02909548148578,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 66,
+      "feature": "AOM-E3 M3 yaw lock 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        204.8040954814858,
+        80.27090451851423,
+        207.3040954814858,
+        82.77090451851423
+      ],
+      "rim_to_edge_mm": {
+        "west": 204.8040954814858,
+        "east": 242.6959045185142,
+        "south": 72.27090451851423,
+        "north": 365.2290954814858
+      },
+      "minimum_margin_mm": 72.27090451851423,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 67,
+      "feature": "RET-E3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        18.138542088947055,
+        91.35,
+        21.438542088947052,
+        94.65
+      ],
+      "rim_to_edge_mm": {
+        "west": 18.138542088947055,
+        "east": 428.56145791105297,
+        "south": 83.35,
+        "north": 353.35
+      },
+      "minimum_margin_mm": 18.138542088947055,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 68,
+      "feature": "E3 M1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        394.2618467719481,
+        101.26184677194809,
+        397.56184677194807,
+        104.5618467719481
+      ],
+      "rim_to_edge_mm": {
+        "west": 394.2618467719481,
+        "east": 52.43815322805193,
+        "south": 93.26184677194809,
+        "north": 343.4381532280519
+      },
+      "minimum_margin_mm": 52.43815322805193,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 69,
+      "feature": "E3 M2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        374.43815322805193,
+        33.43815322805192,
+        377.7381532280519,
+        36.738153228051914
+      ],
+      "rim_to_edge_mm": {
+        "west": 374.43815322805193,
+        "east": 72.26184677194811,
+        "south": 25.438153228051917,
+        "north": 411.26184677194806
+      },
+      "minimum_margin_mm": 25.438153228051917,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 70,
+      "feature": "WM-PICK",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        362.0926453368544,
+        423.3449031243355,
+        365.39264533685434,
+        426.6449031243354
+      ],
+      "rim_to_edge_mm": {
+        "west": 362.0926453368544,
+        "east": 84.60735466314566,
+        "south": 415.3449031243355,
+        "north": 21.35509687566457
+      },
+      "minimum_margin_mm": 21.35509687566457,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 71,
+      "feature": "M-IN",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        314.4733618628362,
+        427.54012231049813,
+        317.77336186283617,
+        430.8401223104981
+      ],
+      "rim_to_edge_mm": {
+        "west": 314.4733618628362,
+        "east": 132.22663813716383,
+        "south": 419.54012231049813,
+        "north": 17.15987768950191
+      },
+      "minimum_margin_mm": 17.15987768950191,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 72,
+      "feature": "M-WM",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        360.68815322805193,
+        303.93815322805193,
+        363.9881532280519,
+        307.2381532280519
+      ],
+      "rim_to_edge_mm": {
+        "west": 360.68815322805193,
+        "east": 86.01184677194811,
+        "south": 295.93815322805193,
+        "north": 140.76184677194811
+      },
+      "minimum_margin_mm": 86.01184677194811,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 73,
+      "feature": "fc_in lower-edge seat",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        425.49873362158,
+        389.683,
+        435.52373362158,
+        440.983
+      ],
+      "rim_to_edge_mm": {
+        "west": 425.49873362158,
+        "east": 14.476266378420007,
+        "south": 381.683,
+        "north": 7.016999999999996
+      },
+      "minimum_margin_mm": 7.016999999999996,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 74,
+      "feature": "fc_in bottom M3 clearance 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        426.233,
+        432.21123362158,
+        429.633
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 418.233,
+        "north": 18.36700000000002
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 75,
+      "feature": "fc_in underside screw-seat 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        425.08299999999997,
+        433.36123362158,
+        430.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 417.08299999999997,
+        "north": 17.216999999999985
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 76,
+      "feature": "fc_in bottom M3 clearance 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        400.233,
+        432.21123362158,
+        403.633
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 392.233,
+        "north": 44.36700000000002
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 77,
+      "feature": "fc_in underside screw-seat 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        399.08299999999997,
+        433.36123362158,
+        404.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 391.08299999999997,
+        "north": 43.216999999999985
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 78,
+      "feature": "fc_WM lower-edge seat",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        425.49873362158,
+        287.183,
+        435.52373362158,
+        338.483
+      ],
+      "rim_to_edge_mm": {
+        "west": 425.49873362158,
+        "east": 14.476266378420007,
+        "south": 279.183,
+        "north": 109.517
+      },
+      "minimum_margin_mm": 14.476266378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 79,
+      "feature": "fc_WM bottom M3 clearance 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        323.733,
+        432.21123362158,
+        327.133
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 315.733,
+        "north": 120.86700000000002
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 80,
+      "feature": "fc_WM underside screw-seat 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        322.58299999999997,
+        433.36123362158,
+        328.283
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 314.58299999999997,
+        "north": 119.71699999999998
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 81,
+      "feature": "fc_WM bottom M3 clearance 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        297.733,
+        432.21123362158,
+        301.133
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 289.733,
+        "north": 146.86700000000002
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 82,
+      "feature": "fc_WM underside screw-seat 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        296.58299999999997,
+        433.36123362158,
+        302.283
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 288.58299999999997,
+        "north": 145.71699999999998
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 83,
+      "feature": "fc_E1 lower-edge seat",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        425.49873362158,
+        224.683,
+        435.52373362158,
+        275.983
+      ],
+      "rim_to_edge_mm": {
+        "west": 425.49873362158,
+        "east": 14.476266378420007,
+        "south": 216.683,
+        "north": 172.017
+      },
+      "minimum_margin_mm": 14.476266378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 84,
+      "feature": "fc_E1 bottom M3 clearance 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        261.233,
+        432.21123362158,
+        264.633
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 253.233,
+        "north": 183.36700000000002
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 85,
+      "feature": "fc_E1 underside screw-seat 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        260.08299999999997,
+        433.36123362158,
+        265.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 252.08299999999997,
+        "north": 182.21699999999998
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 86,
+      "feature": "fc_E1 bottom M3 clearance 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        235.233,
+        432.21123362158,
+        238.63299999999998
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 227.233,
+        "north": 209.36700000000002
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 87,
+      "feature": "fc_E1 underside screw-seat 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        234.083,
+        433.36123362158,
+        239.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 226.083,
+        "north": 208.217
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 88,
+      "feature": "fc_E2 lower-edge seat",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        425.49873362158,
+        131.683,
+        435.52373362158,
+        182.983
+      ],
+      "rim_to_edge_mm": {
+        "west": 425.49873362158,
+        "east": 14.476266378420007,
+        "south": 123.68299999999999,
+        "north": 265.017
+      },
+      "minimum_margin_mm": 14.476266378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 89,
+      "feature": "fc_E2 bottom M3 clearance 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        168.233,
+        432.21123362158,
+        171.63299999999998
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 160.233,
+        "north": 276.367
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 90,
+      "feature": "fc_E2 underside screw-seat 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        167.083,
+        433.36123362158,
+        172.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 159.083,
+        "north": 275.217
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 91,
+      "feature": "fc_E2 bottom M3 clearance 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        142.233,
+        432.21123362158,
+        145.63299999999998
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 134.233,
+        "north": 302.367
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 92,
+      "feature": "fc_E2 underside screw-seat 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        141.083,
+        433.36123362158,
+        146.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 133.083,
+        "north": 301.217
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 93,
+      "feature": "fc_E3 lower-edge seat",
+      "kind": "pocket",
+      "category": "pocket",
+      "bounds_xy_mm": [
+        425.49873362158,
+        16.683,
+        435.52373362158,
+        67.983
+      ],
+      "rim_to_edge_mm": {
+        "west": 425.49873362158,
+        "east": 14.476266378420007,
+        "south": 8.683,
+        "north": 380.017
+      },
+      "minimum_margin_mm": 8.683,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 94,
+      "feature": "fc_E3 bottom M3 clearance 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        53.233,
+        432.21123362158,
+        56.633
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 45.233,
+        "north": 391.367
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 95,
+      "feature": "fc_E3 underside screw-seat 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        52.083,
+        433.36123362158,
+        57.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 44.083,
+        "north": 390.217
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 96,
+      "feature": "fc_E3 bottom M3 clearance 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        428.81123362158,
+        27.233,
+        432.21123362158,
+        30.633
+      ],
+      "rim_to_edge_mm": {
+        "west": 428.81123362158,
+        "east": 17.788766378420007,
+        "south": 19.233,
+        "north": 417.367
+      },
+      "minimum_margin_mm": 17.788766378420007,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 97,
+      "feature": "fc_E3 underside screw-seat 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        427.66123362158,
+        26.083,
+        433.36123362158,
+        31.783
+      ],
+      "rim_to_edge_mm": {
+        "west": 427.66123362158,
+        "east": 16.638766378419973,
+        "south": 18.083,
+        "north": 416.217
+      },
+      "minimum_margin_mm": 16.638766378419973,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 98,
+      "feature": "Deck hold-down 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        22.0,
+        22.0,
+        28.799999999999997,
+        28.799999999999997
+      ],
+      "rim_to_edge_mm": {
+        "west": 22.0,
+        "east": 421.2,
+        "south": 14.0,
+        "north": 419.2
+      },
+      "minimum_margin_mm": 14.0,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 99,
+      "feature": "Deck hold-down counterbore 1",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        19.799999999999997,
+        19.799999999999997,
+        31.0,
+        31.0
+      ],
+      "rim_to_edge_mm": {
+        "west": 19.799999999999997,
+        "east": 419.0,
+        "south": 11.799999999999997,
+        "north": 417.0
+      },
+      "minimum_margin_mm": 11.799999999999997,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 100,
+      "feature": "Deck hold-down 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        403.0,
+        22.0,
+        409.79999999999995,
+        28.799999999999997
+      ],
+      "rim_to_edge_mm": {
+        "west": 403.0,
+        "east": 40.200000000000045,
+        "south": 14.0,
+        "north": 419.2
+      },
+      "minimum_margin_mm": 14.0,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 101,
+      "feature": "Deck hold-down counterbore 2",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        400.79999999999995,
+        19.799999999999997,
+        412.0,
+        31.0
+      ],
+      "rim_to_edge_mm": {
+        "west": 400.79999999999995,
+        "east": 38.0,
+        "south": 11.799999999999997,
+        "north": 417.0
+      },
+      "minimum_margin_mm": 11.799999999999997,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 102,
+      "feature": "Deck hold-down 3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        22.0,
+        428.40000000000003,
+        28.799999999999997,
+        435.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 22.0,
+        "east": 421.2,
+        "south": 420.40000000000003,
+        "north": 12.800000000000011
+      },
+      "minimum_margin_mm": 12.800000000000011,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 103,
+      "feature": "Deck hold-down counterbore 3",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        19.799999999999997,
+        426.2,
+        31.0,
+        437.40000000000003
+      ],
+      "rim_to_edge_mm": {
+        "west": 19.799999999999997,
+        "east": 419.0,
+        "south": 418.2,
+        "north": 10.599999999999966
+      },
+      "minimum_margin_mm": 10.599999999999966,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 104,
+      "feature": "Deck hold-down 4",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        403.0,
+        428.40000000000003,
+        409.79999999999995,
+        435.2
+      ],
+      "rim_to_edge_mm": {
+        "west": 403.0,
+        "east": 40.200000000000045,
+        "south": 420.40000000000003,
+        "north": 12.800000000000011
+      },
+      "minimum_margin_mm": 12.800000000000011,
+      "empty_stock_probe_points": 15
+    },
+    {
+      "index": 105,
+      "feature": "Deck hold-down counterbore 4",
+      "kind": "vertical hole",
+      "category": "circular",
+      "bounds_xy_mm": [
+        400.79999999999995,
+        426.2,
+        412.0,
+        437.40000000000003
+      ],
+      "rim_to_edge_mm": {
+        "west": 400.79999999999995,
+        "east": 38.0,
+        "south": 418.2,
+        "north": 10.599999999999966
+      },
+      "minimum_margin_mm": 10.599999999999966,
+      "empty_stock_probe_points": 15
+    }
+  ],
+  "ports": {
+    "fc_in": [
+      {
+        "direction": "-Y",
+        "source_axial_plane_mm": 3.048,
+        "driver_axis_xz_mm": [
+          428.79673362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 389.933,
+        "free_end_y_mm": 349.933,
+        "guarded_free_end_y_mm": 349.83299999999997,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "fc_WM / upright RevD for CFC",
+          "gap_mm": 11.599999999999966
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 427.29673362158,
+          "east": 19.703266378419983,
+          "south": 341.83299999999997,
+          "north": 58.06700000000001
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.4782299657107457,
+        "driven_face_to_fixed_land_mm": 20.702483397522087
+      },
+      {
+        "direction": "-Y",
+        "source_axial_plane_mm": 6.477,
+        "driver_axis_xz_mm": [
+          432.22573362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 389.933,
+        "free_end_y_mm": 349.933,
+        "guarded_free_end_y_mm": 349.83299999999997,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "fc_WM / upright RevD for CFC",
+          "gap_mm": 11.599999999999966
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 430.72573362158,
+          "east": 16.27426637842001,
+          "south": 341.83299999999997,
+          "north": 58.06700000000001
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.4782299724451092,
+        "driven_face_to_fixed_land_mm": 20.702483397522087
+      }
+    ],
+    "fc_WM": [
+      {
+        "direction": "+Y",
+        "source_axial_plane_mm": 3.048,
+        "driver_axis_xz_mm": [
+          428.79673362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 338.233,
+        "free_end_y_mm": 378.233,
+        "guarded_free_end_y_mm": 378.333,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "fc_in / upright RevD for CFC",
+          "gap_mm": 11.599999999999966
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 427.29673362158,
+          "east": 19.703266378419983,
+          "south": 330.233,
+          "north": 69.66699999999997
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.47822996571194865,
+        "driven_face_to_fixed_land_mm": 15.368483397522084
+      },
+      {
+        "direction": "+Y",
+        "source_axial_plane_mm": 6.477,
+        "driver_axis_xz_mm": [
+          432.22573362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 338.233,
+        "free_end_y_mm": 378.233,
+        "guarded_free_end_y_mm": 378.333,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "fc_in / upright RevD for CFC",
+          "gap_mm": 11.599999999999966
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 430.72573362158,
+          "east": 16.27426637842001,
+          "south": 330.233,
+          "north": 69.66699999999997
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.4782299724444723,
+        "driven_face_to_fixed_land_mm": 15.368483397522084
+      }
+    ],
+    "fc_E1": [
+      {
+        "direction": "-Y",
+        "source_axial_plane_mm": 3.048,
+        "driver_axis_xz_mm": [
+          428.79673362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 224.933,
+        "free_end_y_mm": 184.933,
+        "guarded_free_end_y_mm": 184.833,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "fc_E2 / upright RevD for CFC",
+          "gap_mm": 2.0999999999999943
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 427.29673362158,
+          "east": 19.703266378419983,
+          "south": 176.833,
+          "north": 223.067
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.47822996571070964,
+        "driven_face_to_fixed_land_mm": 20.702483397522087
+      },
+      {
+        "direction": "-Y",
+        "source_axial_plane_mm": 6.477,
+        "driver_axis_xz_mm": [
+          432.22573362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 224.933,
+        "free_end_y_mm": 184.933,
+        "guarded_free_end_y_mm": 184.833,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "fc_E2 / upright RevD for CFC",
+          "gap_mm": 2.0999999999999943
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 430.72573362158,
+          "east": 16.27426637842001,
+          "south": 176.833,
+          "north": 223.067
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.47822997244512455,
+        "driven_face_to_fixed_land_mm": 20.702483397522087
+      }
+    ],
+    "fc_E2": [
+      {
+        "direction": "-Y",
+        "source_axial_plane_mm": 3.048,
+        "driver_axis_xz_mm": [
+          428.79673362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 131.933,
+        "free_end_y_mm": 91.93299999999999,
+        "guarded_free_end_y_mm": 91.833,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "E3 M1 / POLARIS-K05S1",
+          "gap_mm": 19.352464121570268
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 427.29673362158,
+          "east": 19.703266378419983,
+          "south": 83.833,
+          "north": 316.067
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.47822996571070964,
+        "driven_face_to_fixed_land_mm": 20.702483397522087
+      },
+      {
+        "direction": "-Y",
+        "source_axial_plane_mm": 6.477,
+        "driver_axis_xz_mm": [
+          432.22573362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 131.933,
+        "free_end_y_mm": 91.93299999999999,
+        "guarded_free_end_y_mm": 91.833,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "E3 M1 / POLARIS-K05S1",
+          "gap_mm": 22.75920273066635
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 430.72573362158,
+          "east": 16.27426637842001,
+          "south": 83.833,
+          "north": 316.067
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.47822997244512455,
+        "driven_face_to_fixed_land_mm": 20.702483397522087
+      }
+    ],
+    "fc_E3": [
+      {
+        "direction": "+Y",
+        "source_axial_plane_mm": 3.048,
+        "driver_axis_xz_mm": [
+          428.79673362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 67.733,
+        "free_end_y_mm": 107.733,
+        "guarded_free_end_y_mm": 107.833,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "E3 M1 / POLARIS-K05S1",
+          "gap_mm": 19.352464121570268
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 427.29673362158,
+          "east": 19.703266378419983,
+          "south": 59.733000000000004,
+          "north": 340.16700000000003
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.4782299657119461,
+        "driven_face_to_fixed_land_mm": 15.368483397522077
+      },
+      {
+        "direction": "+Y",
+        "source_axial_plane_mm": 6.477,
+        "driver_axis_xz_mm": [
+          432.22573362158,
+          12.847821554
+        ],
+        "driven_face_y_mm": 67.733,
+        "free_end_y_mm": 107.733,
+        "guarded_free_end_y_mm": 107.833,
+        "shaft_diameter_mm": 3.0,
+        "straight_length_mm": 40.0,
+        "axial_guard_mm": 0.1,
+        "rack_wall_z_interference_band_above_deck_mm": [
+          11.347821554,
+          14.347821554
+        ],
+        "to_unrelated_hardware": {
+          "component": "E3 M1 / POLARIS-K05S1",
+          "gap_mm": 22.75920273066635
+        },
+        "to_deck_mm": 11.347821554,
+        "guarded_tool_xy_edge_margins_mm": {
+          "west": 430.72573362158,
+          "east": 16.27426637842001,
+          "south": 59.733000000000004,
+          "north": 340.16700000000003
+        },
+        "south_overhang_40mm": 0.0,
+        "guarded_south_overhang_mm": 0.0,
+        "guarded_missing_access_centered_446mm_tray_mm": 0.0,
+        "reduced_tip_diameter_mm": 1.2,
+        "internal_reduced_end_to_holder_mm": 0.4782299724444723,
+        "driven_face_to_fixed_land_mm": 15.368483397522077
+      }
+    ]
+  },
+  "min_feature_by_edge_mm": {
+    "circular": {
+      "west": {
+        "feature": "RET-E1",
+        "gap_mm": 18.138542088947055
+      },
+      "east": {
+        "feature": "fc_in underside screw-seat 1",
+        "gap_mm": 16.638766378419973
+      },
+      "south": {
+        "feature": "Deck hold-down counterbore 1",
+        "gap_mm": 11.799999999999997
+      },
+      "north": {
+        "feature": "Deck hold-down counterbore 3",
+        "gap_mm": 10.599999999999966
+      }
+    },
+    "pocket": {
+      "west": {
+        "feature": "LC-E1",
+        "gap_mm": 98.10670856228523
+      },
+      "east": {
+        "feature": "fc_in lower-edge seat",
+        "gap_mm": 14.476266378420007
+      },
+      "south": {
+        "feature": "fc_E3 lower-edge seat",
+        "gap_mm": 8.683
+      },
+      "north": {
+        "feature": "fc_in lower-edge seat",
+        "gap_mm": 7.016999999999996
+      }
+    }
+  },
+  "all_installed_hardware_min_by_edge_mm": {
+    "west": {
+      "component": "RET-E1 / POLARIS-K05S1",
+      "gap_mm": 13.539525602046998
+    },
+    "east": {
+      "component": "fc_in / upright RevD for CFC",
+      "gap_mm": 14.726266278419985
+    },
+    "south": {
+      "component": "fc_E3 / upright RevD for CFC",
+      "gap_mm": 8.932999899999999
+    },
+    "north": {
+      "component": "M-IN / POLARIS-K05S1",
+      "gap_mm": 6.614703941017922
+    }
+  },
+  "hold_down_counterbores": [
+    {
+      "center_xy_mm": [
+        25.4,
+        25.4
+      ],
+      "shaft_diameter_mm": 11.2,
+      "straight_vertical_access_mm": 40,
+      "nearest": {
+        "component": "RET-E3 / POLARIS-K05S1",
+        "gap_mm": 49.30983773640494
+      }
+    },
+    {
+      "center_xy_mm": [
+        406.4,
+        25.4
+      ],
+      "shaft_diameter_mm": 11.2,
+      "straight_vertical_access_mm": 40,
+      "nearest": {
+        "component": "fc_E3 / CFC5A-A",
+        "gap_mm": 10.62556701628638
+      }
+    },
+    {
+      "center_xy_mm": [
+        25.4,
+        431.8
+      ],
+      "shaft_diameter_mm": 11.2,
+      "straight_vertical_access_mm": 40,
+      "nearest": {
+        "component": "RET-E1 / POLARIS-K05S1",
+        "gap_mm": 66.50749115201772
+      }
+    },
+    {
+      "center_xy_mm": [
+        406.4,
+        431.8
+      ],
+      "shaft_diameter_mm": 11.2,
+      "straight_vertical_access_mm": 40,
+      "nearest": {
+        "component": "fc_in / CFC5A-A",
+        "gap_mm": 7.257177956301325
+      }
+    }
+  ],
+  "closest_moved_pair": {
+    "components": [
+      "H-TAP-E1 / WPHSM05-400",
+      "SHARED-E1 / sliding carrier"
+    ],
+    "gap_mm": 7.140339991385272
+  },
+  "cross_group_narrow_phase": [],
+  "beam_segments": [
+    {
+      "route": "E1_out",
+      "segment": [
+        "SHARED-E1",
+        "H-OUT-E1"
+      ],
+      "points": [
+        [
+          326.0,
+          347.0
+        ],
+        [
+          349.0,
+          347.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_out",
+      "segment": [
+        "H-OUT-E1",
+        "E1 M1"
+      ],
+      "points": [
+        [
+          349.0,
+          347.0
+        ],
+        [
+          386.0,
+          347.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_out",
+      "segment": [
+        "E1 M1",
+        "E1 M2"
+      ],
+      "points": [
+        [
+          386.0,
+          347.0
+        ],
+        [
+          386.0,
+          253.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_out",
+      "segment": [
+        "E1 M2",
+        "fc_E1"
+      ],
+      "points": [
+        [
+          386.0,
+          253.0
+        ],
+        [
+          418.0,
+          253.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_dp",
+      "segment": [
+        "SHARED-E1",
+        "LF-E1"
+      ],
+      "points": [
+        [
+          326.0,
+          347.0
+        ],
+        [
+          256.47913651136327,
+          347.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_dp",
+      "segment": [
+        "LF-E1",
+        "AOM-E1"
+      ],
+      "points": [
+        [
+          256.47913651136327,
+          347.0
+        ],
+        [
+          182.0,
+          347.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_dp",
+      "segment": [
+        "AOM-E1",
+        "Q-CAT-E1"
+      ],
+      "points": [
+        [
+          182.0,
+          347.0
+        ],
+        [
+          141.0,
+          346.2648818969275
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_dp",
+      "segment": [
+        "Q-CAT-E1",
+        "LC-E1"
+      ],
+      "points": [
+        [
+          141.0,
+          346.2648818969275
+        ],
+        [
+          108.35670856,
+          345.6795971534783
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_dp",
+      "segment": [
+        "LC-E1",
+        "SEL-E1"
+      ],
+      "points": [
+        [
+          108.35670856,
+          345.6795971534783
+        ],
+        [
+          82.1617,
+          345.679597
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E1_dp",
+      "segment": [
+        "SEL-E1",
+        "RET-E1"
+      ],
+      "points": [
+        [
+          82.1617,
+          345.679597
+        ],
+        [
+          33.806010222,
+          345.679597
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_out",
+      "segment": [
+        "SHARED-E2",
+        "H-OUT-E2"
+      ],
+      "points": [
+        [
+          326,
+          208
+        ],
+        [
+          355,
+          208
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_out",
+      "segment": [
+        "H-OUT-E2",
+        "E2 M1"
+      ],
+      "points": [
+        [
+          355,
+          208
+        ],
+        [
+          386,
+          208
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_out",
+      "segment": [
+        "E2 M1",
+        "E2 M2"
+      ],
+      "points": [
+        [
+          386,
+          208
+        ],
+        [
+          386,
+          160
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_out",
+      "segment": [
+        "E2 M2",
+        "fc_E2"
+      ],
+      "points": [
+        [
+          386,
+          160
+        ],
+        [
+          418,
+          160
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_dp",
+      "segment": [
+        "SHARED-E2",
+        "LF-E2"
+      ],
+      "points": [
+        [
+          326,
+          208
+        ],
+        [
+          256.95754630936284,
+          208
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_dp",
+      "segment": [
+        "LF-E2",
+        "AOM-E2"
+      ],
+      "points": [
+        [
+          256.95754630936284,
+          208
+        ],
+        [
+          182,
+          208
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_dp",
+      "segment": [
+        "AOM-E2",
+        "Q-CAT-E2"
+      ],
+      "points": [
+        [
+          182,
+          208
+        ],
+        [
+          141.0,
+          207.26488189692748
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_dp",
+      "segment": [
+        "Q-CAT-E2",
+        "LC-E2"
+      ],
+      "points": [
+        [
+          141.0,
+          207.26488189692748
+        ],
+        [
+          108.35670856,
+          206.6795971534783
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_dp",
+      "segment": [
+        "LC-E2",
+        "SEL-E2"
+      ],
+      "points": [
+        [
+          108.35670856,
+          206.6795971534783
+        ],
+        [
+          82.1617,
+          206.679597
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E2_dp",
+      "segment": [
+        "SEL-E2",
+        "RET-E2"
+      ],
+      "points": [
+        [
+          82.1617,
+          206.679597
+        ],
+        [
+          33.806010222,
+          206.679597
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_out",
+      "segment": [
+        "SHARED-E3",
+        "H-OUT-E3"
+      ],
+      "points": [
+        [
+          326,
+          93
+        ],
+        [
+          355,
+          93
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_out",
+      "segment": [
+        "H-OUT-E3",
+        "E3 M1"
+      ],
+      "points": [
+        [
+          355,
+          93
+        ],
+        [
+          386,
+          93
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_out",
+      "segment": [
+        "E3 M1",
+        "E3 M2"
+      ],
+      "points": [
+        [
+          386,
+          93
+        ],
+        [
+          386,
+          45
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_out",
+      "segment": [
+        "E3 M2",
+        "fc_E3"
+      ],
+      "points": [
+        [
+          386,
+          45
+        ],
+        [
+          418,
+          45
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_dp",
+      "segment": [
+        "SHARED-E3",
+        "LF-E3"
+      ],
+      "points": [
+        [
+          326,
+          93
+        ],
+        [
+          257.31963850535817,
+          93
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_dp",
+      "segment": [
+        "LF-E3",
+        "AOM-E3"
+      ],
+      "points": [
+        [
+          257.31963850535817,
+          93
+        ],
+        [
+          182,
+          93
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_dp",
+      "segment": [
+        "AOM-E3",
+        "Q-CAT-E3"
+      ],
+      "points": [
+        [
+          182,
+          93
+        ],
+        [
+          141.0,
+          92.26488189692749
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_dp",
+      "segment": [
+        "Q-CAT-E3",
+        "LC-E3"
+      ],
+      "points": [
+        [
+          141.0,
+          92.26488189692749
+        ],
+        [
+          108.35670856,
+          91.67959715347831
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_dp",
+      "segment": [
+        "LC-E3",
+        "SEL-E3"
+      ],
+      "points": [
+        [
+          108.35670856,
+          91.67959715347831
+        ],
+        [
+          82.1617,
+          91.679597
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "E3_dp",
+      "segment": [
+        "SEL-E3",
+        "RET-E3"
+      ],
+      "points": [
+        [
+          82.1617,
+          91.679597
+        ],
+        [
+          33.806010222,
+          91.679597
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "fc_in",
+        "WM-PICK"
+      ],
+      "points": [
+        [
+          418,
+          418
+        ],
+        [
+          372.25,
+          418.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "WM-PICK",
+        "M-IN"
+      ],
+      "points": [
+        [
+          372.25,
+          418.0
+        ],
+        [
+          369.03131,
+          418.93802
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "WM-PICK",
+        "M-IN"
+      ],
+      "points": [
+        [
+          369.03131,
+          418.93802
+        ],
+        [
+          326.0,
+          419.2431943716978
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "M-IN",
+        "H-TAP-E1"
+      ],
+      "points": [
+        [
+          326.0,
+          419.2431943716978
+        ],
+        [
+          326.0,
+          395.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "H-TAP-E1",
+        "SHARED-E1"
+      ],
+      "points": [
+        [
+          326.0,
+          395.0
+        ],
+        [
+          326.0,
+          347.0
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "SHARED-E1",
+        "H-TAP-E2"
+      ],
+      "points": [
+        [
+          326.0,
+          347.0
+        ],
+        [
+          326,
+          265.5
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "H-TAP-E2",
+        "SHARED-E2"
+      ],
+      "points": [
+        [
+          326,
+          265.5
+        ],
+        [
+          326,
+          208
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "SHARED-E2",
+        "H-TAP-E3"
+      ],
+      "points": [
+        [
+          326,
+          208
+        ],
+        [
+          326,
+          150.5
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "H-TAP-E3",
+        "SHARED-E3"
+      ],
+      "points": [
+        [
+          326,
+          150.5
+        ],
+        [
+          326,
+          93
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "input",
+      "segment": [
+        "SHARED-E3",
+        "EIT-DUMP"
+      ],
+      "points": [
+        [
+          326,
+          93
+        ],
+        [
+          326,
+          42
+        ]
+      ],
+      "unrelated_blockers": []
+    },
+    {
+      "route": "sample",
+      "segment": [
+        "WM-PICK",
+        "M-WM"
+      ],
+      "points": [
+        [
+          372.25,
+          418.0
+        ],
+        [
+          372.25,
+          315.5
+        ]
+      ],
+      "unrelated_blockers": [],
+      "outer_surface_to_nearest": {
+        "component": "E1 M1 / POLARIS-K05S1",
+        "gap_mm": 6.58175883737062
+      }
+    },
+    {
+      "route": "sample",
+      "segment": [
+        "M-WM",
+        "fc_WM"
+      ],
+      "points": [
+        [
+          372.25,
+          315.5
+        ],
+        [
+          418.0,
+          315.5
+        ]
+      ],
+      "unrelated_blockers": [],
+      "outer_surface_to_nearest": {
+        "component": "E1 M1 / POLARIS-K05S1",
+        "gap_mm": 22.604646276016936
+      }
+    }
+  ],
+  "probe_diameter_mm": 3.0,
+  "own_optic_checks": {
+    "M-WM": {
+      "coated_face_strike_residual_mm": 4.999946120294432e-08,
+      "incoming_outgoing_probe_surface_to_own_holder_mm": [
+        4.362130069532441,
+        4.362130069525165
+      ]
+    },
+    "WM-PICK": {
+      "coated_face_strike_residual_mm": 2.4116620165382783e-13,
+      "incoming_outgoing_probe_surface_to_own_holder_mm": [
+        1.5598307171767118,
+        2.8299265522643395
+      ]
+    }
+  },
+  "E1_HWP_rotation": {
+    "plate_outer_diameter_guard_mm": 17.7804,
+    "axial_guard_each_end_mm": 0.0001,
+    "guard_contains_waveplate_residual_mm3": 0.0,
+    "full_360_degree_to_WM_mount_mm": 15.214446276016888
+  },
+  "neighboring_pockets": {
+    "E1_HWP_seat_to_shared_PBS_pocket_web_mm": 1.2153849000000037,
+    "west_seat_clearance_to_RSP05_mm": 0.24999999999994316,
+    "RSP05_to_movable_PBS_carrier_when_carrier_at_pocket_east_limit_conservative_mm": 1.4653848999999468,
+    "solid_web_points_checked": 20
+  },
+  "note": "CAD face registration and service envelopes are nominal. Adjustable optical throughput, cable boots, actual wrench handles and full thread forms are outside this check. Keys may be used one at a time.",
+  "input_HWP_machining": {
+    "old_hole_center_mm": [
+      326.0,
+      386.603
+    ],
+    "new_hole_center_mm": [
+      326.0,
+      394.603
+    ],
+    "clearance_diameter_mm": 4.4,
+    "old_hole_and_old_only_pocket_strip_solid": true,
+    "old_and_new_hole_probes": 8,
+    "old_and_new_pocket_probes": 8,
+    "translated_station": "H-TAP-E1",
+    "translation_mm": [
+      0,
+      8,
+      0
+    ]
+  }
+}

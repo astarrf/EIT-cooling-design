@@ -1,0 +1,187 @@
+{
+  "scope": "H-TAP-E1 between M-IN and SHARED-E1; all distances in mm. Negative Y clearance means overlap only in plan view.",
+  "PBS_motion": "The existing PBS carrier has a nominal +/-2 mm design setup travel in X and Y. An expanded bounding box encloses the moving members over the entire continuous travel. The unexpanded lock screws and washers are fixed.",
+  "HWP_motion": "A cylinder encloses the complete mounted WPHSM05-400 cell at every rotation around the Y beam axis. The stationary RSP05 is included at its actual position. The separate distances marked HWP_to... use the nominal physical solids.",
+  "before": {
+    "step_file": "e1_row.step",
+    "step_sha256": "95b33055c2ee1660dff78c0fe03ad38b5917fb9a35b51919dcc60fb1da7dc3e2",
+    "optical_label_xy_mm": [
+      326.0,
+      387.0
+    ],
+    "downstream_Y_gap_between_tap_HWP_and_PBS_assembly_mm": {
+      "E1": -2.129024000000072,
+      "E2": 15.370975999999985,
+      "E3": 15.370975999999928
+    },
+    "HWP_to_PBS_assembly": {
+      "distance_mm": 3.1716222971691868,
+      "components": [
+        "H-TAP-E1 / WPHSM05-400",
+        "SHARED-E1 / M3 lock screw 2"
+      ]
+    },
+    "HWP_to_input_fold_assembly": {
+      "distance_mm": 21.144806139799698,
+      "components": [
+        "H-TAP-E1 / RSP05",
+        "M-IN / POLARIS-K05S1"
+      ]
+    },
+    "rotating_HWP_group_to_PBS_assembly": {
+      "distance_mm": 3.1362686431288247,
+      "components": [
+        "H-TAP-E1 / rotating cell envelope",
+        "SHARED-E1 / M3 lock screw 2"
+      ]
+    },
+    "rotating_HWP_group_to_input_fold_assembly": {
+      "distance_mm": 21.144806139799698,
+      "components": [
+        "H-TAP-E1 / RSP05",
+        "M-IN / POLARIS-K05S1"
+      ]
+    },
+    "HWP_group_to_nearest_other_assembly": {
+      "distance_mm": 3.1716222971691868,
+      "components": [
+        "H-TAP-E1 / WPHSM05-400",
+        "SHARED-E1 / M3 lock screw 2"
+      ]
+    },
+    "rotating_HWP_and_PBS_full_setup_3D_clearance_lower_bound_mm": 3.1362147642302345,
+    "minimum_Y_gap_at_full_2mm_PBS_travel_mm": -4.129024000000072,
+    "available_pocket_space_north_of_nominal_carrier_mm": 2.25,
+    "waveplate_to_PBS_cube": {
+      "distance_mm": 18.520999999999958,
+      "components": [
+        "H-TAP-E1 / WPHSM05-400",
+        "SHARED-E1 / Edmund 72-216 nominal cube"
+      ]
+    },
+    "seat_edge_to_PBS_pocket_web_mm": 2.50241364407907,
+    "web_sample_points": 50,
+    "seat_Y_interval_mm": [
+      378.75243764407907,
+      393.18356235592046
+    ],
+    "mount_hole_xy_mm": [
+      326.0,
+      386.603
+    ],
+    "residual_plate_volume_outside_360degree_rotation_guard_mm3": 0.0,
+    "projected_spacing_sweep": [
+      {
+        "shift_toward_input_mm": 0,
+        "nominal_Y_gap_to_PBS_mm": -2.129024000000072,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": -4.129024000000072,
+        "minimum_Y_gap_to_input_fold_mm": 21.144805939803632
+      },
+      {
+        "shift_toward_input_mm": 4,
+        "nominal_Y_gap_to_PBS_mm": 1.8709759999999278,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": -0.1290240000000722,
+        "minimum_Y_gap_to_input_fold_mm": 17.144805939803632
+      },
+      {
+        "shift_toward_input_mm": 6,
+        "nominal_Y_gap_to_PBS_mm": 3.870975999999928,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": 1.8709759999999278,
+        "minimum_Y_gap_to_input_fold_mm": 15.144805939803632
+      },
+      {
+        "shift_toward_input_mm": 8,
+        "nominal_Y_gap_to_PBS_mm": 5.870975999999928,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": 3.870975999999928,
+        "minimum_Y_gap_to_input_fold_mm": 13.144805939803632
+      },
+      {
+        "shift_toward_input_mm": 10,
+        "nominal_Y_gap_to_PBS_mm": 7.870975999999928,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": 5.870975999999928,
+        "minimum_Y_gap_to_input_fold_mm": 11.144805939803632
+      },
+      {
+        "shift_toward_input_mm": 12,
+        "nominal_Y_gap_to_PBS_mm": 9.870975999999928,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": 7.870975999999928,
+        "minimum_Y_gap_to_input_fold_mm": 9.144805939803632
+      },
+      {
+        "shift_toward_input_mm": 15,
+        "nominal_Y_gap_to_PBS_mm": 12.870975999999928,
+        "minimum_Y_gap_at_2mm_PBS_travel_mm": 10.870975999999928,
+        "minimum_Y_gap_to_input_fold_mm": 6.144805939803632
+      }
+    ]
+  },
+  "after": {
+    "step_file": "input_hwp.step",
+    "step_sha256": "1553df020fefdefaba5def2961384171473797cfbf768470c254d78a4a1e3e03",
+    "optical_label_xy_mm": [
+      326.0,
+      395.0
+    ],
+    "downstream_Y_gap_between_tap_HWP_and_PBS_assembly_mm": {
+      "E1": 5.870975999999928,
+      "E2": 15.370975999999985,
+      "E3": 15.370975999999928
+    },
+    "HWP_to_PBS_assembly": {
+      "distance_mm": 7.140339991385272,
+      "components": [
+        "H-TAP-E1 / WPHSM05-400",
+        "SHARED-E1 / sliding carrier"
+      ]
+    },
+    "HWP_to_input_fold_assembly": {
+      "distance_mm": 13.144806139799698,
+      "components": [
+        "H-TAP-E1 / RSP05",
+        "M-IN / POLARIS-K05S1"
+      ]
+    },
+    "rotating_HWP_group_to_PBS_assembly": {
+      "distance_mm": 6.998697096415549,
+      "components": [
+        "H-TAP-E1 / rotating cell envelope",
+        "SHARED-E1 / sliding carrier"
+      ]
+    },
+    "rotating_HWP_group_to_input_fold_assembly": {
+      "distance_mm": 13.144806139799698,
+      "components": [
+        "H-TAP-E1 / RSP05",
+        "M-IN / POLARIS-K05S1"
+      ]
+    },
+    "HWP_group_to_nearest_other_assembly": {
+      "distance_mm": 7.140339991385272,
+      "components": [
+        "H-TAP-E1 / WPHSM05-400",
+        "SHARED-E1 / sliding carrier"
+      ]
+    },
+    "rotating_HWP_and_PBS_full_setup_3D_clearance_lower_bound_mm": 5.4312297914354195,
+    "minimum_Y_gap_at_full_2mm_PBS_travel_mm": 3.870975999999928,
+    "available_pocket_space_north_of_nominal_carrier_mm": 2.25,
+    "waveplate_to_PBS_cube": {
+      "distance_mm": 26.520999999999958,
+      "components": [
+        "H-TAP-E1 / WPHSM05-400",
+        "SHARED-E1 / Edmund 72-216 nominal cube"
+      ]
+    },
+    "seat_edge_to_PBS_pocket_web_mm": 10.50241364407907,
+    "web_sample_points": 50,
+    "seat_Y_interval_mm": [
+      386.75243764407907,
+      401.18356235592046
+    ],
+    "mount_hole_xy_mm": [
+      326.0,
+      394.603
+    ],
+    "residual_plate_volume_outside_360degree_rotation_guard_mm3": 0.0
+  }
+}
