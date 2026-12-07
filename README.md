@@ -8,6 +8,7 @@ Optical layouts, mechanical assemblies and Gaussian propagation studies for five
 
 | Deliverable | File |
 | --- | --- |
+| 433 × 475 mm low-axis EIT board, Rev 5 | [Complete STEP assemblies, machining parts, Optiverse scenes and drawings](layouts/397nm_low_axis_433_rev5/) · [Three output HWPs after the steering mirrors](layouts/397nm_low_axis_433_rev5/output_detail.png) |
 | 433 x 450 mm low-axis EIT board, Rev 4 | [STEP assemblies, machining parts, Optiverse scenes and drawings](layouts/397nm_low_axis_433_rev4/) |
 | New Doppler + Pumping board, edge ports V3 | [Files and reproduction guide](outputs/397nm_DP_3d_gaussian_2026-11-11/README.md) · [Review HTML](outputs/397nm_DP_3d_gaussian_2026-11-11/index.html) · [STEP](outputs/397nm_DP_3d_gaussian_2026-11-11/cad_edge_ports_v3/397nm_DP_edge_ports.step) |
 | New independent EIT board, V1 | [Files and reproduction guide](outputs/397nm_EIT_3d_gaussian_2026-11-12/README.md) · [Review HTML](outputs/397nm_EIT_3d_gaussian_2026-11-12/index.html) · [STEP](outputs/397nm_EIT_3d_gaussian_2026-11-12/cad/397nm_EIT_low_axis_v1.step) |
